@@ -6,7 +6,7 @@ const require = createRequire(import.meta.url);
 const engine = process.env.CRASH_TEST_BROWSER || 'chromium';
 const browser = await require(process.env.PLAYWRIGHT_MODULE || 'playwright')[engine].launch({ executablePath: process.env.CHROME_PATH, headless: true });
 const origin = process.env.CRASH_TEST_ORIGIN || 'http://127.0.0.1:48889';
-const output = '/private/tmp/crash-polish';
+const output = `/private/tmp/crash-polish/${engine}`;
 await mkdir(output, {recursive:true});
 try {
   for (const scene of ['car', 'plane', 'runner', 'system-reduced', 'parent-reduced', 'muted']) {
@@ -36,9 +36,18 @@ try {
     const started = Date.now();
     await page.locator('#resumeButton').click();
     {
-      await page.locator(gentle ? '.crash-presenting' : '.crash-approaching').waitFor();
-      assert.ok(await page.locator('.mystery-vehicle').isVisible(), 'Mystery vehicle must be shown before the split');
+      await page.locator('.crash-presenting').waitFor();
+      const opening = await page.locator('.mystery-vehicle').evaluate(vehicle => {
+        const stage = vehicle.closest('.crash-stage').getBoundingClientRect();
+        const box = vehicle.getBoundingClientRect();
+        return {x: box.x, onStage: box.right > stage.left && box.left < stage.right && box.bottom > stage.top && box.top < stage.bottom};
+      });
+      assert.ok(opening.onStage, 'Mystery vehicle must start visibly inside the stage');
       await page.screenshot({path:`${output}/${scene}-approach.png`});
+      if (!gentle) await page.waitForFunction(x => {
+        const stage = document.querySelector('.crash-approaching');
+        return stage && stage.querySelector('.mystery-vehicle').getBoundingClientRect().x > x + 10;
+      }, opening.x, {timeout: 2000});
       await page.locator('.crash-contact').waitFor();
       await page.screenshot({path:`${output}/${scene}-impact.png`});
       const gap = await page.evaluate(() => {
@@ -67,7 +76,21 @@ try {
       assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('tens-playground-v3')).checkpoint.session.completed), 0, 'Resuming a crash never awards a job');
     }
     await page.locator('.answer-card[data-answer="5"]').click();
-    await page.locator('.playground-update').waitFor();
+    await page.locator('.next-button').waitFor();
+    // The former reward transition removed the reveal in under one second.
+    await page.waitForTimeout(1200);
+    const result = page.locator('.result-formation.revealed');
+    assert.equal(await result.locator('.friend-number').textContent(), '5');
+    assert.equal(await result.locator('.quantity-unit').count(), 5);
+    assert.ok(await result.locator('.friend-number').isVisible());
+    await page.screenshot({path:`${output}/${scene}-result.png`});
+    if (scene === 'system-reduced') {
+      await page.reload();
+      await page.locator('#resumeButton').click();
+      await page.locator('.next-button').waitFor();
+      assert.equal(await result.locator('.friend-number').textContent(), '5');
+      assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('tens-playground-v3')).checkpoint.session.completed), 1);
+    }
     assert.deepEqual(errors, []);
     console.log(`${scene}: impact, sound, quantity and completion verified`);
     await context.close();

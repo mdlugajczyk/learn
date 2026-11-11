@@ -39,8 +39,6 @@
 .crash-stage.finished .crash-groups, .crash-stage.finished .crash-replay { opacity: 0; pointer-events: none; }
 .crash-replay { position: absolute; z-index: 20; bottom: 5px; right: 7px; min-width: 64px; height: 42px; border: 3px solid #fff; border-radius: 14px; color: #65489b; background: #fff5ce; font-size: 1.5rem; cursor: pointer; visibility: hidden; }
 .crash-settled .crash-replay { visibility: visible; }
-.task-stage:has(.crash-stage) .join-equation { gap: 3px; }
-.task-stage:has(.crash-stage) .join-equation span { min-width: 25px; font-size: 1.1rem; padding: 0 4px; }
 @media (max-height: 700px) { .crash-mode-button { min-height: 68px; padding-block: 8px; margin-top: 8px; } .crash-group { padding: 5px 2px; } .crash-group .friend-number { height: 28px; min-width: 34px; margin-bottom: 3px; border-width: 2px; font-size: 1.1rem; } }
 /* Illustrated crash theatre. Vehicle, cargo and obstacle remain visible at contact. */
 .crash-stage { background: linear-gradient(#a9e2ff, #e0f6ff 62%, #c3df9f 62%, #a9ca7f); }
@@ -53,6 +51,8 @@
 .crash-barrier svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .mystery-vehicle, .crash-runner .mystery-vehicle { width: clamp(145px, 47%, 220px); height: auto; aspect-ratio: 210 / 140; left: 0; top: 0; transform-origin: 85% 75%; filter: drop-shadow(0 5px 2px #53607130); }
 .mystery-vehicle > svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.crash-approaching .mystery-vehicle { animation: crash-roll-in 1.25s cubic-bezier(.3,0,.7,1) forwards; }
+@keyframes crash-roll-in { from { transform: var(--crash-start); } to { transform: var(--crash-end); } }
 .crash-approaching .illustrated-wheel { animation: toy-wheel-spin .3s linear infinite; }
 @keyframes toy-wheel-spin { to { transform: rotate(360deg); } }
 .illustrated-propeller { transform-origin: 190px 80px; }
@@ -88,7 +88,8 @@
 .crash-settled .mystery-vehicle { visibility: hidden; }
 .crash-waiting .answer-panel { opacity: .38; transition: opacity .2s; }
 .crash-braking .illustrated-wheel { animation-duration: .6s; }
-.crash-gentle .impact-star, .crash-gentle .crash-puff { display: none; }
+.crash-gentle .crash-puff { display: none; }
+.crash-gentle.crash-contact:not(.crash-scattering):not(.crash-settled) .impact-star { animation: none; opacity: 1; }
 .crash-gentle .crash-impact .impact-ring { animation: none; }
 .crash-group { background: #ffffff66; border-style: solid; border-color: #fff9; box-shadow: 0 4px 0 #54786c15; }
 .crash-scattering .crash-group { background: transparent; border-color: transparent; box-shadow: none; }
@@ -111,9 +112,10 @@
 .join-spark { position: absolute; z-index: 20; left: 50%; top: 47%; transform: translate(-50%, -50%) scale(0); color: var(--yellow); font-size: 3.8rem; opacity: 0; }
 .join-stage.contact .join-spark { animation: join-spark .35s var(--spring); }
 @keyframes join-spark { 40% { transform: translate(-50%, -50%) scale(1.25) rotate(20deg); opacity: 1; } to { transform: translate(-50%, -50%) scale(.5) rotate(50deg); opacity: 0; } }
-.result-formation { display: flex; align-items: flex-end; justify-content: center; position: absolute; z-index: 12; inset: 10px; padding-bottom: 10px; pointer-events: none; opacity: 0; }
+.result-formation { display: flex; align-items: center; justify-content: center; position: absolute; z-index: 12; inset: 4px 8px; pointer-events: none; opacity: 0; }
 .result-formation.forming { opacity: 1; }
 .result-formation .number-friend { --unit: clamp(46px, 12vw, 62px); }
+.result-formation .friend-number { height: 34px; min-width: 44px; margin-bottom: 4px; font-size: 1.6rem; }
 .result-formation .friend-number, .result-formation .friend-face, .result-formation .friend-arms { opacity: 0; }
 .result-formation.revealed .friend-number, .result-formation.revealed .friend-face, .result-formation.revealed .friend-arms { opacity: 1; animation: result-reveal .55s var(--spring); }
 @keyframes result-reveal { from { transform: translateY(16px) scale(.5); opacity: 0; } 70% { transform: translateY(-4px) scale(1.08); opacity: 1; } }
@@ -123,9 +125,11 @@
 .join-stage.reorganizing .source-outline { opacity: .38; }
 .join-stage.finished .join-group, .join-stage.finished .join-plus { opacity: 0; }
 .join-stage.finished .source-outline { opacity: 0; }
-.join-equation { min-height: 45px; display: flex; align-items: center; justify-content: center; gap: 7px; position: absolute; z-index: 30; left: 10px; right: 10px; bottom: 7px; opacity: 0; }
+.join-result-controls { display: grid; grid-template-rows: minmax(52px, 1fr) 64px; gap: 9px; }
+.join-result-controls .task-action-row { margin-top: 0; }
+.join-equation { min-height: 45px; display: flex; align-items: center; justify-content: center; gap: clamp(3px, 1vw, 7px); opacity: 0; }
 .join-equation.visible { opacity: 1; animation: equation-up .45s var(--spring); }
-.join-equation span { min-width: 40px; height: 38px; display: grid; place-items: center; border: 3px solid #fff; border-radius: 13px; background: rgba(255,255,255,.9); box-shadow: 0 3px 0 rgba(46,80,93,.13); font-size: 1.35rem; font-weight: 1000; }
+.join-equation span { min-width: clamp(27px, 8vw, 40px); height: 38px; display: grid; place-items: center; border: 3px solid #fff; border-radius: 13px; background: rgba(255,255,255,.9); box-shadow: 0 3px 0 rgba(46,80,93,.13); font-size: 1.35rem; font-weight: 1000; }
 .join-equation b { font-size: 1.4rem; }
 @keyframes equation-up { from { transform: translateY(16px); opacity: 0; } }
 
@@ -256,7 +260,7 @@
   .job-progress { gap: 5px; }
   .job-progress i { width: 18px; }
   .task-shell, .task-controls, .answer-panel, .narrator-row { min-width: 0; }
-  .task-shell:has(.crash-stage) { grid-template-rows: 52px minmax(136px, 1fr) 209px; }
+  .task-shell:has(.crash-stage, .join-result-controls) { grid-template-rows: 52px minmax(136px, 1fr) 209px; }
   .join-task-controls .answer-panel { grid-template-rows: repeat(2, minmax(64px, 1fr)); }
   .prompt-bubble p { min-width: 0; overflow-wrap: anywhere; }
   .answer-card { min-width: 0; grid-template-columns: auto minmax(0, 1fr); padding: 6px; gap: 4px; }

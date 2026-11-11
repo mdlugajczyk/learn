@@ -34,7 +34,7 @@ try {
     await ready();
     assert.deepEqual(await task(), current);
     await page.locator(`.answer-card[data-answer="${current.sum}"]`).click();
-    await page.locator('.playground-update').waitFor();
+    await page.locator('.next-button').waitFor();
     console.log('Independent completion', viewport.width);
     assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('tens-playground-v3')).checkpoint.session.completed), 1);
     await page.locator('.next-button').click();
@@ -48,7 +48,7 @@ try {
     await page.locator(`.answer-card[data-answer="${current.sum}"]:enabled`).waitFor();
     await page.locator(`.answer-card[data-answer="${current.sum}"]`).click();
     console.log('Guided answer selected', viewport.width, await page.evaluate(() => JSON.parse(localStorage.getItem('tens-playground-v3')).checkpoint.phase));
-    try { await page.locator('.playground-update').waitFor({timeout: 5000}); }
+    try { await page.locator('.next-button').waitFor({timeout: 5000}); }
     catch (error) {
       console.log(await page.evaluate(() => ({ checkpoint: JSON.parse(localStorage.getItem('tens-playground-v3')).checkpoint, stage: document.querySelector('#taskStage').innerHTML, hidden:document.hidden, resume: document.querySelector('#resumeOverlay').hidden })));
       await page.screenshot({path:`${output}/failure.png`});
@@ -59,7 +59,8 @@ try {
     assert.ok(profile.checkpoint.taskState.assistance.includes('count'));
     await page.reload();
     await page.locator('#resumeButton').click();
-    await page.locator('.playground-update').waitFor();
+    await page.locator('.next-button').waitFor();
+    assert.equal(await page.locator('.result-formation.revealed .friend-number').textContent(), String(current.sum));
     assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('tens-playground-v3')).checkpoint.session.completed), 2);
     if (viewport.width === 390) {
       for (let slot = 2; slot < 6; slot += 1) {
@@ -70,7 +71,7 @@ try {
         assert.equal(await page.locator('.crash-group').count(), current.parts.length);
         assert.equal(await page.locator('.crash-stage .quantity-unit').count(), current.sum);
         await page.locator(`.answer-card[data-answer="${current.sum}"]`).click();
-        await page.locator('.playground-update').waitFor();
+        await page.locator('.next-button').waitFor();
       }
       await page.locator('.next-button').click();
       await page.locator('#finaleOverlay').waitFor();
@@ -106,7 +107,8 @@ try {
       await page.locator('#resumeButton').click();
       await ready();
       await page.locator('.answer-card[data-answer="10"]').click();
-      await page.locator('.playground-update').waitFor();
+      await page.locator('.next-button').waitFor();
+      assert.equal(await page.locator('.result-formation.revealed .quantity-unit').count(), 10);
       await context.setOffline(false);
     }
     await context.close();

@@ -604,33 +604,34 @@ async function animateCrash(task) {
   const endX = wallRect.left - stageRect.left + wallRect.width * .1 - vehicleRect.width * nose;
   const endY = wallRect.bottom - stageRect.top - vehicleRect.height * .86;
   const pose = (x, y, rotation = 0, squash = '') => `translate3d(${x}px, ${y}px, 0) rotate(${rotation}deg) ${squash}`;
-  vehicle.style.transform = pose(endX, endY);
+  const airborne = task.scene === 'plane';
+  const startPose = pose(Math.min(8, endX - 12), Math.max(4, endY - (airborne ? 52 : 0)), airborne ? 9 : 0);
+  const endPose = pose(endX, endY);
+  vehicle.style.transform = reduced ? endPose : startPose;
+  vehicle.style.setProperty('--crash-start', startPose);
+  vehicle.style.setProperty('--crash-end', endPose);
   stage.style.setProperty('--impact-x', `${wallRect.left - stageRect.left + 5}px`);
   stage.style.setProperty('--impact-y', `${endY + vehicleRect.height * .5}px`);
+  // Paint an on-stage opening pose before the animation starts. If motion is
+  // suppressed by the browser, the opening and contact poses still tell the story.
+  stage.classList.add('crash-presenting');
   if (reduced) {
     // Reduced motion changes the staging, not the story. Keep the mystery,
     // contact and split visible instead of jumping directly to the answer.
-    stage.classList.add('crash-gentle', 'crash-presenting');
-    vehicle.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300 });
+    stage.classList.add('crash-gentle');
     if (!await delay(850, token)) return;
     stage.classList.add('crash-contact');
     audio.crashSound('impact', task.scene);
-    stage.querySelector('.impact-ring').animate([{ opacity: .8 }, { opacity: 0 }], { duration: 400 });
-    if (!await delay(450, token)) return;
+    if (!await delay(600, token)) return;
   } else {
+    if (!await delay(420, token)) return;
     stage.classList.add('crash-approaching');
     audio.crashSound('approach', task.scene);
-    const airborne = task.scene === 'plane';
-    vehicle.animate([
-      { transform: pose(-vehicleRect.width - 15, airborne ? endY - 80 : endY + 2, airborne ? 12 : -3) },
-      { transform: pose(endX * .1, airborne ? endY - 45 : endY - 7, airborne ? 8 : 2), offset: .65 },
-      { transform: pose(endX - 9, endY - 2, airborne ? -4 : -7), offset: .9 },
-      { transform: pose(endX, endY) }
-    ], { duration: 1250, easing: 'cubic-bezier(.3,0,.7,1)' });
     if (!await delay(1030, token)) return;
     stage.classList.add('crash-braking');
     audio.crashSound('brake', task.scene);
     if (!await delay(220, token)) return;
+    vehicle.style.transform = endPose;
     stage.classList.remove('crash-approaching');
     stage.classList.add('crash-contact');
     audio.crashSound('impact', task.scene);
@@ -645,7 +646,7 @@ async function animateCrash(task) {
       { transform: 'rotate(-5deg) scale(1.04,.96)', offset: .65 }, { transform: 'rotate(0) scale(1)' }
     ], { duration: 650, easing: 'ease-out' });
     stage.animate([{ transform: 'translate(0)' }, { transform: 'translate(4px,2px)' }, { transform: 'translate(-3px,-1px)' }, { transform: 'translate(2px,0)' }, { transform: 'translate(0)' }], { duration: 220 });
-    if (!await delay(240, token)) return;
+    if (!await delay(420, token)) return;
   }
   const origin = vehicle.querySelector('.illustrated-cargo').getBoundingClientRect();
   stage.classList.add('crash-scattering');
@@ -782,14 +783,24 @@ async function animateJoin(task) {
   await formJoinResult(task, stage, token, false);
 }
 
-async function formJoinResult(task, stage, token, reduced) {
-  const units = [...stage.querySelectorAll('.quantity-unit')];
+function makeResultFormation(task, slots) {
   const formation = make('div', 'result-formation forming');
   const resultFriend = task.representation === 'toys'
-    ? createToyQuantity(task.sum, { slots: true })
-    : createNumberFriend(task.sum, { slots: true, color: COLORS[task.sum - 1] });
+    ? createToyQuantity(task.sum, { slots })
+    : createNumberFriend(task.sum, { slots });
   formation.appendChild(resultFriend);
   elements.taskStage.appendChild(formation);
+  const unit = resultFriend.querySelector('.result-slot, .quantity-unit').getBoundingClientRect().width;
+  const columns = layoutColumns(task.sum);
+  const rows = Math.ceil(task.sum / columns);
+  const fittedUnit = Math.min(unit, (formation.clientWidth - 24) / columns, (formation.clientHeight - 40) / rows);
+  if (fittedUnit > 0) resultFriend.style.setProperty('--unit', `${fittedUnit}px`);
+  return formation;
+}
+
+async function formJoinResult(task, stage, token, reduced) {
+  const units = [...stage.querySelectorAll('.quantity-unit')];
+  const formation = makeResultFormation(task, true);
   const slots = [...formation.querySelectorAll('.result-slot')];
   if (!reduced) {
     stage.classList.add('reorganizing');
@@ -809,16 +820,18 @@ async function formJoinResult(task, stage, token, reduced) {
   });
   stage.classList.add('finished');
   formation.classList.add('revealed');
+  const resultText = task.variant === 'crash' ? copy().crashResult(task) : copy().joinResult(task);
+  showPrompt(resultText, task.variant === 'crash' ? v1Audio(`crash-result-${task.sum}`) : joinAudio(task, 'result'));
+  elements.resultAnnouncement.textContent = resultText;
+  finishCurrentTask();
+}
+
+function makeJoinEquation(task) {
   const equation = make('div', 'join-equation visible');
   const parts = task.parts || [task.a, task.b];
   parts.forEach((part, index) => { if (index) equation.appendChild(make('b', '', '+')); equation.appendChild(make('span', '', part)); });
   equation.append(make('b', '', '='), make('span', '', task.sum));
-  elements.taskStage.appendChild(equation);
-  const resultText = task.variant === 'crash' ? copy().crashResult(task) : copy().joinResult(task);
-  showPrompt(resultText, task.variant === 'crash' ? v1Audio(`crash-result-${task.sum}`) : joinAudio(task, 'result'));
-  elements.resultAnnouncement.textContent = resultText;
-  if (!await delay(reduced ? 250 : 700, token)) return;
-  finishCurrentTask();
+  return equation;
 }
 
 async function startJoinHelp() {
@@ -1068,15 +1081,25 @@ function finishCurrentTask() {
 }
 
 function renderPlaygroundUpdate() {
+  const task = currentTask();
   const item = session.built.at(-1);
-  elements.taskStage.className = 'task-stage';
-  const update = make('div', 'playground-update');
-  const reveal = make('span', 'new-playground-piece');
-  reveal.appendChild(equipmentImage(item));
-  update.append(reveal, make('strong', '', `${session.completed} of ${session.tasks.length}`));
-  elements.taskStage.replaceChildren(update);
   elements.taskControls.replaceChildren();
-  elements.taskControls.className = 'task-controls';
+  elements.taskControls.className = task.kind === 'join' ? 'task-controls join-result-controls' : 'task-controls';
+  if (task.kind === 'join') {
+    if (!elements.taskStage.querySelector('.result-formation.revealed')) {
+      elements.taskStage.className = 'task-stage task-join';
+      elements.taskStage.replaceChildren();
+      makeResultFormation(task, false).classList.add('revealed');
+    }
+    elements.taskControls.appendChild(makeJoinEquation(task));
+  } else {
+    elements.taskStage.className = 'task-stage';
+    const update = make('div', 'playground-update');
+    const reveal = make('span', 'new-playground-piece');
+    reveal.appendChild(equipmentImage(item));
+    update.append(reveal, make('strong', '', `${session.completed} of ${session.tasks.length}`));
+    elements.taskStage.replaceChildren(update);
+  }
   const row = make('div', 'task-action-row');
   const replay = make('button', 'round-action', '↻');
   replay.type = 'button'; replay.setAttribute('aria-label', 'Replay the result animation'); replay.addEventListener('click', replayResult);
@@ -1091,13 +1114,8 @@ function renderPlaygroundUpdate() {
 function replayResult() {
   const task = currentTask();
   if (task.kind === 'join') {
-    state.phase = 'question';
-    const saved = state.taskState;
-    elements.taskStage.replaceChildren();
-    if (task.variant === 'crash') renderCrashTask(task);
-    else renderJoinTask(task);
-    state.taskState = saved;
     state.phase = 'resolving';
+    renderTask({ speak: false });
     animateJoin(task);
   } else {
     renderShareTaskOnly();
