@@ -16,6 +16,7 @@
     "audio:number-magic:elevenlabs": "node scripts/generate-elevenlabs-number-magic-v1-audio.mjs --all",
     "audio:number-magic:v1": "node scripts/generate-elevenlabs-number-magic-v1-audio.mjs --all",
     "audio:mimi:import": "node scripts/import-mimi-recordings.mjs",
-    "icons:number-magic": "python3 scripts/generate-number-magic-icons.py"
+    "icons:number-magic": "python3 scripts/generate-number-magic-icons.py",
+    "audio:chemistry": "node scripts/generate-chemistry-audio.mjs"
   }
 }

@@ -5,6 +5,8 @@ import path from 'node:path';
 import { validateCzytaj } from './validate-czytaj.mjs';
 import { validateNumberMagic } from './validate-number-magic.mjs';
 import { validateMimi } from './validate-mimi.mjs';
+import { validateChemistry } from './validate-chemistry.mjs';
+import { buildChemistryPack } from './chemistry-offline-pack.mjs';
 
 const projectRoot = process.cwd();
 const publicRoot = path.join(projectRoot, 'public');
@@ -27,7 +29,8 @@ async function walk(directory) {
 const czytajFiles = (await walk(path.join(publicRoot, 'czytaj'))).map((file) => path.relative(projectRoot, file));
 const numberMagicFiles = (await walk(path.join(publicRoot, 'numberblocks'))).map((file) => path.relative(projectRoot, file));
 const mimiFiles = (await walk(path.join(publicRoot, 'mimi'))).map((file) => path.relative(projectRoot, file));
-const sourceCandidates = [...new Set([...tracked, ...czytajFiles, ...numberMagicFiles, ...mimiFiles])].filter((file) => !file.endsWith('.DS_Store'));
+const chemistryFiles = (await walk(path.join(publicRoot, 'chemistry'))).map(file => path.relative(projectRoot, file));
+const sourceCandidates = [...new Set([...tracked, ...czytajFiles, ...numberMagicFiles, ...mimiFiles, ...chemistryFiles])].filter((file) => !file.endsWith('.DS_Store'));
 const sourceFiles = [];
 for (const file of sourceCandidates) {
   try { await access(path.join(projectRoot, file)); sourceFiles.push(file); } catch {}
@@ -119,6 +122,9 @@ for (const destination of [mimiRoot, path.join(publicRoot, 'mimi')]) {
   await writeFile(path.join(destination, 'offline-pack.json'), JSON.stringify(mimiPack, null, 2) + '\n');
   await writeFile(path.join(destination, 'sw.js'), mimiWorker.replace('__MIMI_VERSION__', mimiPack.version));
 }
+
+await validateChemistry();
+await buildChemistryPack(clientRoot, publicRoot);
 
 const workerSource = `
 export default {

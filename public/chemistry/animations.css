@@ -1,0 +1,63 @@
+/* Motion belongs to the artwork inside each control; hit areas stay still. */
+.eyes { transform-box: fill-box; transform-origin: center; animation: blink 5.8s infinite; }
+.oxygen-nucleus .eyes { animation-delay: -2.3s; }
+.scene-0 .atom-heart { animation: friend-float 3.8s ease-in-out infinite; }
+.scene-0 .oxygen-atom .atom-heart { animation-delay: -1.5s; }
+.scene-0 .hydrogen-atom:last-of-type .atom-heart { animation-delay: -2.4s; }
+.scene-1 .scene-art,.scene-2 .scene-art,.scene-3 .scene-art,.scene-4 .scene-art,.scene-5 .scene-art { animation: scene-welcome .65s ease-out both; }
+.scene-1 .first-nucleus { animation: proton-arrive 1s cubic-bezier(.2,1.25,.4,1) both; }
+.scene-1 .first-nucleus .particle { animation: none; }
+.small-label { font-size: 21px; }
+.neutron-button { width:108px; height:108px; border:2px solid #8170af; background:radial-gradient(circle at 30% 22%,#d6c9ff,#a894e3 60%,#7b66be); box-shadow:0 0 0 14px #cfc2ee33; }
+.proton-button>svg,.neutron-button>svg { width:100%; height:100%; overflow:visible; pointer-events:none; }
+.button-friend { transform-origin:0 0; animation: friend-wiggle 3.5s ease-in-out infinite; }
+.neutron-button .button-friend { animation-delay:-1.3s; }
+.waving .button-friend { animation: wave-hello .85s ease-in-out 2; }
+.neutron-button.waving { box-shadow:0 0 0 17px #cfc2ee66; }
+.nucleus-dock { animation: dock-glow 2.7s ease-in-out infinite; }
+.orbit-trail { fill:none;stroke:#e6c560;stroke-width:8;stroke-linecap:round;stroke-dasharray:95 10000;opacity:.28; }
+.scene-2 .orbiting { animation-duration:6s; }
+.scene-2 .hydrogen-shell,.scene-5 .shell { animation:shell-reveal 1.8s ease-out both;stroke-dasharray:1200; }
+.scene-2 .electron .particle-core { animation:electron-hello 1.1s ease-out both;transform-box:fill-box;transform-origin:center; }
+.scene-3 .atom-heart { animation:lonely-sigh 4.5s ease-in-out infinite; }
+.electron-ghost { animation:space-glow 2.5s ease-in-out infinite; }
+.inner-orbit { animation:orbit 8s linear infinite; }
+.outer-orbit { animation:orbit 16s linear infinite reverse; }
+.loose .particle-core { animation:loose-wiggle 2.2s ease-in-out infinite;animation-delay:var(--wiggle-delay);transform-box:fill-box;transform-origin:center; }
+.assembling .particle { animation-duration:1.65s;animation-timing-function:cubic-bezier(.25,1.2,.35,1); }
+.assembling>.face { animation:nucleus-smile 2.7s ease-out both; }
+.join-flash { fill:#f8e7a0;transform-box:fill-box;transform-origin:center;animation:join-glow 1.2s 1.4s ease-out both; }
+.loose>.face { opacity:.35; }
+.shared-pair .particle { animation:pair-sway 2.6s ease-in-out infinite alternate; }
+.shared-pair .particle:nth-of-type(2) { animation-direction:alternate-reverse; }
+.pair-cloud { animation:pair-warmth 2.6s ease-in-out infinite; }
+.molecule-dance { animation:water-dance 4s ease-in-out infinite; }
+.confetti { animation:confetti-party 1.8s ease-out both;animation-delay:var(--confetti-delay); }
+.touch-sparkles { pointer-events:none; }
+.touch-spark { animation:touch-pop .85s ease-out both; }
+.tickled .atom-heart { animation:tickle .8s ease-out; }
+.is-speaking .face.happy>.mouth { transform-box:fill-box;transform-origin:center;animation:happy-chat .65s ease-in-out infinite alternate; }
+.guide-path { animation:guide-flow 2.5s linear infinite; }
+@keyframes blink { 0%,91%,98%,100%{transform:scaleY(1)}94%,96%{transform:scaleY(.12)} }
+@keyframes friend-float { 0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)} }
+@keyframes scene-welcome { from{opacity:.1;transform:translateY(15px)}to{opacity:1;transform:translateY(0)} }
+@keyframes friend-wiggle { 0%,65%,100%{transform:rotate(0)}75%{transform:rotate(-7deg)}85%{transform:rotate(7deg)} }
+@keyframes wave-hello { 0%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-12deg) translateY(-7px)}75%{transform:rotate(12deg) translateY(-7px)} }
+@keyframes dock-glow { 50%{stroke:#d38fa8;stroke-dashoffset:-20;fill:#fff5df} }
+@keyframes shell-reveal { from{stroke-dashoffset:1200;opacity:0}to{stroke-dashoffset:0;opacity:1} }
+@keyframes electron-hello { 0%{transform:scale(.1);opacity:0}65%{transform:scale(1.6);opacity:1}100%{transform:scale(1)} }
+@keyframes lonely-sigh { 0%,45%,100%{transform:translateY(0)}55%,70%{transform:translateY(7px)} }
+@keyframes space-glow { 50%{stroke:#cca83d;fill:#ffed9d55;stroke-dashoffset:15} }
+@keyframes loose-wiggle { 50%{transform:translateY(-9px) rotate(9deg)} }
+@keyframes nucleus-smile { 0%,65%{opacity:0}100%{opacity:1} }
+@keyframes join-glow { 0%{transform:scale(.6);opacity:0}25%{opacity:.55}100%{transform:scale(2.1);opacity:0} }
+@keyframes pair-sway { from{transform:translateY(-4px)}to{transform:translateY(4px)} }
+@keyframes pair-warmth { 50%{fill:#ffe79b;stroke:#ca9d31} }
+@keyframes water-dance { 0%,100%{transform:translateY(0)}25%{transform:translateY(-8px)}75%{transform:translateY(4px)} }
+@keyframes confetti-party { 0%{opacity:0;transform:translateY(45px) scale(.2) rotate(0)}20%{opacity:1}75%{opacity:1}100%{opacity:0;transform:translateY(-60px) scale(1) rotate(var(--twist))} }
+@keyframes touch-pop { 0%{opacity:1;transform:translate(0,0) scale(.4)}100%{opacity:0;transform:translate(var(--spark-x),var(--spark-y)) scale(.7)} }
+@keyframes tickle { 0%,100%{transform:translateY(0)}25%{transform:translateY(-15px) rotate(-5deg)}60%{transform:translateY(-8px) rotate(5deg)} }
+@keyframes happy-chat { from{transform:scaleY(.8)}to{transform:scaleY(1.25)} }
+@keyframes guide-flow { to{stroke-dashoffset:-56} }
+@media(max-width:700px){.neutron-button{width:70px;height:70px}.small-label{font-size:23px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.scene-art,.eyes,.first-nucleus,.button-friend,.particle-core{transform:none}.touch-sparkles,.celebration,.join-flash{display:none}.assembling>.face,.loose>.face{opacity:1}}

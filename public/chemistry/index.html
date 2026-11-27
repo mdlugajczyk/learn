@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eaf6ff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Atom Friends">
+  <meta name="description" content="A gentle first chemistry adventure. Meet hydrogen and oxygen, share electrons, and make water.">
+  <title>Atom Friends · little chemistry</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <button id="home" class="brand" aria-label="Atom Friends home"><span class="brand-mark" aria-hidden="true">⚛</span><span>atom friends<small>LITTLE CHEMISTRY</small></span></button>
+      <div class="tools">
+        <button id="language" class="tool language" aria-label="Switch to Polish">PL</button>
+        <button id="sound" class="tool" aria-label="Turn sound off" aria-pressed="true"></button>
+        <button id="parent" class="tool" aria-label="For grown-ups"></button>
+      </div>
+    </header>
+    <nav id="progress" class="progress" aria-label="Story progress"></nav>
+    <section class="story" aria-labelledby="title">
+      <p id="eyebrow" class="eyebrow"></p>
+      <h1 id="title"></h1>
+      <p id="subtitle" class="subtitle"></p>
+      <div id="stage" class="stage"></div>
+      <div class="narration"><button id="replay" class="tool replay" aria-label="Listen again"></button><p id="caption" aria-live="polite"></p></div>
+    </section>
+    <footer class="controls"><button id="back" class="secondary"></button><span id="hint" class="hint"></span><button id="next" class="primary"></button></footer>
+    <div class="bottomline"><a id="allGames" href="../">All games</a><span id="offline" role="status">Preparing offline play…</span></div>
+  </main>
+  <dialog id="parentDialog"><form method="dialog"><button class="tool close" aria-label="Close">×</button><h2 id="parentTitle"></h2><div id="parentCopy"></div><button id="parentClose" class="primary" value="close"></button></form></dialog>
+  <noscript>This little chemistry adventure needs JavaScript.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

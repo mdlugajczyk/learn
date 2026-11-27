@@ -1,0 +1,180 @@
+import { COPY, EXTRA_AUDIO } from './content.js';
+import { emptyBonds, share, counts, nearbyTarget, toStagePoint, TARGETS, SOURCES } from './engine.js';
+import { hydrogen, oxygen, oxygenNucleus, particle, tag, badge, svg, speaker, muted, grownup, friendButton, face, celebration } from './art.js';
+import { Narrator } from './audio.js';
+
+const $ = id => document.getElementById(id);
+const get = key => { try { return localStorage.getItem(key); } catch { return null; } };
+const set = (key,value) => { try { localStorage.setItem(key,value); } catch {} };
+let lang = get('atom-friends-language') === 'pl' ? 'pl' : 'en';
+let scene = 0, nucleusReady = false, oxygenReady = false, bonds = emptyBonds(), selected = null, drag = null, entered = false, lastSpeech = null;
+let suppressClick = false, offlineReady = false;
+let joiningHydrogen = null;
+let reactionTimer;
+const narrator = new Narrator((active,error) => { $('replay').classList.toggle('speaking',active); $('stage').classList.toggle('is-speaking',active); if(error)$('caption').textContent=c().audioError; });
+narrator.enabled = get('atom-friends-sound') !== 'off';
+const c = () => COPY[lang];
+const stage = $('stage');
+function narrate(id, text) { lastSpeech = { id,text }; $('caption').textContent = text; narrator.speak(lang,id,text); }
+function extra(id) { narrate(id,EXTRA_AUDIO[lang][id]); }
+function moveTo(next) {
+  narrator.stop(); cancelDrag(); scene = next; selected = null;
+  if (scene === 1) nucleusReady = false;
+  if (scene === 4) oxygenReady = false;
+  if (scene === 6) bonds = emptyBonds();
+  render(); if (entered) narrate(`scene-${scene}`,c().scenes[scene].text);
+}
+function render() {
+  document.documentElement.lang = lang;
+  const text = c(), step = text.scenes[scene];
+  $('title').textContent = step.title; $('eyebrow').textContent = step.tag; $('subtitle').textContent = step.sub;
+  $('caption').textContent = step.text; $('parentTitle').textContent = text.parentTitle; $('parentCopy').innerHTML = text.parentCopy;
+  $('parentClose').textContent = text.close; $('parent').setAttribute('aria-label',text.parent); $('replay').setAttribute('aria-label',text.listen);
+  $('parent').innerHTML = grownup; $('replay').innerHTML = speaker;
+  $('language').textContent = lang === 'en' ? 'PL' : 'EN'; $('language').setAttribute('aria-label',lang==='en'?'Switch to Polish':'Zmień na angielski');
+  document.querySelector('.brand small').textContent = text.brand;
+  $('allGames').textContent = text.games; $('offline').textContent = text[offlineReady ? 'offline':'preparing'];
+  $('sound').innerHTML = narrator.enabled ? speaker : muted; $('sound').setAttribute('aria-label',text[narrator.enabled?'soundOn':'soundOff']); $('sound').setAttribute('aria-pressed',String(narrator.enabled));
+  $('progress').innerHTML = text.scenes.slice(1).map((_,i)=>`<span class="step ${scene > i?'passed':''} ${scene===i+1?'current':''}" ${scene===i+1?'aria-current="step"':''}><span class="sr-only">${i+1}: ${text.scenes[i+1].title}</span></span>`).join('');
+  $('progress').hidden = scene === 0;
+  $('back').textContent = text.back; $('back').hidden = scene === 0;
+  $('next').textContent = scene === 0 ? text.start : scene === 7 ? text.again : text.next;
+  $('next').hidden = scene === 1 && !nucleusReady || scene === 4 && !oxygenReady || scene === 6 && bonds.some(value=>value===null);
+  $('hint').textContent = scene === 6 ? text.drag : '';
+  stage.className = `stage scene-${scene}`;
+  draw(); lastSpeech = {id:`scene-${scene}`,text:step.text};
+}
+function control(x,y,cls,label,attrs='',symbol='−') {
+  return `<button class="stage-control ${cls}" style="left:${x/10}%;top:${y/5.4}%" aria-label="${label}" ${attrs}>${symbol}</button>`;
+}
+function draw() {
+  const text=c(); let art='', controls='';
+  if(scene===0) {
+    art=`<ellipse cx="500" cy="450" rx="275" ry="22" class="ground-shadow"/>${hydrogen(280,270,{r:112,orbit:true})}${oxygen(500,190,{mood:'happy',shells:false})}${hydrogen(720,270,{r:112,orbit:true})}<path d="M327 258 442 212M558 212 673 258" class="welcome-bond"/>${tag(280,433,'H')}${tag(500,370,'O')}${tag(720,433,'H')}<text x="145" y="125" class="sparkle">✧</text><text x="825" y="165" class="sparkle">✦</text>`;
+  } else if(scene===1) {
+    art=`<circle cx="500" cy="250" r="89" class="nucleus-dock"/>${tag(500,402,text.nucleus)}${nucleusReady?`<g class="first-nucleus">${particle(500,250,'proton',58)}${face(500,250,'happy',1.2)}</g>`:''}${!nucleusReady?'<path d="M285 255 Q360 160 427 228" class="guide-path"/>':''}${tag(220,385,text.proton)}${tag(795,385,text.neutron)}${tag(795,425,text.neutronLater,'small-label')}${tag(500,465,text.noNeutron,'small-label')}`;
+    if(!nucleusReady) controls=control(220,250,'proton-button',text.put,'data-action="proton"',friendButton('proton'));
+    controls+=control(795,250,'neutron-button',text.meetNeutron,'data-action="neutron"',friendButton('neutron'));
+  } else if(scene===2||scene===3) {
+    art=`${hydrogen(500,255,{r:165,mood:scene===3?'sad':'happy',orbit:true,ghost:scene===3})}${tag(500,492,text.hydrogen)}${tag(245,257,text.nucleus)}<path d="M300 251H443" class="label-line"/>${tag(740,105,text.electron)}<path d="M676 104 550 90" class="label-line"/>${scene===3?badge(735,333,'1 / 2'):''}`;
+  } else if(scene===4) {
+    art=`${oxygenReady?'<circle cx="500" cy="240" r="90" class="join-flash"/>':'<circle cx="500" cy="240" r="90" class="nucleus-dock"/>'}${oxygenNucleus(500,240,{loose:!oxygenReady,assemble:oxygenReady})}${tag(500,465,text.nucleus)}<g transform="translate(160 420)">${particle(0,0,'proton',20)}${tag(0,51,`8 ${text.protons}`)}</g><g transform="translate(840 420)">${particle(0,0,'neutron',20)}${tag(0,51,`8 ${text.neutrons}`)}</g>`;
+    if(!oxygenReady) controls=`<button class="stage-action primary" data-action="oxygen">${text.join}</button>`;
+  } else if(scene===5) {
+    art=`${oxygen(500,260,{orbit:true})}<circle cx="390" cy="370" r="18" class="electron-ghost"/><circle cx="610" cy="370" r="18" class="electron-ghost"/>${tag(500,490,text.oxygen)}${badge(235,230,'2 / 2',true)}${badge(765,350,'6 / 8')}<path d="M285 230H400M710 350 632 338" class="label-line"/>`;
+  } else {
+    const complete = scene===7 || bonds.every(value=>value!==null);
+    const active = scene===7 ? [0,1] : bonds;
+    const nums=counts(active);
+    art=`<ellipse cx="500" cy="491" rx="350" ry="19" class="ground-shadow"/>`;
+    // Hydrogen atoms travel to their chosen bond; a shared pair stays between the nuclei.
+    for(let id=0;id<2;id++) {
+      const target=active.indexOf(id), joined=target!==-1;
+      const x=joined?(target===0?300:700):(id===0?140:860);
+      art+=hydrogen(x,345,{r:100,mood:joined?'happy':'sad',electron:false,arrival:joiningHydrogen===id?{x:(id===0?140:860)-x,y:0}:null});
+      art+=tag(x,485,text.hydrogen)+badge(x,430,`${nums.hydrogen[id]} / 2`,joined);
+    }
+    art+=oxygen(500,210,{mood:complete?'happy':'sad',bonded:active.map(value=>value!==null)});
+    art+=badge(500,425,`${nums.oxygenOuter} / 8`,complete)+tag(500,485,text.oxygen);
+    TARGETS.forEach((target,index)=>{
+      if(active[index]!==null) {
+        art+=`<g class="shared-pair"><rect x="${target.x-37}" y="${target.y-24}" width="74" height="48" rx="24" class="pair-cloud"/>${particle(target.x-15,target.y,'electron',13)}${particle(target.x+15,target.y,'electron',13)}</g>`;
+      } else {
+        art+=`<path d="M${index?785:215} 285 Q${index?730:270} 340 ${target.x} ${target.y}" class="guide-path"/>`;
+        controls+=control(target.x,target.y,`drop-target ${selected!==null?'ready':''}`,lang==='en'?'Share electrons here':'Tutaj podziel się elektronami',`data-target="${index}"`,'<span aria-hidden="true">+ −</span>');
+      }
+    });
+    if(scene===6) SOURCES.forEach((source,id)=>{
+      if(!active.includes(id)) controls+=control(source.x,source.y,`electron-handle ${selected===id?'selected':''}`,`${text.hydrogen}: ${text.electron} ${id+1}`,`data-electron="${id}" aria-pressed="${selected===id}"`);
+    });
+    if(complete) art+=`<text x="500" y="45" class="formula">H₂O</text><text x="170" y="100" class="sparkle">✦</text><text x="810" y="125" class="sparkle">✧</text>${celebration()}`;
+  }
+  stage.innerHTML=svg(`<g class="scene-art ${scene===7?'molecule-dance':''}">${art}</g>`,scene===6?text.drag:text.scenes[scene].sub)+controls;
+}
+function reactToTouch(event) {
+  const canvas=stage.querySelector('svg'); if(!canvas)return;
+  const rect=stage.getBoundingClientRect();
+  const point=event.clientX||event.clientY?toStagePoint(event.clientX,event.clientY,rect):{x:500,y:250};
+  const burst=document.createElementNS('http://www.w3.org/2000/svg','g');
+  burst.setAttribute('transform',`translate(${point.x} ${point.y})`);burst.setAttribute('class','touch-sparkles');burst.setAttribute('aria-hidden','true');
+  burst.innerHTML=Array.from({length:8},(_,i)=>{const angle=i/8*Math.PI*2;return `<circle r="5" class="touch-spark" style="--spark-x:${Math.cos(angle)*70}px;--spark-y:${Math.sin(angle)*70}px" fill="${i%2?'#b3a0e5':'#edbd49'}"/>`;}).join('');
+  canvas.append(burst);setTimeout(()=>burst.remove(),1000);
+  stage.classList.remove('tickled');void stage.offsetWidth;stage.classList.add('tickled');
+  clearTimeout(reactionTimer);reactionTimer=setTimeout(()=>stage.classList.remove('tickled'),850);
+}
+function bond(id,target) {
+  const updated=share(bonds,id,target);
+  if(updated===bonds) return;
+  bonds=updated; selected=null; joiningHydrogen=id; draw(); joiningHydrogen=null;
+  const complete=bonds.every(value=>value!==null);
+  $('next').hidden=!complete; $('hint').textContent=complete?c().done:c().drag;
+  extra(complete?'done':'one');
+}
+function cancelDrag() {
+  if(drag) { try{drag.element.releasePointerCapture(drag.pointerId);}catch{} drag=null; }
+}
+stage.addEventListener('pointerdown',event=>{
+  const button=event.target.closest('[data-electron]');
+  if(!button||drag||event.isPrimary===false||event.button>0) return;
+  const id=Number(button.dataset.electron);
+  drag={id,element:button,pointerId:event.pointerId,start:{x:event.clientX,y:event.clientY},moved:false};
+  selected=id; button.classList.add('selected'); button.setAttribute('aria-pressed','true');
+  stage.querySelectorAll('.drop-target').forEach(target=>target.classList.add('ready'));
+  $('hint').textContent=c().selected;
+  button.setPointerCapture(event.pointerId);
+});
+stage.addEventListener('pointermove',event=>{
+  if(!drag||event.pointerId!==drag.pointerId) return;
+  const dx=event.clientX-drag.start.x,dy=event.clientY-drag.start.y;
+  if(Math.hypot(dx,dy)>8) drag.moved=true;
+  if(!drag.moved) return;
+  event.preventDefault();
+  drag.element.classList.add('dragging'); drag.element.style.transform=`translate(calc(-50% + ${dx}px),calc(-50% + ${dy}px))`;
+  const point=toStagePoint(event.clientX,event.clientY,stage.getBoundingClientRect());
+  const target=nearbyTarget(point,bonds);
+  stage.querySelectorAll('[data-target]').forEach(button=>button.classList.toggle('near',Number(button.dataset.target)===target));
+});
+stage.addEventListener('pointerup',event=>{
+  if(!drag||event.pointerId!==drag.pointerId) return;
+  const {id,moved}=drag; cancelDrag();
+  if(!moved) return;
+  suppressClick=true; setTimeout(()=>suppressClick=false,0);
+  const target=nearbyTarget(toStagePoint(event.clientX,event.clientY,stage.getBoundingClientRect()),bonds);
+  if(target!==null) bond(id,target);
+  else {draw();$('hint').textContent=c().gentle;extra('gentle');}
+});
+stage.addEventListener('pointercancel',()=>{cancelDrag();draw();});
+stage.addEventListener('lostpointercapture',()=>{if(drag){drag=null;draw();}});
+stage.addEventListener('click',event=>{
+  if(suppressClick) return;
+  const button=event.target.closest('button');
+  if(!button){reactToTouch(event);return;}
+  if(button.dataset.action==='proton') {nucleusReady=true;draw();$('next').hidden=false;extra('nucleusReady');}
+  if(button.dataset.action==='oxygen') {oxygenReady=true;draw();$('next').hidden=false;extra('oxygenReady');}
+  if(button.dataset.action==='neutron') {button.classList.remove('waving');void button.offsetWidth;button.classList.add('waving');extra('neutronHello');}
+  if(button.dataset.electron!==undefined) {selected=Number(button.dataset.electron);draw();$('hint').textContent=c().selected;}
+  if(button.dataset.target!==undefined) {
+    const target=Number(button.dataset.target);
+    if(selected!==null) bond(selected,target);
+    else {$('hint').textContent=c().drag;stage.querySelector('.electron-handle')?.focus();}
+  }
+  if(button.dataset.action)reactToTouch(event);
+});
+$('next').addEventListener('click',()=>{entered=true;moveTo(scene===7?6:scene+1);});
+$('back').addEventListener('click',()=>moveTo(Math.max(0,scene-1)));
+$('home').addEventListener('click',()=>moveTo(0));
+$('language').addEventListener('click',()=>{cancelDrag();narrator.stop();lang=lang==='en'?'pl':'en';set('atom-friends-language',lang);render();if(entered)narrate(`scene-${scene}`,c().scenes[scene].text);});
+$('replay').addEventListener('click',()=>{entered=true;draw();if(lastSpeech)narrate(lastSpeech.id,lastSpeech.text);else narrate(`scene-${scene}`,c().scenes[scene].text);});
+$('sound').addEventListener('click',()=>{narrator.enabled=!narrator.enabled;set('atom-friends-sound',narrator.enabled?'on':'off');narrator.stop();$('sound').innerHTML=narrator.enabled?speaker:muted;$('sound').setAttribute('aria-pressed',String(narrator.enabled));$('sound').setAttribute('aria-label',c()[narrator.enabled?'soundOn':'soundOff']);if(narrator.enabled&&entered&&lastSpeech)narrate(lastSpeech.id,lastSpeech.text);});
+$('parent').addEventListener('click',()=>{narrator.stop();cancelDrag();draw();$('parentDialog').showModal();});
+$('parentDialog').addEventListener('click',event=>{if(event.target===$('parentDialog'))$('parentDialog').close();});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){narrator.stop();cancelDrag();draw();}});
+window.addEventListener('blur',()=>{if(drag){cancelDrag();draw();}});
+render();
+if('serviceWorker' in navigator) {
+  navigator.serviceWorker.addEventListener('message',event=>{if(event.data?.type==='CHEMISTRY_OFFLINE_READY'){offlineReady=true;$('offline').textContent=c().offline;}});
+  navigator.serviceWorker.register('./sw.js').then(async registration=>{
+    const ready=await navigator.serviceWorker.ready;
+    ready.active?.postMessage({type:'CHECK_PACK'});
+  }).catch(()=>{$('offline').textContent=c().online;});
+} else $('offline').textContent=c().online;

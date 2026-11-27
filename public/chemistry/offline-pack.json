@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "version": "3a8c86b8ad61",
+  "assets": [
+    {
+      "path": "animations.css",
+      "bytes": 5875,
+      "sha256": "709e2d901d72be06fc2c8e20589b25fad7817529d7d2c65dee2eaec0dc6a8e6b"
+    },
+    {
+      "path": "app.js",
+      "bytes": 14407,
+      "sha256": "f5e9d90d62c4d0e865b2a9cc7ad62b91a1cca197a41a6bc71129e5222ae97c9a"
+    },
+    {
+      "path": "art.js",
+      "bytes": 5447,
+      "sha256": "9228457b1e2e76c120c94f93b1107816cb2629192fba76e442d3fc5146d9b38b"
+    },
+    {
+      "path": "assets/AtkinsonHyperlegibleNext.woff2",
+      "bytes": 48188,
+      "sha256": "abde1ad5cf78b9ac575ef90d991f2e9101eb0b3b6668bde9a00e2e1e27d99afd"
+    },
+    {
+      "path": "assets/icon-192.png",
+      "bytes": 10513,
+      "sha256": "38e14a5118bec072c59842a1d51b60d7f05e334389f3e19340ecf4184f8bc7bd"
+    },
+    {
+      "path": "assets/icon-512.png",
+      "bytes": 30595,
+      "sha256": "0e81342ff4a4291f2fbc28f9f420bbd49f2d8f431a21e8b4531f914e279736b5"
+    },
+    {
+      "path": "assets/icon.svg",
+      "bytes": 522,
+      "sha256": "eb234c8c22c478a82502798e19490d0359d4d98066f654cbab05ae9bc6c8d36d"
+    },
+    {
+      "path": "assets/OFL-Atkinson.txt",
+      "bytes": 4431,
+      "sha256": "aca6a428580965d2297d1b718042dd427c2a9443ece3b0d02d758e161e0c4030"
+    },
+    {
+      "path": "audio.js",
+      "bytes": 1441,
+      "sha256": "7c08d5b952e6ab8c22794bcc9c5b0c57d797ef861b2d677a60ac8ae5f31e1177"
+    },
+    {
+      "path": "audio/en-done.mp3",
+      "bytes": 47272,
+      "sha256": "ff87f4fba515d11a17b75bb4033fcf8d5cece3445c6cb51109d675b221869d34"
+    },
+    {
+      "path": "audio/en-gentle.mp3",
+      "bytes": 56049,
+      "sha256": "d298aedaf5af314c5055f86b4bd831627aae098199ecb8818dae872853499b50"
+    },
+    {
+      "path": "audio/en-neutronHello.mp3",
+      "bytes": 130446,
+      "sha256": "e2ff048dbde6e634bd76a013966907f1a99a273f8b7e8627153eb901e578a165"
+    },
+    {
+      "path": "audio/en-nucleusReady.mp3",
+      "bytes": 85724,
+      "sha256": "68afeb12aeb8d483b5997f014c3968ecf0491c1d595a53f4bc1ab95ce60f49ec"
+    },
+    {
+      "path": "audio/en-one.mp3",
+      "bytes": 44346,
+      "sha256": "ca6cf0ef3b0bde67712756a7600a9dd805fb7e8b961af2ed7fc0d0e6d69a2992"
+    },
+    {
+      "path": "audio/en-oxygenReady.mp3",
+      "bytes": 74439,
+      "sha256": "a6cd7ec086c36c95a3cfc39518be7a57c70ad560357f84d1a49967f5568dc2be"
+    },
+    {
+      "path": "audio/en-scene-0.mp3",
+      "bytes": 108712,
+      "sha256": "d9a7139cfdd46733e28e1837fc8035a9b14919307f1cc9ea0e22eeab108851fa"
+    },
+    {
+      "path": "audio/en-scene-1.mp3",
+      "bytes": 226994,
+      "sha256": "9dfea55aafcd759002120dee90d4645ccf241e866abfddfaca272a69bdca3ced"
+    },
+    {
+      "path": "audio/en-scene-2.mp3",
+      "bytes": 131282,
+      "sha256": "4d383eb38031c8c28e764483a8e98dc0acb4296c75dc3d3101b99db04fb02d08"
+    },
+    {
+      "path": "audio/en-scene-3.mp3",
+      "bytes": 135461,
+      "sha256": "5ae2aad99fa199ff1dd354f066262ddd1e383963e2d675b5a9998cb0600aec96"
+    },
+    {
+      "path": "audio/en-scene-4.mp3",
+      "bytes": 155523,
+      "sha256": "15223251015837917054e1eceb5fb93b144494fc8ae0fe39988d7f29bf0df4cb"
+    },
+    {
+      "path": "audio/en-scene-5.mp3",
+      "bytes": 186034,
+      "sha256": "1d8d9e5919278cf75ff955b1848d91eefad7fe3bce9068a4ac366a190cb4cce8"
+    },
+    {
+      "path": "audio/en-scene-6.mp3",
+      "bytes": 220307,
+      "sha256": "ea780844b781edab9c80f166ef5800fad78ec2886cfa2c2d974397a5660bdb25"
+    },
+    {
+      "path": "audio/en-scene-7.mp3",
+      "bytes": 225323,
+      "sha256": "7be507c7905828950e4ccffd4baad9d9078b176c1ab4a9c628294768c0bd27cf"
+    },
+    {
+      "path": "audio/en-selected.mp3",
+      "bytes": 24702,
+      "sha256": "d825a228a05b8e01a5eb42862311e9fdb917b9a065594e709e1a9600185a83fc"
+    },
+    {
+      "path": "audio/manifest.json",
+      "bytes": 22090,
+      "sha256": "a64d49712e7549d8967c677d7bdf5869211c64a8a0528b6bbb25279021d0bd30"
+    },
+    {
+      "path": "audio/pl-done.mp3",
+      "bytes": 55213,
+      "sha256": "d338217c4b372dbc1b8803f48d0e0c57c63a8f05df81f1f52eade25bd93fa605"
+    },
+    {
+      "path": "audio/pl-gentle.mp3",
+      "bytes": 66498,
+      "sha256": "dd57cf71d53919c0ba859bd714127b31aa0ad31e0c1e6bfeeddbb9b7a14cadc9"
+    },
+    {
+      "path": "audio/pl-neutronHello.mp3",
+      "bytes": 151762,
+      "sha256": "1d4c975f293d664a59f15f52d79fbed9a8b8c7b91e6c775f9b9d56fd12ed3882"
+    },
+    {
+      "path": "audio/pl-nucleusReady.mp3",
+      "bytes": 104950,
+      "sha256": "5c04f09d300feeab87a89953881b6ccdca24fb850ab55c304075d9064fac7d74"
+    },
+    {
+      "path": "audio/pl-one.mp3",
+      "bytes": 61065,
+      "sha256": "6f92971050d86cedd989961b00ec19b529a26cda160cdb87a3482c04e905a3ee"
+    },
+    {
+      "path": "audio/pl-oxygenReady.mp3",
+      "bytes": 91158,
+      "sha256": "7c81c832c593b36d2165050f43490c76ce715524d64ded2dfe040a0ef17484a9"
+    },
+    {
+      "path": "audio/pl-scene-0.mp3",
+      "bytes": 134625,
+      "sha256": "acf65aff4ea9d5fd9ea2cf6d3389da1029a2a1116915ba4b6c2f28d7a4ad2d0e"
+    },
+    {
+      "path": "audio/pl-scene-1.mp3",
+      "bytes": 265447,
+      "sha256": "ece46629565c4939aabb95abae3b84de1277d1f18a03711f40b2d2fdd25af314"
+    },
+    {
+      "path": "audio/pl-scene-2.mp3",
+      "bytes": 167644,
+      "sha256": "4039e3322293e7e9d3dc380d7c86787a9c3250896a5d1d2b3a8ff4a4ffcdbf48"
+    },
+    {
+      "path": "audio/pl-scene-3.mp3",
+      "bytes": 171406,
+      "sha256": "c616d1c7d66c23751050010f9f1bb63846bcddba0517a684667741d8e564a4ce"
+    },
+    {
+      "path": "audio/pl-scene-4.mp3",
+      "bytes": 169734,
+      "sha256": "2be36d7d161a272491388c3339e3b52266103ef440551cfd6fb6b127baeeb844"
+    },
+    {
+      "path": "audio/pl-scene-5.mp3",
+      "bytes": 239533,
+      "sha256": "46b350e14723d2ea39a6b0e0d9ff30fbeb3c31cae9ad816e6788f23f546281a6"
+    },
+    {
+      "path": "audio/pl-scene-6.mp3",
+      "bytes": 250818,
+      "sha256": "291f7eb281988e9d8f2b6788f59b0447d6c39b8d2df83fc490e55994b8645340"
+    },
+    {
+      "path": "audio/pl-scene-7.mp3",
+      "bytes": 261685,
+      "sha256": "f3eb4a7455d3770f1af5d61a92061d6b5b8eed1a41a10609397f4d75bead0005"
+    },
+    {
+      "path": "audio/pl-selected.mp3",
+      "bytes": 45600,
+      "sha256": "14633b5fe2c95ebe7a4210acbf40a1707878037c7eaa0e1bb53b8b9211f1b94a"
+    },
+    {
+      "path": "content.js",
+      "bytes": 10871,
+      "sha256": "6ce9e658220a51f632083225749f86cce9fe7196c4cb7ea72c203bcc1ba55499"
+    },
+    {
+      "path": "engine.js",
+      "bytes": 1295,
+      "sha256": "c4800a22f174434c1050f3e7d6ed2560d45954fa826ad7a977a30572725d0a65"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2494,
+      "sha256": "438c25b9c513903347df91777983bc0cb854eb530d141f8f0ece0af938287353"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 519,
+      "sha256": "b8112016514338a6ca72a28f06a490c7759f66ebfd08acae06fc56e42faa8e1a"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 10213,
+      "sha256": "b1ae25dc562d7660ba94aa03a4c1545081f7606fa938abc6f487f44f0afb6efc"
+    }
+  ],
+  "totalBytes": 4258653
+}

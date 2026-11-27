@@ -1,0 +1,605 @@
+{
+  "provider": "elevenlabs",
+  "entries": [
+    {
+      "lang": "en",
+      "id": "done",
+      "text": "Two shared pairs. Three happy atom friends!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-done.mp3",
+      "hash": "838ec41c8f7bdfc32867deac2419b83201ea75fdf4a81a5d3557d96c73f9c454",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:08.013Z"
+    },
+    {
+      "lang": "en",
+      "id": "gentle",
+      "text": "A little closer to a glowing space. You can also tap!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-gentle.mp3",
+      "hash": "fb7a579fcc4ca12a987baa744af74681e0f44fdae1f3037a57f2c69ee561158f",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:08.115Z"
+    },
+    {
+      "lang": "en",
+      "id": "neutronHello",
+      "text": "Hello! I am a neutron. This hydrogen has no neutrons. Watch for me inside oxygen! Touch the pink proton to build hydrogen.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-neutronHello.mp3",
+      "hash": "6ef78ef28ab8afce3726f66f9908d925cdad9e2ebb7f47097929e08078fed958",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T17:39:12.387Z"
+    },
+    {
+      "lang": "en",
+      "id": "nucleusReady",
+      "text": "Our hydrogen nucleus is ready! One proton, no neutrons. Let’s meet its electron.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-nucleusReady.mp3",
+      "hash": "8b1405c4346b10a031ac708172cd7af40c622c7586f36359c15d2fdfc0079212",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.589Z"
+    },
+    {
+      "lang": "en",
+      "id": "one",
+      "text": "One happy hydrogen! Let’s help the other one.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-one.mp3",
+      "hash": "2dbc16322fa52dd1e844ae8a724814ff5cdc7691dfff45146521901ffa09da91",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.911Z"
+    },
+    {
+      "lang": "en",
+      "id": "oxygenReady",
+      "text": "Eight protons and eight neutrons, all together! This is the nucleus of oxygen.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-oxygenReady.mp3",
+      "hash": "9bdd4d998d705a827d6ff06c3af23859208467f1bdfbf9833aa09af0c269286a",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.872Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-0",
+      "text": "Hello, explorer! Meet our little atom friends. Let’s discover what is inside them, and help them make water.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-0.mp3",
+      "hash": "a10cadf29c877786d7f79428c2f3f4dd2cdcb6f3bf30eb1c7b308de2c08231e2",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:06.681Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-1",
+      "text": "This pink ball is a proton. Touch it! It will be the middle of our hydrogen atom. The middle is called the nucleus. This kind of hydrogen has no neutrons. See the purple neutron waving? We will meet neutrons inside oxygen!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-1.mp3",
+      "hash": "f921751ad0edf1bd543a347af497742e5a573a0687c94a9fecca0490378b16fe",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T17:39:12.576Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-2",
+      "text": "Here comes a tiny electron! It moves around the nucleus. This is hydrogen. We draw a circle to help us see its electron shell.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-2.mp3",
+      "hash": "b131cae3c7d27049b250ff4068bc9226cdeba23a5831f861ddacae8d4ded3dc7",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:06.753Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-3",
+      "text": "In our story, hydrogen feels a little sad. Its shell has one electron, but a full first shell has two. Can we find a friend to share with?",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-3.mp3",
+      "hash": "a82c6b545599e45c69350166f93cbcddbb85405baf9075fd42616ce891130d46",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.083Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-4",
+      "text": "Meet oxygen! Its nucleus has eight protons and eight neutrons. The pink ones are protons. The purple ones are neutrons. Let’s bring them together!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-4.mp3",
+      "hash": "53a9c7d04c9b227365db9c89bd6e26701c21396295fd78a50a17e306bc6df39f",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.198Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-5",
+      "text": "Oxygen has eight electrons. Two are in the first shell. Six are in the second shell. In our story, oxygen feels sad too. A full second shell has eight! It needs two more to share.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-5.mp3",
+      "hash": "772e9f5f2b632e296c6e41a895eac3a97ccbf486b78a0ce67162454426064640",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.279Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-6",
+      "text": "Here are two hydrogens and one oxygen. Let’s share! Move a yellow hydrogen electron to a glowing space near oxygen. Or touch the electron, then touch the space. Oxygen will share an electron too!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-6.mp3",
+      "hash": "59467bcc31ad7dbc95e9e57777e94176d8eb33f4b119d830864d67f9655284a7",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.657Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-7",
+      "text": "You did it! Each hydrogen shares a pair of electrons with oxygen. Each hydrogen now counts two, and oxygen counts eight in its outside shell. They stay together! This tiny team is a water molecule. H, two, O!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-7.mp3",
+      "hash": "f6399f410530c573624f4fe7bda8ed487f68daefd976ced865710bda464e6f2b",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:07.779Z"
+    },
+    {
+      "lang": "en",
+      "id": "selected",
+      "text": "Now touch a glowing space.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-selected.mp3",
+      "hash": "d8b9f1d5a4cbc65ac0fed8257d5236b1e6d61f77482c2f0ff286d3763a43104c",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:08.115Z"
+    },
+    {
+      "lang": "pl",
+      "id": "done",
+      "text": "Dwie wspólne pary. Trzy szczęśliwe atomy!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-done.mp3",
+      "hash": "246a0473eaa99f155725cc84aa420d1dc29204fcb346c589a586980163b1a68e",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:11.712Z"
+    },
+    {
+      "lang": "pl",
+      "id": "gentle",
+      "text": "Trochę bliżej świecącego miejsca. Możesz też dotknąć!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-gentle.mp3",
+      "hash": "c4ddb74a1949b20fbff4279840f5be3e22ab83b193f7a7adb1018e5ec9724814",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:11.914Z"
+    },
+    {
+      "lang": "pl",
+      "id": "neutronHello",
+      "text": "Cześć! Jestem neutronem. Ten wodór nie ma neutronów. Szukaj mnie w jądrze tlenu! Dotknij różowego protonu, żeby zbudować wodór.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-neutronHello.mp3",
+      "hash": "0f81e9dfed8f3108a0ae9d85384e3418dad02b9ae9f97a9ca86106726bfbfb3c",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T17:39:13.039Z"
+    },
+    {
+      "lang": "pl",
+      "id": "nucleusReady",
+      "text": "Jądro wodoru gotowe! Jeden proton, bez neutronów. Poznajmy jego elektron.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-nucleusReady.mp3",
+      "hash": "800ba653f44f41de1cd8cd8dfdd5a5239fbfb10ba665fb3c48ea991a5310af19",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:10.921Z"
+    },
+    {
+      "lang": "pl",
+      "id": "one",
+      "text": "Jeden wodór jest szczęśliwy! Pomóżmy drugiemu.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-one.mp3",
+      "hash": "c972035619cb76a19043d977ddae7c3c5a145ac7bb36cc4e79b45c3155b32252",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:11.528Z"
+    },
+    {
+      "lang": "pl",
+      "id": "oxygenReady",
+      "text": "Osiem protonów i osiem neutronów razem! To jądro tlenu.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-oxygenReady.mp3",
+      "hash": "1862e4a225291df5e7f153c6175e29368411b59516ba0fe106da5baa1049cc0b",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:11.374Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-0",
+      "text": "Cześć, odkrywco! Poznaj naszych atomowych przyjaciół. Zajrzyjmy do ich środka i pomóżmy im stworzyć wodę.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-0.mp3",
+      "hash": "73796203f3d444dbe741386bbb7f3d1f09758cc457fc59301ab940c81135d7b9",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:08.594Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-1",
+      "text": "Ta różowa kulka to proton. Dotknij jej! Będzie środkiem naszego atomu wodoru. Ten środek nazywamy jądrem. Ten rodzaj wodoru nie ma neutronów. Widzisz fioletowy neutron? Spotkamy neutrony w jądrze tlenu!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-1.mp3",
+      "hash": "0828b4f5d8a214c7e3e1efae8460d56659a732a5a87b87e9b8c342203825dc3c",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T17:39:12.793Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-2",
+      "text": "Nadchodzi maleńki elektron! Porusza się wokół jądra. To wodór. Rysujemy kółko, żeby łatwiej zobaczyć jego powłokę elektronową.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-2.mp3",
+      "hash": "ba1d71fd5eb8e5086d58df6266c4d77e577b40e8e876ee7d66031b4e49acb700",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:08.736Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-3",
+      "text": "W naszej bajce wodór jest trochę smutny. Ma jeden elektron, a pełna pierwsza powłoka ma dwa. Znajdziemy przyjaciela, z którym może się podzielić?",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-3.mp3",
+      "hash": "ef92ee48b2b4284d8ee9617a32f7dad93bb19dbc003d915d406e6bdc4b9c2139",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:09.296Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-4",
+      "text": "Poznaj tlen! Jego jądro ma osiem protonów i osiem neutronów. Różowe kulki to protony, a fioletowe to neutrony. Połączmy je!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-4.mp3",
+      "hash": "b33462a3f9b4af9f7c813a0cb71c6d1198144887aabee7ff9d60fe2686c117e2",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:09.446Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-5",
+      "text": "Tlen ma osiem elektronów. Dwa na pierwszej powłoce i sześć na drugiej. W naszej bajce tlen też jest smutny. Pełna druga powłoka ma osiem! Potrzebuje jeszcze dwóch wspólnych elektronów.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-5.mp3",
+      "hash": "a135bd914a80d6d7085949d4473b137e6e2cfefc11e76fde0c561e0f0f463866",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:10.203Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-6",
+      "text": "Oto dwa wodory i jeden tlen. Podzielmy się! Przesuń żółty elektron wodoru do świecącego miejsca przy tlenie. Możesz też dotknąć elektronu, a potem tego miejsca. Tlen też podzieli się elektronem!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-6.mp3",
+      "hash": "45b370eb4714427465bbc14a525a08a60cb8f0d132ece91f9a80f5dde4fe0a82",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:10.418Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-7",
+      "text": "Udało się! Każdy wodór dzieli parę elektronów z tlenem. Każdy wodór liczy teraz dwa, a tlen osiem na zewnętrznej powłoce. Trzymają się razem! Ta mała drużyna to cząsteczka wody. Ha, dwa, o!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-7.mp3",
+      "hash": "1c8285a100c705fe642b0efca4953b9c88fc99c81a595db37d20ed878e1ccb72",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:11.172Z"
+    },
+    {
+      "lang": "pl",
+      "id": "selected",
+      "text": "Teraz dotknij świecącego miejsca.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-selected.mp3",
+      "hash": "35a23210d94bb794612590e685544aab97f620f60234302ff2173c020e162083",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-11-27T13:41:12.020Z"
+    }
+  ]
+}
