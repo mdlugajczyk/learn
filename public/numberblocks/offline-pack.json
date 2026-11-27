@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "number-magic-57875d12dc55",
+  "version": "number-magic-ad68125f4cc0",
   "assetCount": 349,
-  "totalBytes": 12826050,
+  "totalBytes": 12826718,
   "assets": [
     {
       "path": "app.js",
-      "bytes": 70534,
-      "sha256": "7269aa309b8aefc51d5a625e1e5460927138d0bff0be34083b0b374932c50acb"
+      "bytes": 71118,
+      "sha256": "def3a55c8d19ec713167a2439c511241097b2a7adc0b96a2c1eecf5d887876d8"
     },
     {
       "path": "art/playground-stage.webp",
@@ -1736,8 +1736,8 @@
     },
     {
       "path": "missions.css",
-      "bytes": 26843,
-      "sha256": "acba25470cd3ed3515916e33c3bd9fc044a70365ce7a3b9d4d0b71dca93e4039"
+      "bytes": 26927,
+      "sha256": "a1ce296ca17639a07842111b9a7cc31a1087a2819f6bcf8792217d19c5b7f79a"
     },
     {
       "path": "missions.js",

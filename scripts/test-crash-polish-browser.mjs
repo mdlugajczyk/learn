@@ -44,10 +44,10 @@ try {
       });
       assert.ok(opening.onStage, 'Mystery vehicle must start visibly inside the stage');
       await page.screenshot({path:`${output}/${scene}-approach.png`});
-      if (!gentle) await page.waitForFunction(x => {
-        const stage = document.querySelector('.crash-approaching');
+      await page.waitForFunction(({x, gentle}) => {
+        const stage = document.querySelector(gentle ? '.crash-gentle-approaching' : '.crash-approaching');
         return stage && stage.querySelector('.mystery-vehicle').getBoundingClientRect().x > x + 10;
-      }, opening.x, {timeout: 2000});
+      }, {x:opening.x, gentle}, {timeout: 2500});
       await page.locator('.crash-contact').waitFor();
       await page.screenshot({path:`${output}/${scene}-impact.png`});
       const gap = await page.evaluate(() => {

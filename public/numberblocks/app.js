@@ -607,7 +607,10 @@ async function animateCrash(task) {
   const airborne = task.scene === 'plane';
   const startPose = pose(Math.min(8, endX - 12), Math.max(4, endY - (airborne ? 52 : 0)), airborne ? 9 : 0);
   const endPose = pose(endX, endY);
-  vehicle.style.transform = reduced ? endPose : startPose;
+  // Start at the opening pose for every motion preference. The previous
+  // reduced-motion branch initialized the vehicle at impact, so iPads with
+  // Reduce Motion heard the crash while seeing only the already-crashed scene.
+  vehicle.style.transform = startPose;
   vehicle.style.setProperty('--crash-start', startPose);
   vehicle.style.setProperty('--crash-end', endPose);
   stage.style.setProperty('--impact-x', `${wallRect.left - stageRect.left + 5}px`);
@@ -617,9 +620,17 @@ async function animateCrash(task) {
   stage.classList.add('crash-presenting');
   if (reduced) {
     // Reduced motion changes the staging, not the story. Keep the mystery,
-    // contact and split visible instead of jumping directly to the answer.
+    // a gentle approach, contact and split visible instead of jumping directly
+    // to the answer.
     stage.classList.add('crash-gentle');
     if (!await delay(850, token)) return;
+    stage.classList.add('crash-gentle-approaching');
+    audio.crashSound('approach', task.scene);
+    // Let Safari commit the transition style before changing the pose.
+    if (!await delay(32, token)) return;
+    vehicle.style.transform = endPose;
+    if (!await delay(680, token)) return;
+    stage.classList.remove('crash-gentle-approaching');
     stage.classList.add('crash-contact');
     audio.crashSound('impact', task.scene);
     if (!await delay(600, token)) return;

@@ -1,4 +1,4 @@
-const BUILD_VERSION = 'number-magic-57875d12dc55';
+const BUILD_VERSION = 'number-magic-ad68125f4cc0';
 const CACHE_PREFIX = 'tens-number-magic-';
 const PACK_URL = './offline-pack.json';
 let activeCacheName = `${CACHE_PREFIX}${BUILD_VERSION}`;
