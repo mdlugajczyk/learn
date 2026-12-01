@@ -83,13 +83,9 @@ h1, h2, p { margin-top: 0; }
 .join-sign { font-size: 1.8rem; color: #7886a0; }
 .word-lab.hyphenated .units { gap: 0; }
 .word-lab.hyphenated .unit { padding-inline: 0; border-bottom-color: transparent; }
-.stretch, .whole { position: absolute; left: 0; right: 0; text-align: center; opacity: 0; pointer-events: none; font-size: clamp(2.5rem, 11vw, 5.8rem); font-weight: 800; transition: opacity .2s ease, letter-spacing .5s ease, transform .3s ease; }
-.stretch { letter-spacing: .015em; color: var(--blue); }
+.whole { position: absolute; left: 0; right: 0; text-align: center; opacity: 0; pointer-events: none; font-size: clamp(2.5rem, 11vw, 5.8rem); font-weight: 800; transition: opacity .2s ease, transform .3s ease; }
 .whole { font-size: clamp(3.4rem, 15vw, 6.5rem); transform: scale(.9); }
-.word-lab.stretching .units, .word-lab.assembled .units { opacity: 0; }
-.word-lab.stretching .stretch { opacity: 1; }
-.word-lab.collapsing .stretch { letter-spacing: -.05em; transform: scale(.92); }
-.word-lab.assembled .stretch { opacity: 0; }
+.word-lab.assembled .units { opacity: 0; }
 .word-lab.assembled .whole { opacity: 1; transform: scale(1); }
 .blend-track { position: absolute; bottom: 16px; left: 12%; right: 12%; height: 6px; border-radius: 8px; background: #edf0f7; overflow: hidden; }
 .blend-track span { width: calc(var(--blend-progress, 0) * 100%); height: 100%; display: block; background: var(--blue); }

@@ -106,7 +106,7 @@ function characterCards(step, demo = false) {
 function stepMarkup(step) {
   if (step.type === 'meet') return `<p class="little-label">Poznajemy się</p><div class="meet-family">${step.characters.map(name => `<div>${image(name)}<span class="name-tag">${name}</span></div>`).join('')}</div>`;
   if (step.type === 'letter') return `<p class="little-label">Posłuchaj dźwięku</p><button class="big-letter" id="letter" aria-label="Posłuchaj dźwięku litery ${step.target}">${step.target}<span>${icon('speaker')}</span></button>`;
-  if (step.type === 'blend' || step.type === 'word') return `<p class="little-label">${step.type === 'blend' ? 'Łączymy dźwięki' : 'Z kawałków — całe słowo'}</p>${step.type === 'word' && CHARACTERS.includes(step.target) ? image(step.target, 'art word-friend') : ''}<div class="word-lab" id="wordLab"><div class="units">${step.units.map((unit, i) => `${i ? `<span class="join-sign" aria-hidden="true">${step.type === 'word' ? '–' : '+'}</span>` : ''}<span class="unit ${step.type === 'word' ? `syllable-${i}` : ''}" data-unit="${i}">${unit}</span>`).join('')}</div><div class="stretch" aria-hidden="true">${step.type === 'blend' && ['M','L','N'].includes(step.units[0]) ? step.units[0].repeat(4) + step.units[1] : step.units.join('')}</div><strong class="whole" aria-hidden="true">${step.target}</strong><div class="blend-track"><span></span></div></div><div class="model-actions">${button('modelPlay', 'play', 'Pokaż, jak łączymy', 'model-play start')}</div>`;
+  if (step.type === 'blend' || step.type === 'word') return `<p class="little-label">${step.type === 'blend' ? 'Łączymy dźwięki' : 'Z kawałków — całe słowo'}</p>${step.type === 'word' && CHARACTERS.includes(step.target) ? image(step.target, 'art word-friend') : ''}<div class="word-lab" id="wordLab"><div class="units">${step.units.map((unit, i) => `${i ? `<span class="join-sign" aria-hidden="true">${step.type === 'word' ? '–' : '+'}</span>` : ''}<span class="unit ${step.type === 'word' ? `syllable-${i}` : ''}" data-unit="${i}">${unit}</span>`).join('')}</div><strong class="whole" aria-hidden="true">${step.target}</strong><div class="blend-track"><span></span></div></div><div class="model-actions">${button('modelPlay', 'play', 'Pokaż, jak łączymy', 'model-play start')}</div>`;
   if (step.type === 'contrast') return `<p class="little-label">Posłuchaj i znajdź</p><div class="listen-mark">${icon('speaker')}</div><div class="contrast-options">${step.options.map(option => `<button class="syllable-choice" data-answer="${option}">${option}</button>`).join('')}</div>`;
   return `<div class="reading-card"><p class="little-label">${step.type === 'body-demo' ? 'Czytamy dwa słowa' : 'Przeczytaj i dotknij'}</p><h1 class="reading-target ${step.target.includes(' ') ? 'phrase' : ''}">${targetMarkup(step.target)}</h1></div>${characterCards(step, step.type === 'body-demo')}`;
 }
@@ -147,9 +147,7 @@ async function playModel(step, revision) {
   if (step.type === 'blend') {
     // The child hears exactly the displayed sequence: m, then a, then ma.
     // Pre-recorded blend clips were ambiguous ("m… ma") and are not used here.
-    lab.classList.add('stretching');
     await pause(320);
-    lab.classList.add('collapsing');
     if (revision !== token) return;
   } else {
     lab.classList.add('hyphenated');

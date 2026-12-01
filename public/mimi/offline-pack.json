@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "6fd6b661e2ee",
+  "version": "c6d94d25acb2",
   "assets": [
     {
       "path": "app.js",
-      "bytes": 24265,
-      "sha256": "269ad1d805f67bfb4ffea92cadc5f4cafb93b88e2f548275ec66a6730baff256"
+      "bytes": 24016,
+      "sha256": "0e7ecd1fd6435b393a5cdf4fa033bb02afe71b9e6ec2c2988822cb6787627640"
     },
     {
       "path": "assets/AtkinsonHyperlegibleNext.woff2",
@@ -359,9 +359,9 @@
     },
     {
       "path": "styles.css",
-      "bytes": 15129,
-      "sha256": "6b54c7f050962fe2910a80fd73410c9f26a1a6a443153cbf5d9cfc558b99243f"
+      "bytes": 14836,
+      "sha256": "366d19f10817cd7883a744c9aa6f1ad661d34caaca6e2a92fdcdc33ed49909e5"
     }
   ],
-  "totalBytes": 2094635
+  "totalBytes": 2094093
 }
