@@ -1,10 +1,10 @@
 {
-  "version": "8741390c4479",
+  "version": "7284768d37f0",
   "assets": [
     {
       "path": "app.js",
-      "bytes": 6015,
-      "sha256": "0d55acf7889454034c0fc193bd3c2b92ccdf6e13ffaf999e94eafd69c4b97d17"
+      "bytes": 6998,
+      "sha256": "07a55dc2249dcff0c40310827c62ebac3503a37646ddec2d4e590bbbea262df6"
     },
     {
       "path": "art/elves.png",
@@ -30,6 +30,36 @@
       "path": "audio/cars-3-3.mp3",
       "bytes": 71514,
       "sha256": "3d5ef40b37395ca39479bd723a5fb6aede4618c5b3f8deeac96e847588b0d53f"
+    },
+    {
+      "path": "audio/check-train-4-2.mp3",
+      "bytes": 44764,
+      "sha256": "e41d83b7d3e814f8dcde86b2d1a7491b1dfeffb29ad88cfecd2b141b26ddc383"
+    },
+    {
+      "path": "audio/check-train-5-2.mp3",
+      "bytes": 46436,
+      "sha256": "0b22f786431ed9cac56eaea2750317fa190454cb7d4f8b6ccdb680f18a416a76"
+    },
+    {
+      "path": "audio/check-train-6-2.mp3",
+      "bytes": 47690,
+      "sha256": "a951fff26a84664c3f0777eec61c490b50ec0662d13f5b995d697e92fb1aee4c"
+    },
+    {
+      "path": "audio/check-train-7-3.mp3",
+      "bytes": 48526,
+      "sha256": "8fa73bd5b531edcc65c6a459bbf960242390ebde83e60d5fb4e674214e96e9b8"
+    },
+    {
+      "path": "audio/check-train-8-3.mp3",
+      "bytes": 47690,
+      "sha256": "a69cf7f57dc25ccad6de52fd8f382033e479a40a5c842f2c35aa81f41d6dd81b"
+    },
+    {
+      "path": "audio/check-train-9-4.mp3",
+      "bytes": 47690,
+      "sha256": "333f7246b5410d9bcc880eecf5de21b7cfa0c3305efbf7204f38ec2180d277d3"
     },
     {
       "path": "audio/finish.mp3",
@@ -73,8 +103,8 @@
     },
     {
       "path": "audio/manifest.json",
-      "bytes": 4388,
-      "sha256": "47864d18a41b70c072e4153f830634a19894b6b9ec44f2ce06a090940e577b67"
+      "bytes": 5071,
+      "sha256": "e29fc84dce2c3e271891f2e3c861a63849d3a5734137838c22665b92664ac947"
     },
     {
       "path": "audio/praise1.mp3",
@@ -188,8 +218,8 @@
     },
     {
       "path": "catalog.js",
-      "bytes": 2714,
-      "sha256": "e3c8d92945d70005023d5d6d00a2521495d928501413b57a124eb8cb1d71a793"
+      "bytes": 2879,
+      "sha256": "9338e9ffc8c54564b745cafd6051c2a4ca71bd3b2e2f21fcab62b784a0569919"
     },
     {
       "path": "icon.png",
@@ -212,5 +242,5 @@
       "sha256": "191dadfc58322dceb4bd17af766c361b5219d0f4e221ed6665a68786e3f1e653"
     }
   ],
-  "totalBytes": 8692025
+  "totalBytes": 8976652
 }

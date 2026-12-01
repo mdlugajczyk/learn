@@ -100,6 +100,30 @@
       "text": "The elves made three lollipops and three cookies. How many treats altogether?"
     },
     {
+      "id": "check-train-4-2",
+      "text": "So, two and two carriages make how many altogether?"
+    },
+    {
+      "id": "check-train-5-2",
+      "text": "So, two and three carriages make how many altogether?"
+    },
+    {
+      "id": "check-train-6-2",
+      "text": "So, two and four carriages make how many altogether?"
+    },
+    {
+      "id": "check-train-7-3",
+      "text": "So, three and four carriages make how many altogether?"
+    },
+    {
+      "id": "check-train-8-3",
+      "text": "So, three and five carriages make how many altogether?"
+    },
+    {
+      "id": "check-train-9-4",
+      "text": "So, four and five carriages make how many altogether?"
+    },
+    {
       "id": "welcome",
       "text": "Welcome to the Christmas workshop! Can you help the elves get the presents ready?"
     },

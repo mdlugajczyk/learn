@@ -8,6 +8,8 @@ export const tasks = [
   {...make('toys',2,3,'treats-2-3'),pair:'treats'}, {...make('toys',3,2,'treats-3-2'),pair:'treats'}, {...make('toys',3,3,'treats-3-3'),pair:'treats'}
 ];
 export function question(t){const a=numbers[t.a],b=numbers[t.b]; if(t.kind==='train') return `The train needs ${a} carriages. The elves built ${b}. How many more carriages do they need?`; if(t.kind==='gifts') return `One elf wrapped ${a} presents. Another wrapped ${b}. How many presents altogether?`; if(t.pair==='cars')return `The elves made ${a} cars and ${b} teddy bears. How many toys altogether?`; if(t.pair==='treats')return `The elves made ${a} lollipops and ${b} cookies. How many treats altogether?`; return `The elves need ${a} ${t.a===1?'train':'trains'} for boys and ${b} dolls for girls. How many toys altogether?`;}
+export const trainCheckId=t=>`check-${t.id}`;
+export const trainCheckQuestion=t=>`So, ${numbers[t.b]} and ${numbers[t.answer]} carriages make how many altogether?`;
 export const lines = {
  welcome:'Welcome to the Christmas workshop! Can you help the elves get the presents ready?',
  wrong:'Let’s have another look. You can count the toys!',

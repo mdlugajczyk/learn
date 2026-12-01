@@ -1,7 +1,7 @@
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
-import {tasks,question,lines} from '../public/christmas/catalog.js';
+import {tasks,question,lines,trainCheckId,trainCheckQuestion} from '../public/christmas/catalog.js';
 const key=process.env.ELEVENLABS_API_KEY||(await readFile(process.env.ELEVENLABS_API_KEY_FILE,'utf8')).trim();
-const entries=[...tasks.map(t=>({id:t.id,text:question(t)})),...Object.entries(lines).map(([id,text])=>({id,text}))];
+const entries=[...tasks.map(t=>({id:t.id,text:question(t)})),...tasks.filter(t=>t.kind==='train').map(t=>({id:trainCheckId(t),text:trainCheckQuestion(t)})),...Object.entries(lines).map(([id,text])=>({id,text}))];
 await mkdir('public/christmas/audio',{recursive:true});
 for(const [i,e] of entries.entries()){
  if(process.env.CHRISTMAS_AUDIO_PREFIX&&!e.id.startsWith(process.env.CHRISTMAS_AUDIO_PREFIX))continue;
