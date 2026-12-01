@@ -1,5 +1,5 @@
 {
-  "version": "0e05b20f564b",
+  "version": "8741390c4479",
   "assets": [
     {
       "path": "app.js",
@@ -73,8 +73,8 @@
     },
     {
       "path": "audio/manifest.json",
-      "bytes": 4446,
-      "sha256": "0ae59fb63a6617e3b8517a2a46c206776573c89257033eaf799e2bd6a4605b2c"
+      "bytes": 4388,
+      "sha256": "47864d18a41b70c072e4153f830634a19894b6b9ec44f2ce06a090940e577b67"
     },
     {
       "path": "audio/praise1.mp3",
@@ -103,33 +103,33 @@
     },
     {
       "path": "audio/toys-1-2.mp3",
-      "bytes": 85724,
-      "sha256": "9655bfcd8ea2d3503d8ab91ca55040ba7fcff56769e84cb7529d7494e5b71133"
+      "bytes": 76947,
+      "sha256": "cf26736df47ef86690524345b386d5529148fbe459589eaaf371dd29e544a484"
     },
     {
       "path": "audio/toys-2-2.mp3",
-      "bytes": 84470,
-      "sha256": "dd470f8ff5dedca92f58a38747a90eec2fc32ba3519211b3a6190cb3a2eebcd0"
+      "bytes": 73185,
+      "sha256": "ab5f4cac8c6cc43500ab2eaeb91bb9a4bc0ccbdf52f7abe06cac4bdc68ac22bb"
     },
     {
       "path": "audio/toys-2-3.mp3",
-      "bytes": 84470,
-      "sha256": "b554afabe815f4599a4b195768838e9a963f73ed6c21749f5261552493db4527"
+      "bytes": 72350,
+      "sha256": "bf600530fff65b742f6f50d9b6e926cad73d3f8ec8911c6fd5736f4d9c986615"
     },
     {
       "path": "audio/toys-3-3.mp3",
-      "bytes": 85724,
-      "sha256": "22d32b6c2c3824371f67233af066d4561475f7660d0a71129968359ba1037fa8"
+      "bytes": 75275,
+      "sha256": "d403b02355ecd18045701d14bbcdaf3ba9030f888eb3890bc9cb819c4874ffdc"
     },
     {
       "path": "audio/toys-3-4.mp3",
-      "bytes": 85724,
-      "sha256": "981327f8dbd9218906c9451c25d286bf082e12335c23a701fe00a44f7c5455bd"
+      "bytes": 74439,
+      "sha256": "d777f30640a48c609b8bbf6deafd4997a3442b62f60a6c692b8d0ae4269c34fd"
     },
     {
       "path": "audio/toys-4-4.mp3",
-      "bytes": 84888,
-      "sha256": "42704e5acafccd75218c5dac4e1fb04eeeb9032662da12cd97f20c301ad641fa"
+      "bytes": 76947,
+      "sha256": "c5be43fc78b4fc6fa5005f68365d3248ee3b77a6b82f323ae88ee166d605e1df"
     },
     {
       "path": "audio/train-4-2.mp3",
@@ -188,8 +188,8 @@
     },
     {
       "path": "catalog.js",
-      "bytes": 2743,
-      "sha256": "6b229d2611e2c08b03d967336090fdd43519f4f2517e16ffa111b3bead7565fc"
+      "bytes": 2714,
+      "sha256": "e3c8d92945d70005023d5d6d00a2521495d928501413b57a124eb8cb1d71a793"
     },
     {
       "path": "icon.png",
@@ -212,5 +212,5 @@
       "sha256": "191dadfc58322dceb4bd17af766c361b5219d0f4e221ed6665a68786e3f1e653"
     }
   ],
-  "totalBytes": 8753969
+  "totalBytes": 8692025
 }

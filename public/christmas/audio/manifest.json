@@ -53,27 +53,27 @@
     },
     {
       "id": "toys-1-2",
-      "text": "The elves need one train for one boy and two dolls for two girls. How many toys altogether?"
+      "text": "The elves need one train for boys and two dolls for girls. How many toys altogether?"
     },
     {
       "id": "toys-2-2",
-      "text": "The elves need two trains for two boys and two dolls for two girls. How many toys altogether?"
+      "text": "The elves need two trains for boys and two dolls for girls. How many toys altogether?"
     },
     {
       "id": "toys-2-3",
-      "text": "The elves need two trains for two boys and three dolls for three girls. How many toys altogether?"
+      "text": "The elves need two trains for boys and three dolls for girls. How many toys altogether?"
     },
     {
       "id": "toys-3-3",
-      "text": "The elves need three trains for three boys and three dolls for three girls. How many toys altogether?"
+      "text": "The elves need three trains for boys and three dolls for girls. How many toys altogether?"
     },
     {
       "id": "toys-3-4",
-      "text": "The elves need three trains for three boys and four dolls for four girls. How many toys altogether?"
+      "text": "The elves need three trains for boys and four dolls for girls. How many toys altogether?"
     },
     {
       "id": "toys-4-4",
-      "text": "The elves need four trains for four boys and four dolls for four girls. How many toys altogether?"
+      "text": "The elves need four trains for boys and four dolls for girls. How many toys altogether?"
     },
     {
       "id": "cars-2-3",
