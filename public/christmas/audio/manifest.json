@@ -100,6 +100,78 @@
       "text": "The elves made three lollipops and three cookies. How many treats altogether?"
     },
     {
+      "id": "train-10-4",
+      "text": "The train needs ten carriages. The elves built four. How many more carriages do they need?"
+    },
+    {
+      "id": "train-9-3",
+      "text": "The train needs nine carriages. The elves built three. How many more carriages do they need?"
+    },
+    {
+      "id": "gifts-4-5",
+      "text": "One elf wrapped four presents. Another wrapped five. How many presents altogether?"
+    },
+    {
+      "id": "gifts-5-4",
+      "text": "One elf wrapped five presents. Another wrapped four. How many presents altogether?"
+    },
+    {
+      "id": "gifts-5-5",
+      "text": "One elf wrapped five presents. Another wrapped five. How many presents altogether?"
+    },
+    {
+      "id": "gifts-3-6",
+      "text": "One elf wrapped three presents. Another wrapped six. How many presents altogether?"
+    },
+    {
+      "id": "toys-4-5",
+      "text": "The elves need four trains for boys and five dolls for girls. How many toys altogether?"
+    },
+    {
+      "id": "toys-5-4",
+      "text": "The elves need five trains for boys and four dolls for girls. How many toys altogether?"
+    },
+    {
+      "id": "toys-5-5",
+      "text": "The elves need five trains for boys and five dolls for girls. How many toys altogether?"
+    },
+    {
+      "id": "cars-4-5",
+      "text": "The elves made four cars and five teddy bears. How many toys altogether?"
+    },
+    {
+      "id": "three-1-1-1",
+      "text": "Three elves wrapped presents. One wrapped one, another wrapped one, and the last wrapped one. How many presents altogether?"
+    },
+    {
+      "id": "three-1-1-2",
+      "text": "Three elves wrapped presents. One wrapped one, another wrapped one, and the last wrapped two. How many presents altogether?"
+    },
+    {
+      "id": "three-1-2-1",
+      "text": "Three elves wrapped presents. One wrapped one, another wrapped two, and the last wrapped one. How many presents altogether?"
+    },
+    {
+      "id": "three-2-1-1",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped one, and the last wrapped one. How many presents altogether?"
+    },
+    {
+      "id": "three-1-2-2",
+      "text": "Three elves wrapped presents. One wrapped one, another wrapped two, and the last wrapped two. How many presents altogether?"
+    },
+    {
+      "id": "three-2-1-2",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped one, and the last wrapped two. How many presents altogether?"
+    },
+    {
+      "id": "three-2-2-1",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped two, and the last wrapped one. How many presents altogether?"
+    },
+    {
+      "id": "three-1-1-3",
+      "text": "Three elves wrapped presents. One wrapped one, another wrapped one, and the last wrapped three. How many presents altogether?"
+    },
+    {
       "id": "check-train-4-2",
       "text": "So, two and two carriages make how many altogether?"
     },
@@ -122,6 +194,14 @@
     {
       "id": "check-train-9-4",
       "text": "So, four and five carriages make how many altogether?"
+    },
+    {
+      "id": "check-train-10-4",
+      "text": "So, four and six carriages make how many altogether?"
+    },
+    {
+      "id": "check-train-9-3",
+      "text": "So, three and six carriages make how many altogether?"
     },
     {
       "id": "welcome",

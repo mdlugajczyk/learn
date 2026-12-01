@@ -1,10 +1,10 @@
 {
-  "version": "7284768d37f0",
+  "version": "b5ef59cb6875",
   "assets": [
     {
       "path": "app.js",
-      "bytes": 6998,
-      "sha256": "07a55dc2249dcff0c40310827c62ebac3503a37646ddec2d4e590bbbea262df6"
+      "bytes": 8140,
+      "sha256": "354cb41b582964025667026440c9bb95bcbdecd9d301f4acba705d4826742087"
     },
     {
       "path": "art/elves.png",
@@ -32,6 +32,16 @@
       "sha256": "3d5ef40b37395ca39479bd723a5fb6aede4618c5b3f8deeac96e847588b0d53f"
     },
     {
+      "path": "audio/cars-4-5.mp3",
+      "bytes": 71096,
+      "sha256": "096dafd9f1d8aecde162ba1626d5253e4c4030f571dc8b19eab5ea762b9b062e"
+    },
+    {
+      "path": "audio/check-train-10-4.mp3",
+      "bytes": 49362,
+      "sha256": "850d01c1be24fba0420faabb086ceb0354508a3b3e9a3ee08642022013eb968d"
+    },
+    {
       "path": "audio/check-train-4-2.mp3",
       "bytes": 44764,
       "sha256": "e41d83b7d3e814f8dcde86b2d1a7491b1dfeffb29ad88cfecd2b141b26ddc383"
@@ -55,6 +65,11 @@
       "path": "audio/check-train-8-3.mp3",
       "bytes": 47690,
       "sha256": "a69cf7f57dc25ccad6de52fd8f382033e479a40a5c842f2c35aa81f41d6dd81b"
+    },
+    {
+      "path": "audio/check-train-9-3.mp3",
+      "bytes": 48526,
+      "sha256": "b81f70a336429797478b7440248985b8588bfa01fc1d862c0a25bac98f09dbe8"
     },
     {
       "path": "audio/check-train-9-4.mp3",
@@ -92,9 +107,29 @@
       "sha256": "df451b23f9055e589a66b2a6432025de1a2d6b7b855c046c4ca2f7d035a90e8f"
     },
     {
+      "path": "audio/gifts-3-6.mp3",
+      "bytes": 80709,
+      "sha256": "a9e415cfbcf36575acc8572b0a97eaf20b57568f8ed903445632cc2ef791a781"
+    },
+    {
       "path": "audio/gifts-4-4.mp3",
       "bytes": 76111,
       "sha256": "02817c3aea80037133ff441fd4ffb7ddca4abbf43a99c0289c8a327ffb5e6e76"
+    },
+    {
+      "path": "audio/gifts-4-5.mp3",
+      "bytes": 83634,
+      "sha256": "11f710d82f4f2da2660afefd08de10da22ffeb489c472d093d73ea70481cf419"
+    },
+    {
+      "path": "audio/gifts-5-4.mp3",
+      "bytes": 79873,
+      "sha256": "e782471700050bfa126c1464df476298cce464f41532aea4f114ffc7ee72c7d6"
+    },
+    {
+      "path": "audio/gifts-5-5.mp3",
+      "bytes": 80709,
+      "sha256": "1b309bc1272aa5f99ae810ccb7a854f506a17012fd0b5fb5c52f139463591ded"
     },
     {
       "path": "audio/help.mp3",
@@ -103,8 +138,8 @@
     },
     {
       "path": "audio/manifest.json",
-      "bytes": 5071,
-      "sha256": "e29fc84dce2c3e271891f2e3c861a63849d3a5734137838c22665b92664ac947"
+      "bytes": 8131,
+      "sha256": "aea6f4f44702d59e48fc8b2d5a555128fa74332d918608fbb5af4e2210ee2670"
     },
     {
       "path": "audio/praise1.mp3",
@@ -130,6 +165,46 @@
       "path": "audio/praise5.mp3",
       "bytes": 38913,
       "sha256": "6d66338226ec500de804ada791e0402c1f69024d777aef25775f51e98dbe947c"
+    },
+    {
+      "path": "audio/three-1-1-1.mp3",
+      "bytes": 111638,
+      "sha256": "e67b7e92bec3da515617f52e234f823a8fd8ce58c2892815bd4799c05abb0614"
+    },
+    {
+      "path": "audio/three-1-1-2.mp3",
+      "bytes": 112474,
+      "sha256": "ae34a86715cacfb7e59f0a53cef8a97b4a9e168042d14ac7748fb240b8280c7d"
+    },
+    {
+      "path": "audio/three-1-1-3.mp3",
+      "bytes": 118325,
+      "sha256": "777a904b24051e57305336184def9e3ce534ebe0f9653749d76d6b56f7e15ef1"
+    },
+    {
+      "path": "audio/three-1-2-1.mp3",
+      "bytes": 117071,
+      "sha256": "d4d64010bdb4277aecde2d68a74458547989262e74827aba861c3cffac228307"
+    },
+    {
+      "path": "audio/three-1-2-2.mp3",
+      "bytes": 111638,
+      "sha256": "7113204ac53863702ef54b55bf4b1d486ff98ad08ab9beecf1c8a94e48aad4fa"
+    },
+    {
+      "path": "audio/three-2-1-1.mp3",
+      "bytes": 114563,
+      "sha256": "dd4b33ed46197828c8c8887fe6fa28fd28f29d79e4e391a7cbc796a33d5586b4"
+    },
+    {
+      "path": "audio/three-2-1-2.mp3",
+      "bytes": 119997,
+      "sha256": "3ef296aed4365d24731a724718b94dcbe261c54367742880b5a40a9820b8134f"
+    },
+    {
+      "path": "audio/three-2-2-1.mp3",
+      "bytes": 120833,
+      "sha256": "6c3297a943b3928a03e4bfb1463e3954b622700baba71db6c119ff95332e7537"
     },
     {
       "path": "audio/toys-1-2.mp3",
@@ -162,6 +237,26 @@
       "sha256": "c5be43fc78b4fc6fa5005f68365d3248ee3b77a6b82f323ae88ee166d605e1df"
     },
     {
+      "path": "audio/toys-4-5.mp3",
+      "bytes": 74439,
+      "sha256": "57bcb050e929504cad4773a8f5457d4b125781f9e5e1b2115d6c520ef8f2c814"
+    },
+    {
+      "path": "audio/toys-5-4.mp3",
+      "bytes": 74439,
+      "sha256": "9d6ba671701a0d24c46f7be9b6651952a2e41f7f17884919afca1d9851b52038"
+    },
+    {
+      "path": "audio/toys-5-5.mp3",
+      "bytes": 80709,
+      "sha256": "753442479b29ffc4dce6367cafd7c6664b86732511d187c34edcef25c799a51a"
+    },
+    {
+      "path": "audio/train-10-4.mp3",
+      "bytes": 86560,
+      "sha256": "b02eeab42f41153058ae2762084ceb61e861d3acfc0fa295524acf8dfda3fe42"
+    },
+    {
       "path": "audio/train-4-2.mp3",
       "bytes": 87396,
       "sha256": "bd48034a17e1365be995682309a15178887381d34ac65224a4f16945a6ea70b0"
@@ -185,6 +280,11 @@
       "path": "audio/train-8-3.mp3",
       "bytes": 84888,
       "sha256": "7692fcc5a30070969129fd8053fd5409b5f2a92fdd038374c985cacb533a6d67"
+    },
+    {
+      "path": "audio/train-9-3.mp3",
+      "bytes": 81963,
+      "sha256": "8e2240678dd1e734b7b09f5d3e9d49f91711b3082de96fcdc12a1c9ca9a479f5"
     },
     {
       "path": "audio/train-9-4.mp3",
@@ -218,8 +318,8 @@
     },
     {
       "path": "catalog.js",
-      "bytes": 2879,
-      "sha256": "9338e9ffc8c54564b745cafd6051c2a4ca71bd3b2e2f21fcab62b784a0569919"
+      "bytes": 4729,
+      "sha256": "fec12d25c7d4704931b34778723a822803b1eefa76ea38085c5a78e5c8bdb14a"
     },
     {
       "path": "icon.png",
@@ -228,8 +328,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2247,
-      "sha256": "eef701005f0069cd7b51583b5592ecb4e8820e2ab01fe9bf3cd7ea326981bea1"
+      "bytes": 3236,
+      "sha256": "c436ba9e269900fe8f05a4d24fa1720cb440818066f15cf5dbad875fcf6ce39d"
     },
     {
       "path": "manifest.webmanifest",
@@ -238,9 +338,9 @@
     },
     {
       "path": "style.css",
-      "bytes": 6228,
-      "sha256": "191dadfc58322dceb4bd17af766c361b5219d0f4e221ed6665a68786e3f1e653"
+      "bytes": 7206,
+      "sha256": "3af28a1a06538fbd0d3bcd613256e9a673a7f6cab0885b5e0c5276802d475142"
     }
   ],
-  "totalBytes": 8976652
+  "totalBytes": 10803229
 }
