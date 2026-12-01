@@ -18,7 +18,7 @@ const icons = {
 };
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]}</svg>`;
 const button = (id, name, label, className = 'icon') => `<button id="${id}" class="${className}" aria-label="${label}">${icon(name)}</button>`;
-const image = (name, className = 'art', alt = '') => `<img class="${className}" src="assets/${name.toLowerCase()}.webp" alt="${alt}" draggable="false">`;
+const image = (name, className = 'art', alt = '') => `<img class="${className}" src="assets/${name === 'MIMI' ? 'mimi-christmas' : name.toLowerCase()}.webp" alt="${alt}" draggable="false">`;
 const pause = ms => new Promise(resolve => setTimeout(resolve, progress.settings.motion ? ms : Math.min(ms, 120)));
 const current = () => progress.active?.steps[progress.active.index];
 const stepState = () => progress.active.states[progress.active.index] ??= { mistakes: 0, assisted: false, done: false };

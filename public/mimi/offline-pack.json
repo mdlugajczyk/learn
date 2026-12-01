@@ -1,16 +1,21 @@
 {
   "schemaVersion": 1,
-  "version": "c6d94d25acb2",
+  "version": "43906774595a",
   "assets": [
     {
       "path": "app.js",
-      "bytes": 24016,
-      "sha256": "0e7ecd1fd6435b393a5cdf4fa033bb02afe71b9e6ec2c2988822cb6787627640"
+      "bytes": 24053,
+      "sha256": "9297c941f4f0dd08b2177555ccf1a87b5c3da4c95578e9fa1417497862699ab0"
     },
     {
       "path": "assets/AtkinsonHyperlegibleNext.woff2",
       "bytes": 48188,
       "sha256": "abde1ad5cf78b9ac575ef90d991f2e9101eb0b3b6668bde9a00e2e1e27d99afd"
+    },
+    {
+      "path": "assets/christmas-workshop.webp",
+      "bytes": 182744,
+      "sha256": "de36fd4084af0ef4505905694dc37ad73167ec82c3b4632debb47d19d17eee4a"
     },
     {
       "path": "assets/icon-192.png",
@@ -46,6 +51,11 @@
       "path": "assets/mama.webp",
       "bytes": 21566,
       "sha256": "631682150734cabdd52858d1ed4a824db182af8d1fb44ddfba3d243b016f25d8"
+    },
+    {
+      "path": "assets/mimi-christmas.webp",
+      "bytes": 23422,
+      "sha256": "73dd8f4f1e925ec0063fdd752803978803d43d9d63870038ae739481bd81ae42"
     },
     {
       "path": "assets/mimi-noga.webp",
@@ -359,9 +369,9 @@
     },
     {
       "path": "styles.css",
-      "bytes": 14836,
-      "sha256": "366d19f10817cd7883a744c9aa6f1ad661d34caaca6e2a92fdcdc33ed49909e5"
+      "bytes": 15144,
+      "sha256": "a637f0e384bf6ea9111036088d6c4560c6d1ab16fadb6470ab6d19063da4bfb8"
     }
   ],
-  "totalBytes": 2094093
+  "totalBytes": 2300604
 }
