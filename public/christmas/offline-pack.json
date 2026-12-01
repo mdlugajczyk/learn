@@ -1,0 +1,216 @@
+{
+  "version": "0e05b20f564b",
+  "assets": [
+    {
+      "path": "app.js",
+      "bytes": 6015,
+      "sha256": "0d55acf7889454034c0fc193bd3c2b92ccdf6e13ffaf999e94eafd69c4b97d17"
+    },
+    {
+      "path": "art/elves.png",
+      "bytes": 2813243,
+      "sha256": "f6b6560ab6e0da54a10c877ab81dc4be82411c2577ce3b96c190a821f4407364"
+    },
+    {
+      "path": "art/workshop.png",
+      "bytes": 2972616,
+      "sha256": "fea7fb7f5e7a168d52a42f42edfb266a163c0308e89577de5cef87abb4e56eff"
+    },
+    {
+      "path": "audio/cars-2-3.mp3",
+      "bytes": 71514,
+      "sha256": "3f87beac00648d147881b29b5cb2f7abc2d12ebcd3975e13f76d5aae92344af3"
+    },
+    {
+      "path": "audio/cars-3-2.mp3",
+      "bytes": 69424,
+      "sha256": "2b946735c72607bfbe19cbab2ee675a79377e11bb64f441ff204055508cbc604"
+    },
+    {
+      "path": "audio/cars-3-3.mp3",
+      "bytes": 71514,
+      "sha256": "3d5ef40b37395ca39479bd723a5fb6aede4618c5b3f8deeac96e847588b0d53f"
+    },
+    {
+      "path": "audio/finish.mp3",
+      "bytes": 71514,
+      "sha256": "2286b0e21c5935443c88a47822e6c4de0d4368140106bb91780a7b6a900221ea"
+    },
+    {
+      "path": "audio/gifts-1-2.mp3",
+      "bytes": 79873,
+      "sha256": "b04c840c9328bb42071ed1fdd30da69d7922af3f6c55a701b13555a7d13a5bdf"
+    },
+    {
+      "path": "audio/gifts-2-2.mp3",
+      "bytes": 76947,
+      "sha256": "7102288e86a2f5b4b523fbee01887889830486ae0d8d1cbae827187df69b3511"
+    },
+    {
+      "path": "audio/gifts-2-3.mp3",
+      "bytes": 79037,
+      "sha256": "1cf4ff6b349780b9b05d190ed6d7f8d166aaeed7a04563d3b1df97d42eafab27"
+    },
+    {
+      "path": "audio/gifts-3-3.mp3",
+      "bytes": 80709,
+      "sha256": "5f37d5aca9cb3aaa91454c09ec317e69a40eb7a946cb26b2306a0345a901ad9c"
+    },
+    {
+      "path": "audio/gifts-3-4.mp3",
+      "bytes": 80709,
+      "sha256": "df451b23f9055e589a66b2a6432025de1a2d6b7b855c046c4ca2f7d035a90e8f"
+    },
+    {
+      "path": "audio/gifts-4-4.mp3",
+      "bytes": 76111,
+      "sha256": "02817c3aea80037133ff441fd4ffb7ddca4abbf43a99c0289c8a327ffb5e6e76"
+    },
+    {
+      "path": "audio/help.mp3",
+      "bytes": 46436,
+      "sha256": "9c9f4176498d6135a1f6a7b607464ac0f3a481df3f01cc503d2d60ad27b7a8ca"
+    },
+    {
+      "path": "audio/manifest.json",
+      "bytes": 4446,
+      "sha256": "0ae59fb63a6617e3b8517a2a46c206776573c89257033eaf799e2bd6a4605b2c"
+    },
+    {
+      "path": "audio/praise1.mp3",
+      "bytes": 47272,
+      "sha256": "409949de01a1e2bbd88fd6ff5753a40593a731ac37a20a33e4c352fdf2845a4d"
+    },
+    {
+      "path": "audio/praise2.mp3",
+      "bytes": 40585,
+      "sha256": "604188f8372d0450c886c1634ca30dcac1687f1965b008e8d7491362c148a7b1"
+    },
+    {
+      "path": "audio/praise3.mp3",
+      "bytes": 50198,
+      "sha256": "125ae225a60635306c397160e723a0d1ef0d42a7804548ed80e3741308af40c7"
+    },
+    {
+      "path": "audio/praise4.mp3",
+      "bytes": 45600,
+      "sha256": "0db562307b869541d7d0fca3c6dcf5b877bd84bdbbfe140c1d969a5fd86db0c9"
+    },
+    {
+      "path": "audio/praise5.mp3",
+      "bytes": 38913,
+      "sha256": "6d66338226ec500de804ada791e0402c1f69024d777aef25775f51e98dbe947c"
+    },
+    {
+      "path": "audio/toys-1-2.mp3",
+      "bytes": 85724,
+      "sha256": "9655bfcd8ea2d3503d8ab91ca55040ba7fcff56769e84cb7529d7494e5b71133"
+    },
+    {
+      "path": "audio/toys-2-2.mp3",
+      "bytes": 84470,
+      "sha256": "dd470f8ff5dedca92f58a38747a90eec2fc32ba3519211b3a6190cb3a2eebcd0"
+    },
+    {
+      "path": "audio/toys-2-3.mp3",
+      "bytes": 84470,
+      "sha256": "b554afabe815f4599a4b195768838e9a963f73ed6c21749f5261552493db4527"
+    },
+    {
+      "path": "audio/toys-3-3.mp3",
+      "bytes": 85724,
+      "sha256": "22d32b6c2c3824371f67233af066d4561475f7660d0a71129968359ba1037fa8"
+    },
+    {
+      "path": "audio/toys-3-4.mp3",
+      "bytes": 85724,
+      "sha256": "981327f8dbd9218906c9451c25d286bf082e12335c23a701fe00a44f7c5455bd"
+    },
+    {
+      "path": "audio/toys-4-4.mp3",
+      "bytes": 84888,
+      "sha256": "42704e5acafccd75218c5dac4e1fb04eeeb9032662da12cd97f20c301ad641fa"
+    },
+    {
+      "path": "audio/train-4-2.mp3",
+      "bytes": 87396,
+      "sha256": "bd48034a17e1365be995682309a15178887381d34ac65224a4f16945a6ea70b0"
+    },
+    {
+      "path": "audio/train-5-2.mp3",
+      "bytes": 87396,
+      "sha256": "e6805bf69e9fb4648f2357d128ea7b9d8330198c41091268639bfe340501d944"
+    },
+    {
+      "path": "audio/train-6-2.mp3",
+      "bytes": 84888,
+      "sha256": "ad7f0437dd8de9c91e80222830566f0d219234a510d782052af8bcbb9bc93316"
+    },
+    {
+      "path": "audio/train-7-3.mp3",
+      "bytes": 81963,
+      "sha256": "d7541b009fbf7e3407709282deb846d00718e24edc6eaf74bc53edb1025ee4a3"
+    },
+    {
+      "path": "audio/train-8-3.mp3",
+      "bytes": 84888,
+      "sha256": "7692fcc5a30070969129fd8053fd5409b5f2a92fdd038374c985cacb533a6d67"
+    },
+    {
+      "path": "audio/train-9-4.mp3",
+      "bytes": 84888,
+      "sha256": "4ec1295dc52116f8e17cc1f88632709805f316338f20c075259c7b77c2b3e6ba"
+    },
+    {
+      "path": "audio/treats-2-3.mp3",
+      "bytes": 75275,
+      "sha256": "ddd6b5f3bfc109a92e26409198179915c86c6a7bdd84037047af17bff0ac2372"
+    },
+    {
+      "path": "audio/treats-3-2.mp3",
+      "bytes": 70260,
+      "sha256": "d56aeb804e1caa83ea41d3d7be40d17d3785d90f52f3b2565917e11ba526c013"
+    },
+    {
+      "path": "audio/treats-3-3.mp3",
+      "bytes": 74021,
+      "sha256": "50408387924549ed4ae71768f58c7964b6d2290ca2d107ac8b0eebc95900c544"
+    },
+    {
+      "path": "audio/welcome.mp3",
+      "bytes": 73185,
+      "sha256": "67cb8a32cf2d6b635fdda5efdc8a02aadfce28738fef935096bcd76de7eb4167"
+    },
+    {
+      "path": "audio/wrong.mp3",
+      "bytes": 51452,
+      "sha256": "36d3b270b9fa18796575e532227cf9b7e1d93afc5754f49ac79ef7937f2dd2f0"
+    },
+    {
+      "path": "catalog.js",
+      "bytes": 2743,
+      "sha256": "6b229d2611e2c08b03d967336090fdd43519f4f2517e16ffa111b3bead7565fc"
+    },
+    {
+      "path": "icon.png",
+      "bytes": 553220,
+      "sha256": "3fb1f4549882e331b19de5dca85be08b9b023e8d41e994bd764423ccd2367a28"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2247,
+      "sha256": "eef701005f0069cd7b51583b5592ecb4e8820e2ab01fe9bf3cd7ea326981bea1"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 243,
+      "sha256": "10783b2cd51ff3ed19d59611201575206601366ce402ebc713d3a0b3b77886f3"
+    },
+    {
+      "path": "style.css",
+      "bytes": 6228,
+      "sha256": "191dadfc58322dceb4bd17af766c361b5219d0f4e221ed6665a68786e3f1e653"
+    }
+  ],
+  "totalBytes": 8753969
+}

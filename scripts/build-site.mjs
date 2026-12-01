@@ -7,6 +7,7 @@ import { validateNumberMagic } from './validate-number-magic.mjs';
 import { validateMimi } from './validate-mimi.mjs';
 import { validateChemistry } from './validate-chemistry.mjs';
 import { buildChemistryPack } from './chemistry-offline-pack.mjs';
+import { buildChristmasPack } from './christmas-offline-pack.mjs';
 
 const projectRoot = process.cwd();
 const publicRoot = path.join(projectRoot, 'public');
@@ -30,7 +31,8 @@ const czytajFiles = (await walk(path.join(publicRoot, 'czytaj'))).map((file) => 
 const numberMagicFiles = (await walk(path.join(publicRoot, 'numberblocks'))).map((file) => path.relative(projectRoot, file));
 const mimiFiles = (await walk(path.join(publicRoot, 'mimi'))).map((file) => path.relative(projectRoot, file));
 const chemistryFiles = (await walk(path.join(publicRoot, 'chemistry'))).map(file => path.relative(projectRoot, file));
-const sourceCandidates = [...new Set([...tracked, ...czytajFiles, ...numberMagicFiles, ...mimiFiles, ...chemistryFiles])].filter((file) => !file.endsWith('.DS_Store'));
+const christmasFiles = (await walk(path.join(publicRoot, 'christmas'))).map(file => path.relative(projectRoot, file));
+const sourceCandidates = [...new Set([...tracked, ...czytajFiles, ...numberMagicFiles, ...mimiFiles, ...chemistryFiles, ...christmasFiles])].filter((file) => !file.endsWith('.DS_Store'));
 const sourceFiles = [];
 for (const file of sourceCandidates) {
   try { await access(path.join(projectRoot, file)); sourceFiles.push(file); } catch {}
@@ -125,6 +127,7 @@ for (const destination of [mimiRoot, path.join(publicRoot, 'mimi')]) {
 
 await validateChemistry();
 await buildChemistryPack(clientRoot, publicRoot);
+await buildChristmasPack(clientRoot, publicRoot);
 
 const workerSource = `
 export default {

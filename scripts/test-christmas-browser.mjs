@@ -1,0 +1,11 @@
+import {createRequire} from 'node:module';
+import assert from 'node:assert/strict';
+import {tasks,question} from '../public/christmas/catalog.js';
+const require=createRequire(import.meta.url);const engine=process.env.TEST_ENGINE||'webkit';
+const browser=await require(process.env.PLAYWRIGHT_MODULE||'playwright')[engine].launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+try{for(const viewport of [{width:390,height:844},{width:320,height:568},{width:1133,height:744}]){
+ const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:48901/christmas/');await page.locator('#play').click();await page.locator('#game').waitFor({state:'visible',timeout:15000});
+ for(let i=0;i<10;i++){const text=await page.locator('#question').textContent();const task=tasks.find(t=>question(t)===text);assert.ok(task,text);const buttons=page.locator('.answer');assert.equal(await buttons.count(),4);for(const box of await buttons.evaluateAll(nodes=>nodes.map(n=>{const r=n.getBoundingClientRect();return {x:r.x,y:r.y,right:r.right,bottom:r.bottom}})))assert.ok(box.x>=0&&box.y>=0&&box.right<=viewport.width&&box.bottom<=viewport.height,JSON.stringify({viewport,box}));if(i===0){await page.screenshot({path:`/private/tmp/christmas-${viewport.width}.png`});const wrong=buttons.filter({hasText:String(task.answer===1?2:1)});if(await wrong.count())await wrong.first().click();}await buttons.filter({hasText:new RegExp(`^${task.answer}$`)}).click();await page.locator('#next').click();}
+ await page.locator('#finale').waitFor({state:'visible'});assert.deepEqual(errors,[]);await page.waitForFunction(()=>document.querySelector('#offline').textContent.includes('offline'),null,{timeout:30000});if(engine!=='webkit'){await context.setOffline(true);await page.reload();await page.locator('#play').click();await page.locator('#game').waitFor({state:'visible',timeout:15000});assert.equal(await page.locator('.answer').count(),4);}console.log(`${engine} ${viewport.width}x${viewport.height}: ten questions${engine==='webkit'?'': ' and offline restart'} passed`);await context.close();
+}}finally{await browser.close()}

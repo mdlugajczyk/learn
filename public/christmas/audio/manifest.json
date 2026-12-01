@@ -1,0 +1,139 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Jessica",
+  "model": "eleven_flash_v2",
+  "entries": [
+    {
+      "id": "train-4-2",
+      "text": "The train needs four carriages. The elves built two. How many more carriages do they need?"
+    },
+    {
+      "id": "train-5-2",
+      "text": "The train needs five carriages. The elves built two. How many more carriages do they need?"
+    },
+    {
+      "id": "train-6-2",
+      "text": "The train needs six carriages. The elves built two. How many more carriages do they need?"
+    },
+    {
+      "id": "train-7-3",
+      "text": "The train needs seven carriages. The elves built three. How many more carriages do they need?"
+    },
+    {
+      "id": "train-8-3",
+      "text": "The train needs eight carriages. The elves built three. How many more carriages do they need?"
+    },
+    {
+      "id": "train-9-4",
+      "text": "The train needs nine carriages. The elves built four. How many more carriages do they need?"
+    },
+    {
+      "id": "gifts-1-2",
+      "text": "One elf wrapped one presents. Another wrapped two. How many presents altogether?"
+    },
+    {
+      "id": "gifts-2-2",
+      "text": "One elf wrapped two presents. Another wrapped two. How many presents altogether?"
+    },
+    {
+      "id": "gifts-2-3",
+      "text": "One elf wrapped two presents. Another wrapped three. How many presents altogether?"
+    },
+    {
+      "id": "gifts-3-3",
+      "text": "One elf wrapped three presents. Another wrapped three. How many presents altogether?"
+    },
+    {
+      "id": "gifts-3-4",
+      "text": "One elf wrapped three presents. Another wrapped four. How many presents altogether?"
+    },
+    {
+      "id": "gifts-4-4",
+      "text": "One elf wrapped four presents. Another wrapped four. How many presents altogether?"
+    },
+    {
+      "id": "toys-1-2",
+      "text": "The elves need one train for one boy and two dolls for two girls. How many toys altogether?"
+    },
+    {
+      "id": "toys-2-2",
+      "text": "The elves need two trains for two boys and two dolls for two girls. How many toys altogether?"
+    },
+    {
+      "id": "toys-2-3",
+      "text": "The elves need two trains for two boys and three dolls for three girls. How many toys altogether?"
+    },
+    {
+      "id": "toys-3-3",
+      "text": "The elves need three trains for three boys and three dolls for three girls. How many toys altogether?"
+    },
+    {
+      "id": "toys-3-4",
+      "text": "The elves need three trains for three boys and four dolls for four girls. How many toys altogether?"
+    },
+    {
+      "id": "toys-4-4",
+      "text": "The elves need four trains for four boys and four dolls for four girls. How many toys altogether?"
+    },
+    {
+      "id": "cars-2-3",
+      "text": "The elves made two cars and three teddy bears. How many toys altogether?"
+    },
+    {
+      "id": "cars-3-2",
+      "text": "The elves made three cars and two teddy bears. How many toys altogether?"
+    },
+    {
+      "id": "cars-3-3",
+      "text": "The elves made three cars and three teddy bears. How many toys altogether?"
+    },
+    {
+      "id": "treats-2-3",
+      "text": "The elves made two lollipops and three cookies. How many treats altogether?"
+    },
+    {
+      "id": "treats-3-2",
+      "text": "The elves made three lollipops and two cookies. How many treats altogether?"
+    },
+    {
+      "id": "treats-3-3",
+      "text": "The elves made three lollipops and three cookies. How many treats altogether?"
+    },
+    {
+      "id": "welcome",
+      "text": "Welcome to the Christmas workshop! Can you help the elves get the presents ready?"
+    },
+    {
+      "id": "wrong",
+      "text": "Let’s have another look. You can count the toys!"
+    },
+    {
+      "id": "help",
+      "text": "Let’s count the pieces together. Take your time."
+    },
+    {
+      "id": "praise1",
+      "text": "Wonderful! The elves are getting ready for Christmas!"
+    },
+    {
+      "id": "praise2",
+      "text": "Hooray! The children can’t wait for their gifts!"
+    },
+    {
+      "id": "praise3",
+      "text": "Lovely work! Another toy is ready for Christmas!"
+    },
+    {
+      "id": "praise4",
+      "text": "You did it! The workshop is full of Christmas cheer!"
+    },
+    {
+      "id": "praise5",
+      "text": "Brilliant! The elves make a great team with you!"
+    },
+    {
+      "id": "finish",
+      "text": "You helped the elves make ten Christmas surprises! Merry Christmas!"
+    }
+  ]
+}
