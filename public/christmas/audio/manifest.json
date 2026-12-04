@@ -172,6 +172,46 @@
       "text": "Three elves wrapped presents. One wrapped one, another wrapped one, and the last wrapped three. How many presents altogether?"
     },
     {
+      "id": "three-1-2-3",
+      "text": "Three elves wrapped presents. One wrapped one, another wrapped two, and the last wrapped three. How many presents altogether?"
+    },
+    {
+      "id": "three-2-2-2",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped two, and the last wrapped two. How many presents altogether?"
+    },
+    {
+      "id": "three-1-3-3",
+      "text": "Three elves wrapped presents. One wrapped one, another wrapped three, and the last wrapped three. How many presents altogether?"
+    },
+    {
+      "id": "three-2-2-3",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped two, and the last wrapped three. How many presents altogether?"
+    },
+    {
+      "id": "three-2-3-3",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped three, and the last wrapped three. How many presents altogether?"
+    },
+    {
+      "id": "three-2-2-4",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped two, and the last wrapped four. How many presents altogether?"
+    },
+    {
+      "id": "three-3-3-3",
+      "text": "Three elves wrapped presents. One wrapped three, another wrapped three, and the last wrapped three. How many presents altogether?"
+    },
+    {
+      "id": "three-2-3-4",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped three, and the last wrapped four. How many presents altogether?"
+    },
+    {
+      "id": "three-3-3-4",
+      "text": "Three elves wrapped presents. One wrapped three, another wrapped three, and the last wrapped four. How many presents altogether?"
+    },
+    {
+      "id": "three-2-4-4",
+      "text": "Three elves wrapped presents. One wrapped two, another wrapped four, and the last wrapped four. How many presents altogether?"
+    },
+    {
       "id": "check-train-4-2",
       "text": "So, two and two carriages make how many altogether?"
     },
@@ -210,6 +250,10 @@
     {
       "id": "wrong",
       "text": "Let’s have another look. You can count the toys!"
+    },
+    {
+      "id": "giftButtonWrong",
+      "text": "Let’s try again. Tap the gift if you want to count the presents."
     },
     {
       "id": "help",
