@@ -237,16 +237,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "7d7c947c5e385818895147217fde7a379564882801dfe0602fc3b866d58e194e",
-      "sha256": "7cb97a7f0052ea0a53790ba0c2574d498bd5d95ddf9d518fbcc7fef111406073",
+      "sha256": "a4ef0d04f07839c65760592d863f2c52c40ea866399e2ac5508a0e1f339d9898",
       "generatedAt": "2026-09-16T12:16:07.924Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "A.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.275Z"
+      "importedAt": "2026-12-10T11:59:15.894Z"
     },
     {
       "id": "sound-i",
@@ -281,16 +281,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "4e034f98cb1960cee0d455cad93f4ec7081b5d7b263f3c97b7901071dc0e61c8",
-      "sha256": "8b1062754908405594778dd87363145f74910939e1e64ec2261f9e479e8f779b",
+      "sha256": "1cfa26872f8e6234af8773c827401ead68ce9122d8bc253dba880f3e11bf6a7a",
       "generatedAt": "2026-09-16T12:16:09.499Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "M.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.317Z"
+      "importedAt": "2026-12-10T11:59:15.935Z"
     },
     {
       "id": "sound-l",
@@ -303,16 +303,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "e422257181f5d9b5d84c408b4bda465c3fd8ae31f13bbfa35f42071941234fa0",
-      "sha256": "f7f64dfeda5a0cc123314c630051e7ee426dfe3fbdcc145ad8b70a6c101274c8",
+      "sha256": "34716c7ac69a6987208ee5166d7e87b706c1d55dea46e892efb713e4896fd43c",
       "generatedAt": "2026-09-16T12:16:10.288Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "L.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.357Z"
+      "importedAt": "2026-12-10T11:59:15.982Z"
     },
     {
       "id": "sound-o",
@@ -325,16 +325,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "455db1afa6e2b9423fd91a101d4dfc2083776e3ede09b09f7cffb42b4ac144d7",
-      "sha256": "da0b5a51fb620fffece0b0a339b6cf6856a5d714d34d8040fe0e862b19b228dd",
+      "sha256": "a54b964e4c965c0d94bbdd7eb52c114749fb744c5e5afb64e8aade1eef0abcf7",
       "generatedAt": "2026-09-16T12:16:11.374Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "O.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.396Z"
+      "importedAt": "2026-12-10T11:59:16.036Z"
     },
     {
       "id": "sound-n",
@@ -347,16 +347,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "6791c7f59e33b5c6131e334981718b3380c38ddd8ef186ac7a8bca7980d2a550",
-      "sha256": "0c294b3d6a6e545513fd2c64d8ab01efe133813f9661827518fbbb551ba2f5d5",
+      "sha256": "04d4e6924e08ead80760edeeca663646d4500bce407a7132a2d40d36dce4aedc",
       "generatedAt": "2026-09-16T12:16:12.192Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "N.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.437Z"
+      "importedAt": "2026-12-10T11:59:16.091Z"
     },
     {
       "id": "sound-s",
@@ -369,16 +369,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "5e116c15487bc2d8553d70694260da1f3be86c359d6e9437f062967132396888",
-      "sha256": "b1cf0d276f0d2ecccb8e733d2dcd65f3061076ee3acac4e6016891376572c5cb",
+      "sha256": "d14e8bc206a65540ecaef816fcf796e9cd1e94c8708bde41dfdd387b8bc7d2fb",
       "generatedAt": "2026-09-16T12:16:13.012Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "S.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.478Z"
+      "importedAt": "2026-12-10T11:59:16.145Z"
     },
     {
       "id": "sound-t",
@@ -390,10 +390,10 @@
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "sha256": "0a7a31cf54d91b0cce501a290ee70fdc1bdb4c8b61e54c26312630ae5421c008",
-      "importedAt": "2026-12-10T11:36:16.525Z",
+      "sha256": "76bdedc262d1a31f4ef2d1ead8d9b109cc77409044a2f5ca1fc73fbbbc47490a",
+      "importedAt": "2026-12-10T11:59:16.202Z",
       "qaStatus": "needs-listening-review"
     },
     {
@@ -406,10 +406,10 @@
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "sha256": "e83f95561e9190b03f17d8f369e7e1a67f96934be76caa130cf7d7b75a398ea4",
-      "importedAt": "2026-12-10T11:36:16.566Z",
+      "sha256": "a4753a6a56698e5393e9e467b10af0f9a8e2d7d420ad2d7c1fd20cf7a78f6013",
+      "importedAt": "2026-12-10T11:59:16.253Z",
       "qaStatus": "needs-listening-review"
     },
     {
@@ -422,10 +422,10 @@
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "sha256": "b1ce8a720332d751c985b48afd76819ca4f37e2726bed69627c48289e9077ec6",
-      "importedAt": "2026-12-10T11:36:16.607Z",
+      "sha256": "65b95639083670363ddf1ba1a91e0aff8f73f8ce01145e6836d631190a49eaff",
+      "importedAt": "2026-12-10T11:59:16.300Z",
       "qaStatus": "needs-listening-review"
     },
     {
@@ -439,14 +439,14 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "283fee92d4a9fb3dde645fd22f7595a6a324392e3db6b0f529384a990f41017b",
-      "sha256": "2eef174c08b988bebd4ff2236af125dbef7269a792f02d45eab6e59714af10fe",
+      "sha256": "1cda330505e24bf13ccf098d935f31a5b3cd6c9d39df00f4a9293655b733425a",
       "generatedAt": "2026-09-16T12:16:13.818Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "sound-m",
         "word-ma"
       ],
-      "importedAt": "2026-12-10T11:36:17.325Z"
+      "importedAt": "2026-12-10T11:59:17.292Z"
     },
     {
       "id": "blend-mi",
@@ -459,14 +459,14 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "d87870b863b036557266cabe63fcc06c97f2a48c2fb9bdd0d65926cfe6628b73",
-      "sha256": "b0cc29af65b101af47e89c94b3024842d11faa1c3c80d07af17344967abfd0c6",
+      "sha256": "48cb331f968f7348c7dc5c299460a27d9b4333554bff2b7d9280d140e2a60987",
       "generatedAt": "2026-09-16T12:16:14.663Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "sound-m",
         "word-mi"
       ],
-      "importedAt": "2026-12-10T11:36:17.373Z"
+      "importedAt": "2026-12-10T11:59:17.354Z"
     },
     {
       "id": "blend-la",
@@ -479,14 +479,14 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "57035184ca67208db5215ef7ab0bff6b95dfa231541f6f97df046bc9d855cbf3",
-      "sha256": "a41125240d4eefe5c760f26fc2701d17a8b0603bd21a841cf57d16d595f0aed9",
+      "sha256": "9884db3f0d1e1a02f903461cd82aa724f49e369a236eb138f6e15667f26cd3f6",
       "generatedAt": "2026-09-16T12:16:15.777Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "sound-l",
         "word-la"
       ],
-      "importedAt": "2026-12-10T11:36:17.419Z"
+      "importedAt": "2026-12-10T11:59:17.416Z"
     },
     {
       "id": "blend-li",
@@ -499,14 +499,14 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "316eb0aa4695b2158930aa36da5a3b15633aebffea72c0d949bac65d75cb54df",
-      "sha256": "68793dcc7f344f98583a2accc72fe86c4c0717286d3784930b86abdb44be1b57",
+      "sha256": "dedd1f1f328e957e31242bafdd23bf418896488b846568dd79b35edcb7246f27",
       "generatedAt": "2026-09-16T12:16:16.576Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "sound-l",
         "word-li"
       ],
-      "importedAt": "2026-12-10T11:36:17.466Z"
+      "importedAt": "2026-12-10T11:59:17.469Z"
     },
     {
       "id": "blend-ta",
@@ -519,13 +519,13 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "9f95cad14d70dd39c54f4668a0b75aad3aa638462236410e0369583227907efd",
-      "sha256": "fe11aeb6a05e3a86270339eec7c1cffed689f547e8af9f904cf016c1c06a37ea",
+      "sha256": "e1e2bc94f79d5236a74a634e6120b2716aa8351ce2e49ca3e1980c917e35bc25",
       "generatedAt": "2026-09-16T12:16:17.379Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "word-ta"
       ],
-      "importedAt": "2026-12-10T11:36:17.552Z"
+      "importedAt": "2026-12-10T11:59:17.590Z"
     },
     {
       "id": "blend-to",
@@ -538,13 +538,13 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "4e952720e85b6db49d425b3b4e0d628ce816f9c34c84c3ae1ad0b728c3898b31",
-      "sha256": "8477ae5983e22f712d357f7b1c57cf0407638aeef106b5c8141fe5c1e0055f91",
+      "sha256": "8fa332f6e2cedef5c1634069bb26611cbc8e8b8818f834b97078145ca2f88371",
       "generatedAt": "2026-09-16T12:16:18.234Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "word-to"
       ],
-      "importedAt": "2026-12-10T11:36:17.591Z"
+      "importedAt": "2026-12-10T11:59:17.655Z"
     },
     {
       "id": "blend-ko",
@@ -557,13 +557,13 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "83e41692e024b6985aecaf9094131ec5d57ecd8cb69598cfc05e4f8fdc3916c4",
-      "sha256": "44399b3f07323a7980f632daf668fc6b9923b7e15644a6dfc7aab53798e0f260",
+      "sha256": "3959ce4dab07dc96e3c0b0a6d3c7eb8e9f6fddb4c5e0256031454e39406d559d",
       "generatedAt": "2026-09-16T12:16:19.052Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "word-ko"
       ],
-      "importedAt": "2026-12-10T11:36:17.629Z"
+      "importedAt": "2026-12-10T11:59:17.714Z"
     },
     {
       "id": "blend-no",
@@ -576,14 +576,14 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "335b81cb3dd0b37c2f553bec479955844532a632a6a87425da264aebe446fa3b",
-      "sha256": "11574d61c456802f360d881e1a9c812c11764da0d418c9c75abf21f456afd1ed",
+      "sha256": "02872e71e3f623f673374c20c0ce53147c81e49cbceea7ea04c767a0355eaa16",
       "generatedAt": "2026-09-16T12:16:19.850Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "sound-n",
         "word-no"
       ],
-      "importedAt": "2026-12-10T11:36:17.514Z"
+      "importedAt": "2026-12-10T11:59:17.535Z"
     },
     {
       "id": "blend-ga",
@@ -596,13 +596,13 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "3156af9b1c5e6489773bea70259fe6093432b0163ddc73822f8226fa5059e41c",
-      "sha256": "653beea71445fb3404916cb79a5fb73e4b91e28b0e0e1827433f1d387dc7b2c1",
+      "sha256": "41c4854cbc4a3aa74223d21017a5454a1a369dce5b10c53a7051f4dffe6b01f3",
       "generatedAt": "2026-09-16T12:16:20.640Z",
       "qaStatus": "needs-listening-review",
       "derivedFrom": [
         "word-ga"
       ],
-      "importedAt": "2026-12-10T11:36:17.665Z"
+      "importedAt": "2026-12-10T11:59:17.772Z"
     },
     {
       "id": "word-ma",
@@ -615,16 +615,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "fa9e6b24856321cf43d5ff7b2b22338ff5ff15c53f2618cf64b6bf2da8107820",
-      "sha256": "16c27e5bbc9c8ee172e7961f7bc1800e49e83207f544d9e82963c7aa63ba059e",
+      "sha256": "c8d56c933961bb71c21fbb147e413cbb0cff0b875caaa2d6fc330ff631d5339b",
       "generatedAt": "2026-09-16T12:16:21.429Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Ma.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.650Z"
+      "importedAt": "2026-12-10T11:59:16.355Z"
     },
     {
       "id": "word-mi",
@@ -637,16 +637,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "0e1574e2db81d0602605ef6f85fb378ebce5b7ba6d2deea39589c50c595b1146",
-      "sha256": "8f45e401336c7b904a9ab9228bbb2271a4820fb326737fef5aefb910607befec",
+      "sha256": "da3d02cc6123080d74b5c254517cd9a38a24f3c22193a8fb518e9274898ec13d",
       "generatedAt": "2026-09-16T12:16:22.228Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Mi.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.691Z"
+      "importedAt": "2026-12-10T11:59:16.410Z"
     },
     {
       "id": "word-la",
@@ -659,16 +659,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "030d034984688d9001ccfaa97ae1a0ba02eddeaded3d81a50edc1f38d5942d97",
-      "sha256": "47ba5755bfc3d2de4e3d86f11eec5189b23328bf0702b9c4296b01d7d516d29d",
+      "sha256": "89e4e3ae66e3de9202f05bc89b7490c78a45bde884f89b088f35b2bff0151c2f",
       "generatedAt": "2026-09-16T12:16:23.046Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "La.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.734Z"
+      "importedAt": "2026-12-10T11:59:16.466Z"
     },
     {
       "id": "word-li",
@@ -681,16 +681,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "e959e90e159e6a02a73d61153763f356c0ce895b975b3350ec3e930ac2e5a5b1",
-      "sha256": "f4054124ec53ba0a53f0ca83ba959dc7ebd6fc356f0ee457c391f91900ba1f02",
+      "sha256": "58b987b94e4325e01f612bb6e89c9c98b93d4237b0901106bdfff7dda0146efc",
       "generatedAt": "2026-09-16T12:16:23.865Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Li.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.775Z"
+      "importedAt": "2026-12-10T11:59:16.512Z"
     },
     {
       "id": "word-ta",
@@ -703,16 +703,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "9f95cad14d70dd39c54f4668a0b75aad3aa638462236410e0369583227907efd",
-      "sha256": "0860b963a5fc64d138efc1313acc9c858694a6f71d32b37b60d79638cc59687e",
+      "sha256": "733f18dc3261a5c6da592f0b5e6fd5d44bc5ac4cf875eac71353642368041e16",
       "generatedAt": "2026-09-16T12:16:24.647Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Ta.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.813Z"
+      "importedAt": "2026-12-10T11:59:16.564Z"
     },
     {
       "id": "word-to",
@@ -725,16 +725,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "4e952720e85b6db49d425b3b4e0d628ce816f9c34c84c3ae1ad0b728c3898b31",
-      "sha256": "81783c592d0edb7106966b4b4c5ead94584d93e3fc5adc2cefcf4bd04240d46c",
+      "sha256": "b3f876f1eb2c37aebee8cb0ddf1c0eca5e710761f3f92cf2149e1076e3be0a8a",
       "generatedAt": "2026-09-16T12:16:25.429Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "To.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.853Z"
+      "importedAt": "2026-12-10T11:59:16.628Z"
     },
     {
       "id": "word-ko",
@@ -747,16 +747,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "83e41692e024b6985aecaf9094131ec5d57ecd8cb69598cfc05e4f8fdc3916c4",
-      "sha256": "1cec3ca54ebd71e5ee78ee0ca67d3485cdac6c09fbf605c947d970218f7a4d94",
+      "sha256": "04ac4a0e7dea07cfa859bb90465e26281cb29785e2068adf10c5996468e08584",
       "generatedAt": "2026-09-16T12:16:26.237Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Ko.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.891Z"
+      "importedAt": "2026-12-10T11:59:16.686Z"
     },
     {
       "id": "word-no",
@@ -769,16 +769,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "ce5c3fdb68702998485cc096f65cca715cb5c817e420ec2bde5e5d0a0349a0ed",
-      "sha256": "490d1555e2ecc18c3cc15e23d44cf33b6475a98c63df2d4bb34711720163bc1b",
+      "sha256": "38dce14f459bfac1a9374974614aa46af5163fe386b420caa27f3a7cc4284ef1",
       "generatedAt": "2026-09-16T12:16:27.144Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "No.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.934Z"
+      "importedAt": "2026-12-10T11:59:16.745Z"
     },
     {
       "id": "word-ga",
@@ -791,16 +791,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "3156af9b1c5e6489773bea70259fe6093432b0163ddc73822f8226fa5059e41c",
-      "sha256": "3e1fd25f257c5afe6476ad7c6cc2924fd6c46214209206c4c6b5b4bba1e95239",
+      "sha256": "5b87eb3f4d3c9668eb7365c4093174baf56dc70360d41dfbcf53a67df7cebec2",
       "generatedAt": "2026-09-16T12:16:27.931Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Ga.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:16.971Z"
+      "importedAt": "2026-12-10T11:59:16.802Z"
     },
     {
       "id": "word-mama",
@@ -813,16 +813,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "073bac15326ddc09653e102ef385b43bd73fbe48ff7c20640f6c14491f2605db",
-      "sha256": "d8fc232b8b68ea2a72ff1b2527ab6641771a124b7f20a577cd22e93df3e0280d",
+      "sha256": "134cf0714420f9ce2f2371b422b30fbe04a305b855174e0837cc786c01006ffe",
       "generatedAt": "2026-09-16T12:16:29.266Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Mama.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:17.016Z"
+      "importedAt": "2026-12-10T11:59:16.866Z"
     },
     {
       "id": "word-mimi",
@@ -835,16 +835,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "7739f904dd0a850f45dcc79f3b909093db6dc394418e4bfb3028d581cacdc63d",
-      "sha256": "5f11f39c901e339ec187bcdfc3d7f0f4e9145c9c5f2c00f4f48a258dbcdfe810",
+      "sha256": "d6ca949a621f2e8e65de6f5006fe74d7bc56836b886e29242b3b7510b71f8953",
       "generatedAt": "2026-09-16T12:16:30.062Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Mimi.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:17.073Z"
+      "importedAt": "2026-12-10T11:59:16.932Z"
     },
     {
       "id": "word-lala",
@@ -894,16 +894,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "16ffbec5a04f2692c7a42cc70f3933fa03cdf5bda7668eeb1534313b6924bf5b",
-      "sha256": "46a5fbc69c8cd1724236455c6a8becc0627191f2c8365bc3cf267bdf7440e7f1",
+      "sha256": "0d22edad713b553691d32687f5990f2429eb89d7d2bc2e24c6cc85d477b074ff",
       "generatedAt": "2026-09-16T12:16:32.490Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Oko.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:17.120Z"
+      "importedAt": "2026-12-10T11:59:16.994Z"
     },
     {
       "id": "word-nos",
@@ -916,16 +916,16 @@
       "voice": "Alice",
       "language": "pl",
       "contentHash": "2bdd9e128a8310e58a17fc95d5f6c987c7fdd898c85471cf1447012aee4e5369",
-      "sha256": "23645cd20d01f855330affe7c3282dcc3ec99e8b85d80a0c0ea532442ccaa74e",
+      "sha256": "c026d3a3a85c8d4bf2949e9cb80dab059247a810ace78af225ef023a2db737db",
       "generatedAt": "2026-09-16T12:16:33.280Z",
       "qaStatus": "needs-listening-review",
       "originalFilename": "Nos.m4a",
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "importedAt": "2026-12-10T11:36:17.156Z"
+      "importedAt": "2026-12-10T11:59:17.051Z"
     },
     {
       "id": "word-noga",
@@ -959,10 +959,10 @@
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "sha256": "55cfc3525362e91bad053c07d42bf197d66b8a3a46ec4e29e1304f76b8017234",
-      "importedAt": "2026-12-10T11:36:17.197Z",
+      "sha256": "54fbdf7d070ae6de0a59d167f70dfd0af8919b59fc0dcf0f54d112bc62867cbb",
+      "importedAt": "2026-12-10T11:59:17.113Z",
       "qaStatus": "needs-listening-review"
     },
     {
@@ -975,10 +975,10 @@
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "sha256": "682bc92d90105bf591b1626ac5d5a47eaaf1d027d4e901d057fb31b28829b376",
-      "importedAt": "2026-12-10T11:36:17.237Z",
+      "sha256": "18a767e500af4e66e8498129b604b4981fed1e3f14fb6538d2bfb7808b980481",
+      "importedAt": "2026-12-10T11:59:17.172Z",
       "qaStatus": "needs-listening-review"
     },
     {
@@ -991,10 +991,10 @@
       "trim": {
         "leadingMs": 50,
         "trailingMs": 150,
-        "silenceThresholdDb": -50
+        "silenceThresholdDb": -60
       },
-      "sha256": "735a442166c5570747f35597ef78336baeafe2e3ebfd797a7243137b46836bd3",
-      "importedAt": "2026-12-10T11:36:17.277Z",
+      "sha256": "2d899043f077178be38a96b471c19317c1c04f23b0005028548b02982c1e8052",
+      "importedAt": "2026-12-10T11:59:17.227Z",
       "qaStatus": "needs-listening-review"
     }
   ]

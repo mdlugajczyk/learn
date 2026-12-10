@@ -53,13 +53,15 @@ for (const recording of imports) {
   const temporary = `${recording.output}.new.mp3`;
   // Strip only clearly empty edges, then restore a tiny natural margin so
   // consonants do not feel clipped when a letter or syllable lights up.
-  const filter = 'silenceremove=start_periods=1:start_duration=0.04:start_threshold=-50dB:stop_periods=1:stop_duration=0.12:stop_threshold=-50dB,adelay=50,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5:LRA=11';
+  // Trim only the outer edges: a stop_periods filter can end the recording at
+  // a quiet pause inside a word. Reverse to trim the trailing edge instead.
+  const filter = 'silenceremove=start_periods=1:start_duration=0.02:start_threshold=-60dB,areverse,silenceremove=start_periods=1:start_duration=0.02:start_threshold=-60dB,areverse,adelay=50,apad=pad_dur=0.15,loudnorm=I=-16:TP=-1.5:LRA=11';
   await run('ffmpeg', ['-y', '-i', recording.source, '-vn', '-ac', '1', '-ar', '44100', '-b:a', '128k', '-af', filter, temporary], { stdio: 'ignore' });
   await rename(temporary, recording.output);
   const bytes = await readFile(recording.output);
   records.set(recording.id, {
     ...records.get(recording.id), id: recording.id, text: SPOKEN[recording.id], filename: `${recording.id}.mp3`,
-    source: 'human', provider: 'local-recording', originalFilename: path.basename(recording.source), trim: { leadingMs: 50, trailingMs: 150, silenceThresholdDb: -50 },
+    source: 'human', provider: 'local-recording', originalFilename: path.basename(recording.source), trim: { leadingMs: 50, trailingMs: 150, silenceThresholdDb: -60 },
     sha256: createHash('sha256').update(bytes).digest('hex'), importedAt: new Date().toISOString(), qaStatus: 'needs-listening-review'
   });
   await writeFile(manifestPath, JSON.stringify({ version: 1, entries: Object.keys(SPOKEN).map(id => records.get(id)) }, null, 2) + '\n');
