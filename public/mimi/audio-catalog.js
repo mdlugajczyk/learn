@@ -22,6 +22,7 @@ export const SPOKEN = {
   'word-ma': 'ma', 'word-mi': 'mi', 'word-la': 'la', 'word-li': 'li', 'word-ta': 'ta',
   'word-to': 'to', 'word-ko': 'ko', 'word-no': 'no', 'word-ga': 'ga',
   'word-mama': 'mama', 'word-mimi': 'Mimi', 'word-lala': 'lala', 'word-tata': 'tata',
-  'word-oko': 'oko', 'word-nos': 'nos', 'word-noga': 'noga'
+  'word-oko': 'oko', 'word-nos': 'nos', 'word-noga': 'noga',
+  'word-lo': 'lo', 'word-mo': 'mo', 'word-kot': 'kot'
 };
 export const AUDIO_IDS = Object.keys(SPOKEN);
