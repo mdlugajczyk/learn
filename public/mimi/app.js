@@ -106,7 +106,7 @@ function characterCards(step, demo = false) {
 function stepMarkup(step) {
   if (step.type === 'meet') return `<p class="little-label">Poznajemy się</p><div class="meet-family">${step.characters.map(name => `<div>${image(name)}<span class="name-tag">${name}</span></div>`).join('')}</div>`;
   if (step.type === 'letter') return `<p class="little-label">Przeczytaj na głos</p><button class="big-letter" id="letter" aria-label="Posłuchaj dźwięku litery ${step.target}">${step.target}<span>${icon('speaker')}</span></button>`;
-  if (step.type === 'blend' || step.type === 'word') return `<p class="little-label">${step.type === 'blend' ? 'Łączymy dźwięki' : 'Z kawałków — całe słowo'}</p>${step.type === 'word' && CHARACTERS.includes(step.target) ? image(step.target, 'art word-friend') : ''}<div class="word-lab" id="wordLab"><div class="units">${step.units.map((unit, i) => `${i ? `<span class="join-sign" aria-hidden="true">${step.type === 'word' ? '–' : '+'}</span>` : ''}<span class="unit ${step.type === 'word' ? `syllable-${i}` : ''}" data-unit="${i}">${unit}</span>`).join('')}</div><strong class="whole" aria-hidden="true">${step.target}</strong><div class="blend-track"><span></span></div></div><div class="model-actions">${button('modelPlay', 'play', 'Pokaż, jak łączymy', 'model-play start')}</div>`;
+  if (step.type === 'blend' || step.type === 'word') return `<p class="little-label">Przeczytaj na głos</p>${step.type === 'word' && CHARACTERS.includes(step.target) ? image(step.target, 'art word-friend') : ''}<div class="word-lab assembled" id="wordLab"><div class="units">${step.units.map((unit, i) => `${i ? `<span class="join-sign" aria-hidden="true">${step.type === 'word' ? '–' : '+'}</span>` : ''}<span class="unit ${step.type === 'word' ? `syllable-${i}` : ''}" data-unit="${i}">${unit}</span>`).join('')}</div><strong class="whole" aria-hidden="false">${step.type === 'word' ? targetMarkup(step.target) : step.target}</strong><div class="blend-track"><span></span></div></div><div class="model-actions">${button('modelPlay', 'speaker', 'Posłuchaj, jak czytamy', 'model-play start')}</div>`;
   if (step.type === 'contrast') return `<p class="little-label">Posłuchaj i znajdź</p><div class="listen-mark">${icon('speaker')}</div><div class="contrast-options">${step.options.map(option => `<button class="syllable-choice" data-answer="${option}">${option}</button>`).join('')}</div>`;
   return `<div class="reading-card"><p class="little-label">${step.type === 'body-demo' ? 'Czytamy dwa słowa' : 'Przeczytaj i dotknij'}</p><h1 class="reading-target ${step.target.includes(' ') ? 'phrase' : ''}">${targetMarkup(step.target)}</h1></div>${characterCards(step, step.type === 'body-demo')}`;
 }
@@ -117,7 +117,7 @@ async function present(step, revision) {
   if (!played || revision !== token) return;
   if (step.type === 'contrast') await narrator.play(unitAudio(step.target));
   if (revision !== token) return;
-  if (step.type === 'meet' || step.type === 'letter') finishTeaching();
+  if (['meet', 'letter', 'blend', 'word'].includes(step.type)) finishTeaching();
   if (step.type === 'body-demo') {
     await modelTarget(step.target, revision);
     if (revision !== token) return;

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "ab568475dda7",
+  "version": "9b33c022fd72",
   "assets": [
     {
       "path": "app.js",
-      "bytes": 24078,
-      "sha256": "46059b333d9b870574f48fce624e188d924cf2809866ab571d78aa110db6fec6"
+      "bytes": 24091,
+      "sha256": "795a3d9137509cdeb5a40355aed25e79ca5bb28d0b87432089b4764ee82d9aab"
     },
     {
       "path": "assets/AtkinsonHyperlegibleNext.woff2",
@@ -89,8 +89,8 @@
     },
     {
       "path": "audio-catalog.js",
-      "bytes": 2004,
-      "sha256": "456dd461876a55bdd844a2bd56216769a00b3fd12bfab0580f8db959a3d55088"
+      "bytes": 2023,
+      "sha256": "3dbdf14e8ba04995d98d8d0bb12e5834206f59b51f7a78ab267c3de26e403c5e"
     },
     {
       "path": "audio.js",
@@ -164,13 +164,13 @@
     },
     {
       "path": "audio/join-chunks.mp3",
-      "bytes": 68589,
-      "sha256": "1ccedc786acc7f62c275fd765400dccb7b69f9e6e9594bce90f0081d0466de86"
+      "bytes": 97845,
+      "sha256": "1697015ec63eff3fe1e8ee4cc1560c5ce56edb31b12ada0262feffd553dc70b8"
     },
     {
       "path": "audio/join-sounds.mp3",
-      "bytes": 70261,
-      "sha256": "5b4b299c577c775d7de8beac244d4fe4c2dff8da14cecc1c5624000b2de815f1"
+      "bytes": 74021,
+      "sha256": "842d5673c6ba9a21b8f01b904aee455248f19bd966002adf245b743f152ee0e7"
     },
     {
       "path": "audio/listen-choose.mp3",
@@ -179,8 +179,8 @@
     },
     {
       "path": "audio/manifest.json",
-      "bytes": 34811,
-      "sha256": "2dd13f8eb1ef81ccd2984cd2be085f99b97b80fad0939e400543353d59332ea9"
+      "bytes": 34830,
+      "sha256": "cbc7534834a90120ee9423426e006bba68c6fc2183d97af213515c12398c9dff"
     },
     {
       "path": "audio/meet-dad.mp3",
@@ -388,5 +388,5 @@
       "sha256": "a637f0e384bf6ea9111036088d6c4560c6d1ab16fadb6470ab6d19063da4bfb8"
     }
   ],
-  "totalBytes": 3049907
+  "totalBytes": 3082974
 }

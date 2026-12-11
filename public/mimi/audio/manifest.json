@@ -63,7 +63,7 @@
     },
     {
       "id": "join-sounds",
-      "text": "Dotknij strzałki. Posłuchaj, jak dźwięki łączą się razem.",
+      "text": "Spróbuj przeczytać na głos. Kiedy skończysz, dotknij strzałki.",
       "filename": "join-sounds.mp3",
       "source": "ai",
       "provider": "elevenlabs",
@@ -71,14 +71,14 @@
       "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
       "voice": "Alice",
       "language": "pl",
-      "contentHash": "706a725ebdf10f099146a281699c23732cee19336dfb69d114ac881af702e665",
-      "sha256": "5b4b299c577c775d7de8beac244d4fe4c2dff8da14cecc1c5624000b2de815f1",
-      "generatedAt": "2026-09-16T12:15:57.504Z",
+      "contentHash": "ae97812dfa32bec7d559845cf5e4a27e6bfa246a2a056ce150ffcc7b168244ad",
+      "sha256": "842d5673c6ba9a21b8f01b904aee455248f19bd966002adf245b743f152ee0e7",
+      "generatedAt": "2026-12-11T22:35:12.694Z",
       "qaStatus": "pending-listening-review"
     },
     {
       "id": "join-chunks",
-      "text": "Połączmy znane kawałki w całe słowo. Dotknij strzałki.",
+      "text": "Spróbuj przeczytać to słowo na głos. Kiedy skończysz, dotknij strzałki.",
       "filename": "join-chunks.mp3",
       "source": "ai",
       "provider": "elevenlabs",
@@ -86,9 +86,9 @@
       "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
       "voice": "Alice",
       "language": "pl",
-      "contentHash": "2d9791c6d150776f7a3726ac47aeb7e4ea43f9b89fa4063f4eefac7457464a24",
-      "sha256": "1ccedc786acc7f62c275fd765400dccb7b69f9e6e9594bce90f0081d0466de86",
-      "generatedAt": "2026-09-16T12:15:58.539Z",
+      "contentHash": "e03f20c30a72f3c9170f6218f7ff0f4da8fe9b7bfa57fd1f919f933f8b6d6813",
+      "sha256": "1697015ec63eff3fe1e8ee4cc1560c5ce56edb31b12ada0262feffd553dc70b8",
+      "generatedAt": "2026-12-11T22:35:13.178Z",
       "qaStatus": "pending-listening-review"
     },
     {

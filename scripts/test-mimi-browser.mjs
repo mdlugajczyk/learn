@@ -53,6 +53,9 @@ try {
         assert.equal(recent, 'touch-letter');
       }
       if (step.type === 'word' || step.type === 'blend') {
+        await page.locator('#next').waitFor({state:'visible', timeout:20000});
+        assert.equal(await page.locator('#wordLab .whole').getAttribute('aria-hidden'), 'false');
+        assert.equal(await page.evaluate(() => window.__spoken.slice(-1)[0]), step.type === 'blend' ? 'join-sounds' : 'join-chunks');
         if (step.type === 'word' && ['MAMA', 'MIMI', 'TATA', 'LALA'].includes(step.target)) {
           assert.equal(await page.locator('.word-friend').count(), 1);
           assert.equal(await page.locator('.join-sign').textContent(), '–');
