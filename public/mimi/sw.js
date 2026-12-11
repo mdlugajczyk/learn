@@ -1,4 +1,4 @@
-const VERSION = '3924a8582668';
+const VERSION = 'ab568475dda7';
 const PREFIX = 'mimi-reading-';
 const CACHE = `${PREFIX}${VERSION}`;
 const base = new URL('./', self.location.href);

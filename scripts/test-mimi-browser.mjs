@@ -45,7 +45,13 @@ try {
       if (++guard > 35) throw new Error('Session did not finish');
       const step = await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('mimi-reading-v1')).active; return s.steps[s.index]; });
       await fit(`${lesson}:${step.type}:${step.target || 'intro'}`);
-      if (step.type === 'letter') await page.locator('#letter').click();
+      if (step.type === 'letter') {
+        // The instruction finishes with an available arrow, without the app
+        // revealing the sound before the child has tried to read it aloud.
+        await page.locator('#next').waitFor({state:'visible', timeout:20000});
+        const recent = await page.evaluate(() => window.__spoken.slice(-1)[0]);
+        assert.equal(recent, 'touch-letter');
+      }
       if (step.type === 'word' || step.type === 'blend') {
         if (step.type === 'word' && ['MAMA', 'MIMI', 'TATA', 'LALA'].includes(step.target)) {
           assert.equal(await page.locator('.word-friend').count(), 1);

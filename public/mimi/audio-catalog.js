@@ -2,7 +2,7 @@ export const SPOKEN = {
   'meet-family': 'To Mimi z jasnymi plamkami, a to mama w czerwonej sukience. Będziemy czytać i szukać obrazków. Głośnik powtarza polecenie. Okrągła strzałka pokazuje jeszcze raz. Zaczynamy!',
   'meet-doll': 'Mimi ma nową zabawkę. To lala. Zaraz spróbujemy przeczytać to słowo.',
   'meet-dad': 'To tata w zielonym swetrze. Nauczymy się czytać jego słowo.',
-  'touch-letter': 'Dotknij litery i posłuchaj jej dźwięku.',
+  'touch-letter': 'Spróbuj przeczytać tę literę na głos. Kiedy skończysz, dotknij strzałki.',
   'join-sounds': 'Dotknij strzałki. Posłuchaj, jak dźwięki łączą się razem.',
   'join-chunks': 'Połączmy znane kawałki w całe słowo. Dotknij strzałki.',
   'listen-choose': 'Posłuchaj. Dotknij pasującego napisu.',

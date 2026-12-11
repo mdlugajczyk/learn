@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "3924a8582668",
+  "version": "ab568475dda7",
   "assets": [
     {
       "path": "app.js",
-      "bytes": 24053,
-      "sha256": "9297c941f4f0dd08b2177555ccf1a87b5c3da4c95578e9fa1417497862699ab0"
+      "bytes": 24078,
+      "sha256": "46059b333d9b870574f48fce624e188d924cf2809866ab571d78aa110db6fec6"
     },
     {
       "path": "assets/AtkinsonHyperlegibleNext.woff2",
@@ -89,8 +89,8 @@
     },
     {
       "path": "audio-catalog.js",
-      "bytes": 1967,
-      "sha256": "cac118c5e0a1efeccc4da0db7389dca223ddaf5fef6443e5cb3341102095cbad"
+      "bytes": 2004,
+      "sha256": "456dd461876a55bdd844a2bd56216769a00b3fd12bfab0580f8db959a3d55088"
     },
     {
       "path": "audio.js",
@@ -179,8 +179,8 @@
     },
     {
       "path": "audio/manifest.json",
-      "bytes": 34774,
-      "sha256": "408cd47c064400beb9fa287edc1ec0bf4d188fdb6dd03a77f2c1cf21c6446297"
+      "bytes": 34811,
+      "sha256": "2dd13f8eb1ef81ccd2984cd2be085f99b97b80fad0939e400543353d59332ea9"
     },
     {
       "path": "audio/meet-dad.mp3",
@@ -264,8 +264,8 @@
     },
     {
       "path": "audio/touch-letter.mp3",
-      "bytes": 50199,
-      "sha256": "f59fe97c11ad16414873fa3cc0aeea1ebd0112c4ee313247ef9d5b19dcffe52b"
+      "bytes": 89486,
+      "sha256": "b80bdc836cef400d42e94cfe79bd7a389ed84f7ac2d9933e03a6679d659b9d88"
     },
     {
       "path": "audio/two-words.mp3",
@@ -388,5 +388,5 @@
       "sha256": "a637f0e384bf6ea9111036088d6c4560c6d1ab16fadb6470ab6d19063da4bfb8"
     }
   ],
-  "totalBytes": 3010521
+  "totalBytes": 3049907
 }

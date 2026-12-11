@@ -48,7 +48,7 @@
     },
     {
       "id": "touch-letter",
-      "text": "Dotknij litery i posłuchaj jej dźwięku.",
+      "text": "Spróbuj przeczytać tę literę na głos. Kiedy skończysz, dotknij strzałki.",
       "filename": "touch-letter.mp3",
       "source": "ai",
       "provider": "elevenlabs",
@@ -56,9 +56,9 @@
       "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
       "voice": "Alice",
       "language": "pl",
-      "contentHash": "66a7de6fc8e4e24a682646915bcb39814cf13523fe3b7c6fc8bad3331bcc29b1",
-      "sha256": "f59fe97c11ad16414873fa3cc0aeea1ebd0112c4ee313247ef9d5b19dcffe52b",
-      "generatedAt": "2026-09-16T12:15:56.347Z",
+      "contentHash": "d13418c8cd27b190b155cd3c9776a39a736ae33244720800fc803fd92f0a764d",
+      "sha256": "b80bdc836cef400d42e94cfe79bd7a389ed84f7ac2d9933e03a6679d659b9d88",
+      "generatedAt": "2026-12-11T13:09:55.864Z",
       "qaStatus": "pending-listening-review"
     },
     {
