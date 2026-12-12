@@ -27,7 +27,7 @@ test('near misses snap to the nearest open target and distant drops stay unconne
   assert.deepEqual(toStagePoint(277.5,282.5,{left:100,top:130,width:500,height:270}),{x:355,y:305});
 });
 test('both languages cover every scene and narration event',()=>{
-  assert.equal(COPY.en.scenes.length,8); assert.equal(COPY.pl.scenes.length,8);
+  assert.equal(COPY.en.scenes.length,10); assert.equal(COPY.pl.scenes.length,10);
   assert.deepEqual(Object.keys(EXTRA_AUDIO.en),Object.keys(EXTRA_AUDIO.pl));
   for(const lang of ['en','pl']) for(const scene of COPY[lang].scenes) for(const field of ['tag','title','sub','text']) assert.ok(scene[field]?.length);
 });

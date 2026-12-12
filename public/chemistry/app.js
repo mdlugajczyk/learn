@@ -11,6 +11,7 @@ let scene = 0, nucleusReady = false, oxygenReady = false, bonds = emptyBonds(), 
 let suppressClick = false, offlineReady = false;
 let joiningHydrogen = null;
 let reactionTimer;
+let sunReady=false, twinReady=false;
 const narrator = new Narrator((active,error) => { $('replay').classList.toggle('speaking',active); $('stage').classList.toggle('is-speaking',active); if(error)$('caption').textContent=c().audioError; });
 narrator.enabled = get('atom-friends-sound') !== 'off';
 const c = () => COPY[lang];
@@ -22,6 +23,8 @@ function moveTo(next) {
   if (scene === 1) nucleusReady = false;
   if (scene === 4) oxygenReady = false;
   if (scene === 6) bonds = emptyBonds();
+  if (scene === 8) sunReady=false;
+  if (scene === 9) twinReady=false;
   render(); if (entered) narrate(`scene-${scene}`,c().scenes[scene].text);
 }
 function render() {
@@ -38,8 +41,8 @@ function render() {
   $('progress').innerHTML = text.scenes.slice(1).map((_,i)=>`<span class="step ${scene > i?'passed':''} ${scene===i+1?'current':''}" ${scene===i+1?'aria-current="step"':''}><span class="sr-only">${i+1}: ${text.scenes[i+1].title}</span></span>`).join('');
   $('progress').hidden = scene === 0;
   $('back').textContent = text.back; $('back').hidden = scene === 0;
-  $('next').textContent = scene === 0 ? text.start : scene === 7 ? text.again : text.next;
-  $('next').hidden = scene === 1 && !nucleusReady || scene === 4 && !oxygenReady || scene === 6 && bonds.some(value=>value===null);
+  $('next').textContent = scene === 0 ? text.start : scene === 9 ? text.playAgain : text.next;
+  $('next').hidden = scene === 1 && !nucleusReady || scene === 4 && !oxygenReady || scene === 6 && bonds.some(value=>value===null) || scene === 8 && !sunReady || scene === 9 && !twinReady;
   $('hint').textContent = scene === 6 ? text.drag : '';
   stage.className = `stage scene-${scene}`;
   draw(); lastSpeech = {id:`scene-${scene}`,text:step.text};
@@ -62,6 +65,12 @@ function draw() {
     if(!oxygenReady) controls=`<button class="stage-action primary" data-action="oxygen">${text.join}</button>`;
   } else if(scene===5) {
     art=`${oxygen(500,260,{orbit:true})}<circle cx="390" cy="370" r="18" class="electron-ghost"/><circle cx="610" cy="370" r="18" class="electron-ghost"/>${tag(500,490,text.oxygen)}${badge(235,230,'2 / 2',true)}${badge(765,350,'6 / 8')}<path d="M285 230H400M710 350 632 338" class="label-line"/>`;
+  } else if (scene===8) {
+    art=`<circle cx="500" cy="245" r="190" class="sun-halo"/><circle cx="500" cy="245" r="150" class="sun-disc"/>${sunReady ? `<g class="fusion-flying">${[[-115,-70],[115,-70],[-115,70],[115,70]].map(([x,y])=>`<g style="--fly-x:${x}px;--fly-y:${y}px">${particle(500,245,'proton',35)}</g>`).join('')}</g><g class="fusion-result">${particle(480,225,'proton',34)}${particle(520,225,'neutron',34)}${particle(480,265,'neutron',34)}${particle(520,265,'proton',34)}${face(500,245,'happy',.8)}</g><text x="500" y="460" class="atom-label">${lang==='en'?'helium nucleus · 2 protons + 2 neutrons':'jądro helu · 2 protony + 2 neutrony'}</text>${celebration()}` : `<g class="fusion-input">${[[-115,-70],[115,-70],[-115,70],[115,70]].map(([x,y])=>particle(500+x,245+y,'proton',35)).join('')}</g><text x="500" y="465" class="atom-label">${lang==='en'?'4 hydrogen nuclei':'4 jądra wodoru'}</text>`}`;
+    if(!sunReady) controls=`<button class="stage-action primary" data-action="sun">${text.sunButton}</button>`;
+  } else if (scene===9) {
+    art=`${twinReady ? `<g class="twin-joined">${hydrogen(400,250,{r:120,electron:false})}${hydrogen(600,250,{r:120,electron:false})}<g class="shared-pair">${particle(480,250,'electron',16)}${particle(520,250,'electron',16)}</g></g><text x="500" y="465" class="formula">H₂</text>${celebration()}` : `${hydrogen(260,250,{r:120,orbit:true})}${hydrogen(740,250,{r:120,orbit:true})}${tag(260,445,text.hydrogen)}${tag(740,445,text.hydrogen)}`}`;
+    if(!twinReady) controls=`<button class="stage-action primary" data-action="twins">${text.twinButton}</button>`;
   } else {
     const complete = scene===7 || bonds.every(value=>value!==null);
     const active = scene===7 ? [0,1] : bonds;
@@ -151,6 +160,8 @@ stage.addEventListener('click',event=>{
   if(!button){reactToTouch(event);return;}
   if(button.dataset.action==='proton') {nucleusReady=true;draw();$('next').hidden=false;extra('nucleusReady');}
   if(button.dataset.action==='oxygen') {oxygenReady=true;draw();$('next').hidden=false;extra('oxygenReady');}
+  if(button.dataset.action==='sun') {sunReady=true;draw();$('next').hidden=false;extra('sunDone');}
+  if(button.dataset.action==='twins') {twinReady=true;draw();$('next').hidden=false;extra('twinDone');}
   if(button.dataset.action==='neutron') {button.classList.remove('waving');void button.offsetWidth;button.classList.add('waving');extra('neutronHello');}
   if(button.dataset.electron!==undefined) {selected=Number(button.dataset.electron);draw();$('hint').textContent=c().selected;}
   if(button.dataset.target!==undefined) {
@@ -160,7 +171,7 @@ stage.addEventListener('click',event=>{
   }
   if(button.dataset.action)reactToTouch(event);
 });
-$('next').addEventListener('click',()=>{entered=true;moveTo(scene===7?6:scene+1);});
+$('next').addEventListener('click',()=>{entered=true;moveTo(scene===9?0:scene+1);});
 $('back').addEventListener('click',()=>moveTo(Math.max(0,scene-1)));
 $('home').addEventListener('click',()=>moveTo(0));
 $('language').addEventListener('click',()=>{cancelDrag();narrator.stop();lang=lang==='en'?'pl':'en';set('atom-friends-language',lang);render();if(entered)narrate(`scene-${scene}`,c().scenes[scene].text);});

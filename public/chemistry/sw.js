@@ -1,4 +1,4 @@
-const VERSION = '3a8c86b8ad61';
+const VERSION = 'f26eaeba3acf';
 const PREFIX = 'atom-friends-';
 const CACHE = `${PREFIX}${VERSION}`;
 const base = new URL('./', self.location.href);

@@ -29,7 +29,25 @@ export const COPY = {
   }
 };
 
+
+COPY.en.scenes.push(
+  {tag:'A TRIP TO THE SUN',title:'The Sun makes helium!',sub:'Tap the Sun to bring four hydrogen nuclei together.',text:'Deep inside the Sun it is very, very hot. Four hydrogen nuclei join through several steps. Two protons change into neutrons. Together they make a helium nucleus, and release energy that helps the Sun shine! Tap the Sun to see our simple picture.'},
+  {tag:'ANOTHER ATOM ADVENTURE',title:'Hydrogen finds a twin!',sub:'Tap to let two hydrogen atoms share.',text:'Two hydrogen atoms can be friends too! Each has one electron. When they share their electrons, they make a hydrogen molecule, called H two. Each hydrogen can count two electrons in its shell. Tap to bring the friends together!'}
+);
+COPY.pl.scenes.push(
+  {tag:'PODRÓŻ DO SŁOŃCA',title:'Słońce tworzy hel!',sub:'Dotknij Słońca i połącz cztery jądra wodoru.',text:'Głęboko wewnątrz Słońca jest bardzo gorąco. Cztery jądra wodoru łączą się w kilku etapach. Dwa protony zmieniają się w neutrony. Razem tworzą jądro helu i uwalniają energię, dzięki której Słońce świeci! Dotknij Słońca, aby zobaczyć nasz uproszczony obrazek.'},
+  {tag:'KOLEJNA PRZYGODA ATOMÓW',title:'Wodór znajduje bliźniaka!',sub:'Dotknij, żeby dwa wodory podzieliły się elektronami.',text:'Dwa atomy wodoru też mogą być przyjaciółmi! Każdy ma jeden elektron. Kiedy dzielą się elektronami, tworzą cząsteczkę wodoru, ha dwa. Każdy wodór może liczyć dwa elektrony na swojej powłoce. Dotknij, aby połączyć przyjaciół!'}
+);
+COPY.en.sunButton='Make helium'; COPY.pl.sunButton='Zrób hel';
+COPY.en.twinButton='Share together'; COPY.pl.twinButton='Podzielmy się';
+COPY.en.playAgain='Story again'; COPY.pl.playAgain='Historia od nowa';
+
 export const EXTRA_AUDIO = {
   en: { neutronHello: 'Hello! I am a neutron. This hydrogen has no neutrons. Watch for me inside oxygen! Touch the pink proton to build hydrogen.', nucleusReady: 'Our hydrogen nucleus is ready! One proton, no neutrons. Let’s meet its electron.', oxygenReady: 'Eight protons and eight neutrons, all together! This is the nucleus of oxygen.', one: COPY.en.one, done: COPY.en.done, gentle: COPY.en.gentle, selected: COPY.en.selected },
   pl: { neutronHello: 'Cześć! Jestem neutronem. Ten wodór nie ma neutronów. Szukaj mnie w jądrze tlenu! Dotknij różowego protonu, żeby zbudować wodór.', nucleusReady: 'Jądro wodoru gotowe! Jeden proton, bez neutronów. Poznajmy jego elektron.', oxygenReady: 'Osiem protonów i osiem neutronów razem! To jądro tlenu.', one: COPY.pl.one, done: COPY.pl.done, gentle: COPY.pl.gentle, selected: COPY.pl.selected }
 };
+
+EXTRA_AUDIO.en.sunDone='Amazing! Four hydrogen nuclei became one helium nucleus in several steps. Energy helps the Sun shine!';
+EXTRA_AUDIO.pl.sunDone='Wspaniale! Cztery jądra wodoru w kilku etapach stały się jednym jądrem helu. Energia pomaga Słońcu świecić!';
+EXTRA_AUDIO.en.twinDone='Hooray! The two hydrogen atoms share a pair of electrons. Together they make a hydrogen molecule!';
+EXTRA_AUDIO.pl.twinDone='Hurra! Dwa atomy wodoru dzielą parę elektronów. Razem tworzą cząsteczkę wodoru!';

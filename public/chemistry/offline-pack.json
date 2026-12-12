@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "version": "3a8c86b8ad61",
+  "version": "f26eaeba3acf",
   "assets": [
     {
       "path": "animations.css",
-      "bytes": 5875,
-      "sha256": "709e2d901d72be06fc2c8e20589b25fad7817529d7d2c65dee2eaec0dc6a8e6b"
+      "bytes": 6959,
+      "sha256": "e960a0c73b46e1f2a7c0b243ecc3057a856af6cbbc52b49cbcaa1ddc7508dda8"
     },
     {
       "path": "app.js",
-      "bytes": 14407,
-      "sha256": "f5e9d90d62c4d0e865b2a9cc7ad62b91a1cca197a41a6bc71129e5222ae97c9a"
+      "bytes": 16392,
+      "sha256": "96e4899b639ba184b960c73a2f9b934416ccaa69d672bf764c7ecebb0b767c6c"
     },
     {
       "path": "art.js",
@@ -118,14 +118,34 @@
       "sha256": "7be507c7905828950e4ccffd4baad9d9078b176c1ab4a9c628294768c0bd27cf"
     },
     {
+      "path": "audio/en-scene-8.mp3",
+      "bytes": 238279,
+      "sha256": "6844d0299d447eaf5fc0cdd4edeedaac5509649723c70ea2cb5f28b8c2905c6f"
+    },
+    {
+      "path": "audio/en-scene-9.mp3",
+      "bytes": 218217,
+      "sha256": "7e3dfb1a36063bdffba3be1faf32106e4733a05e897ef65c301832bfc4b2fb0c"
+    },
+    {
       "path": "audio/en-selected.mp3",
       "bytes": 24702,
       "sha256": "d825a228a05b8e01a5eb42862311e9fdb917b9a065594e709e1a9600185a83fc"
     },
     {
+      "path": "audio/en-sunDone.mp3",
+      "bytes": 125012,
+      "sha256": "70ae1ff4d660f3a8b25bbd956a08c3cf608523fce6cda4f162738095e3d1c0b5"
+    },
+    {
+      "path": "audio/en-twinDone.mp3",
+      "bytes": 97009,
+      "sha256": "c760d523bd9c248cf3284d4fe30b04d60ff5bae758cced3fbbcfcd61efb4c1d0"
+    },
+    {
       "path": "audio/manifest.json",
-      "bytes": 22090,
-      "sha256": "a64d49712e7549d8967c677d7bdf5869211c64a8a0528b6bbb25279021d0bd30"
+      "bytes": 28401,
+      "sha256": "0c5378628c5f52f1b053683c658b0c452594ae79ec9801de4b49ad24c6856824"
     },
     {
       "path": "audio/pl-done.mp3",
@@ -198,14 +218,34 @@
       "sha256": "f3eb4a7455d3770f1af5d61a92061d6b5b8eed1a41a10609397f4d75bead0005"
     },
     {
+      "path": "audio/pl-scene-8.mp3",
+      "bytes": 372026,
+      "sha256": "937ebe4b4b2862bca612adfa9eeb0ad8c6eadfc40d506976045455f2b908559c"
+    },
+    {
+      "path": "audio/pl-scene-9.mp3",
+      "bytes": 288016,
+      "sha256": "08e34dd5dc34f1e35f6786f25a6e5187958860c5990536da09c49a20c1eb48e1"
+    },
+    {
       "path": "audio/pl-selected.mp3",
       "bytes": 45600,
       "sha256": "14633b5fe2c95ebe7a4210acbf40a1707878037c7eaa0e1bb53b8b9211f1b94a"
     },
     {
+      "path": "audio/pl-sunDone.mp3",
+      "bytes": 147582,
+      "sha256": "625a6b01dc1df2e792e01d5c876f95fbee1c5a8053ef565655dc740c1154f560"
+    },
+    {
+      "path": "audio/pl-twinDone.mp3",
+      "bytes": 108712,
+      "sha256": "123b9cf20d71d5e6b09f3bb31f072408cb9a4b3883fc5286f809e901de20b585"
+    },
+    {
       "path": "content.js",
-      "bytes": 10871,
-      "sha256": "6ce9e658220a51f632083225749f86cce9fe7196c4cb7ea72c203bcc1ba55499"
+      "bytes": 13142,
+      "sha256": "a8027f1851c21dd5ff1e38f33a7c161e0fade028dc0683c93dab7ccba6e43974"
     },
     {
       "path": "engine.js",
@@ -228,5 +268,5 @@
       "sha256": "b1ae25dc562d7660ba94aa03a4c1545081f7606fa938abc6f487f44f0afb6efc"
     }
   ],
-  "totalBytes": 4258653
+  "totalBytes": 5865157
 }

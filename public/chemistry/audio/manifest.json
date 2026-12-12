@@ -283,6 +283,46 @@
     },
     {
       "lang": "en",
+      "id": "scene-8",
+      "text": "Deep inside the Sun it is very, very hot. Four hydrogen nuclei join through several steps. Two protons change into neutrons. Together they make a helium nucleus, and release energy that helps the Sun shine! Tap the Sun to see our simple picture.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-8.mp3",
+      "hash": "be190911714936cb56612ce3562454820b6834031d6a4a9806e64d2cb8a15946",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:03.778Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-9",
+      "text": "Two hydrogen atoms can be friends too! Each has one electron. When they share their electrons, they make a hydrogen molecule, called H two. Each hydrogen can count two electrons in its shell. Tap to bring the friends together!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-9.mp3",
+      "hash": "d10995a30bc2f377d7c2afc574747cb2293196fa2e6dd17aa1a14ce73a5a3f83",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:02.727Z"
+    },
+    {
+      "lang": "en",
       "id": "selected",
       "text": "Now touch a glowing space.",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
@@ -300,6 +340,46 @@
         "speed": 0.92
       },
       "generatedAt": "2026-11-27T13:41:08.115Z"
+    },
+    {
+      "lang": "en",
+      "id": "sunDone",
+      "text": "Amazing! Four hydrogen nuclei became one helium nucleus in several steps. Energy helps the Sun shine!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-sunDone.mp3",
+      "hash": "c83043053822b20c67baa737aa2a08b4e1dd1c827df5e230c97287b63bad9a55",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:02.905Z"
+    },
+    {
+      "lang": "en",
+      "id": "twinDone",
+      "text": "Hooray! The two hydrogen atoms share a pair of electrons. Together they make a hydrogen molecule!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-twinDone.mp3",
+      "hash": "a2d31695e28f5d5fa2d7540103924f0345fddb15189ce2b95bba702b3afc44cf",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:03.109Z"
     },
     {
       "lang": "pl",
@@ -583,6 +663,46 @@
     },
     {
       "lang": "pl",
+      "id": "scene-8",
+      "text": "Głęboko wewnątrz Słońca jest bardzo gorąco. Cztery jądra wodoru łączą się w kilku etapach. Dwa protony zmieniają się w neutrony. Razem tworzą jądro helu i uwalniają energię, dzięki której Słońce świeci! Dotknij Słońca, aby zobaczyć nasz uproszczony obrazek.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-8.mp3",
+      "hash": "a5921b67d912d318bd2f86694374e374ee99dd709b087a81f2c71650035a336a",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:04.168Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-9",
+      "text": "Dwa atomy wodoru też mogą być przyjaciółmi! Każdy ma jeden elektron. Kiedy dzielą się elektronami, tworzą cząsteczkę wodoru, ha dwa. Każdy wodór może liczyć dwa elektrony na swojej powłoce. Dotknij, aby połączyć przyjaciół!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-9.mp3",
+      "hash": "cb75f3f07f0214b0fd1018ad4168e71971c6746c2de87ad008b27d824ca9c063",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:04.170Z"
+    },
+    {
+      "lang": "pl",
       "id": "selected",
       "text": "Teraz dotknij świecącego miejsca.",
       "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
@@ -600,6 +720,46 @@
         "speed": 0.92
       },
       "generatedAt": "2026-11-27T13:41:12.020Z"
+    },
+    {
+      "lang": "pl",
+      "id": "sunDone",
+      "text": "Wspaniale! Cztery jądra wodoru w kilku etapach stały się jednym jądrem helu. Energia pomaga Słońcu świecić!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-sunDone.mp3",
+      "hash": "b605720f5e1befce7782fe23b56d8cde631ed6bcfdfc3d0935cb980f87c90894",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:05.408Z"
+    },
+    {
+      "lang": "pl",
+      "id": "twinDone",
+      "text": "Hurra! Dwa atomy wodoru dzielą parę elektronów. Razem tworzą cząsteczkę wodoru!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-twinDone.mp3",
+      "hash": "fe64174eeddd94ae263db0bf7775e1ba6b68c9e20dde8ca8ba75769171307a5a",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T10:04:04.685Z"
     }
   ]
 }
