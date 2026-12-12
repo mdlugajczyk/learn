@@ -3,6 +3,46 @@
   "entries": [
     {
       "lang": "en",
+      "id": "airDone",
+      "text": "Two oxygen atoms share electrons. This is oxygen, O two!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-airDone.mp3",
+      "hash": "691653a597144133f5054b4592c45c9421f64e1f5b2c9a0aadd76c8f12019f9d",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:35.642Z"
+    },
+    {
+      "lang": "en",
+      "id": "bubbleDone",
+      "text": "One carbon and two oxygens make carbon dioxide. C O two!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-bubbleDone.mp3",
+      "hash": "10b6220f3d5317457a369aa81e2e2a535f9488b893a45b439782bbc8cb0ecced",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:35.910Z"
+    },
+    {
+      "lang": "en",
       "id": "done",
       "text": "Two shared pairs. Three happy atom friends!",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
@@ -160,6 +200,46 @@
         "speed": 0.92
       },
       "generatedAt": "2026-11-27T17:39:12.576Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-10",
+      "text": "Two oxygen atoms can share electrons and stick together. They make an oxygen molecule called O two. There are oxygen molecules in the air we breathe. Tap to bring the two oxygen atoms together!",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-10.mp3",
+      "hash": "a66e3a027fb4d10360324d4f4b82bfb50ae0eaf5437607d1768fca8958b1f840",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:35.922Z"
+    },
+    {
+      "lang": "en",
+      "id": "scene-11",
+      "text": "Carbon can join two oxygen atoms to make carbon dioxide. Each oxygen shares electrons with carbon. Carbon dioxide is a gas in our breath and in fizzy bubbles! Tap to make a carbon dioxide molecule.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "voice": "Jessica - Playful, Bright, Warm",
+      "model": "eleven_flash_v2",
+      "filename": "en-scene-11.mp3",
+      "hash": "bd7a080cc240b3f5e74c95263f06190090ec14a73963f4343678fc6a9f00956b",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:35.963Z"
     },
     {
       "lang": "en",
@@ -383,6 +463,46 @@
     },
     {
       "lang": "pl",
+      "id": "airDone",
+      "text": "Dwa atomy tlenu dzielą elektrony. To tlen, O dwa!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-airDone.mp3",
+      "hash": "25e6435b8c6d8267fdd99fc6af0b1253e7ee7aaca3bd203d53681450a3ec0326",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:37.413Z"
+    },
+    {
+      "lang": "pl",
+      "id": "bubbleDone",
+      "text": "Jeden węgiel i dwa tleny tworzą dwutlenek węgla. Ce O dwa!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-bubbleDone.mp3",
+      "hash": "d37b0b7bccbcd8954941de45bbce8beec45e8cb36f77e42eaea6e77986cfa8b3",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:37.208Z"
+    },
+    {
+      "lang": "pl",
       "id": "done",
       "text": "Dwie wspólne pary. Trzy szczęśliwe atomy!",
       "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
@@ -540,6 +660,46 @@
         "speed": 0.92
       },
       "generatedAt": "2026-11-27T17:39:12.793Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-10",
+      "text": "Dwa atomy tlenu mogą dzielić elektrony i trzymać się razem. Tworzą cząsteczkę tlenu, O dwa. Cząsteczki tlenu są w powietrzu, którym oddychamy. Dotknij, aby połączyć dwa atomy tlenu!",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-10.mp3",
+      "hash": "09253f145ca4e4a8e26deb5247c7911189b120437cef605634ce5d57780f3a04",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:36.800Z"
+    },
+    {
+      "lang": "pl",
+      "id": "scene-11",
+      "text": "Węgiel może połączyć się z dwoma atomami tlenu i stworzyć dwutlenek węgla. Każdy tlen dzieli elektrony z węglem. Dwutlenek węgla jest w naszym oddechu i w musujących bąbelkach! Dotknij, aby stworzyć cząsteczkę.",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice - Clear, Engaging Educator",
+      "model": "eleven_multilingual_v2",
+      "filename": "pl-scene-11.mp3",
+      "hash": "f8d693b756c232c6b944614cda6c003f8ebe86c8cbb4ca294ef1df12f19cedbe",
+      "provider": "elevenlabs",
+      "outputFormat": "mp3_44100_128",
+      "voiceSettings": {
+        "stability": 0.6,
+        "similarity_boost": 0.82,
+        "style": 0.08,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "generatedAt": "2026-12-12T12:21:36.880Z"
     },
     {
       "lang": "pl",

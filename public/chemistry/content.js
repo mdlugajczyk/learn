@@ -42,6 +42,19 @@ COPY.en.sunButton='Make helium'; COPY.pl.sunButton='Zrób hel';
 COPY.en.twinButton='Share together'; COPY.pl.twinButton='Podzielmy się';
 COPY.en.playAgain='Story again'; COPY.pl.playAgain='Historia od nowa';
 
+COPY.en.scenes.push(
+ {tag:'AIR ADVENTURE',title:'Two oxygens team up!',sub:'Tap to make an oxygen molecule.',text:'Two oxygen atoms can share electrons and stick together. They make an oxygen molecule called O two. There are oxygen molecules in the air we breathe. Tap to bring the two oxygen atoms together!'},
+ {tag:'BUBBLE ADVENTURE',title:'Meet carbon dioxide!',sub:'One carbon and two oxygens make CO₂.',text:'Carbon can join two oxygen atoms to make carbon dioxide. Each oxygen shares electrons with carbon. Carbon dioxide is a gas in our breath and in fizzy bubbles! Tap to make a carbon dioxide molecule.'}
+);
+COPY.pl.scenes.push(
+ {tag:'PRZYGODA W POWIETRZU',title:'Dwa tleny razem!',sub:'Dotknij, aby stworzyć cząsteczkę tlenu.',text:'Dwa atomy tlenu mogą dzielić elektrony i trzymać się razem. Tworzą cząsteczkę tlenu, O dwa. Cząsteczki tlenu są w powietrzu, którym oddychamy. Dotknij, aby połączyć dwa atomy tlenu!'},
+ {tag:'PRZYGODA Z BĄBELKAMI',title:'Poznaj dwutlenek węgla!',sub:'Jeden węgiel i dwa tleny tworzą CO₂.',text:'Węgiel może połączyć się z dwoma atomami tlenu i stworzyć dwutlenek węgla. Każdy tlen dzieli elektrony z węglem. Dwutlenek węgla jest w naszym oddechu i w musujących bąbelkach! Dotknij, aby stworzyć cząsteczkę.'}
+);
+COPY.en.menu='Choose an adventure'; COPY.pl.menu='Wybierz przygodę';
+COPY.en.menuLabels=['Atom story','Make water','Sun makes helium','Hydrogen twins','Oxygen in the air','Fizzy carbon dioxide'];
+COPY.pl.menuLabels=['Historia atomów','Zrób wodę','Słońce tworzy hel','Wodorowe bliźniaki','Tlen w powietrzu','Musujący dwutlenek węgla'];
+COPY.en.makeMolecule='Bring them together'; COPY.pl.makeMolecule='Połącz atomy';
+
 export const EXTRA_AUDIO = {
   en: { neutronHello: 'Hello! I am a neutron. This hydrogen has no neutrons. Watch for me inside oxygen! Touch the pink proton to build hydrogen.', nucleusReady: 'Our hydrogen nucleus is ready! One proton, no neutrons. Let’s meet its electron.', oxygenReady: 'Eight protons and eight neutrons, all together! This is the nucleus of oxygen.', one: COPY.en.one, done: COPY.en.done, gentle: COPY.en.gentle, selected: COPY.en.selected },
   pl: { neutronHello: 'Cześć! Jestem neutronem. Ten wodór nie ma neutronów. Szukaj mnie w jądrze tlenu! Dotknij różowego protonu, żeby zbudować wodór.', nucleusReady: 'Jądro wodoru gotowe! Jeden proton, bez neutronów. Poznajmy jego elektron.', oxygenReady: 'Osiem protonów i osiem neutronów razem! To jądro tlenu.', one: COPY.pl.one, done: COPY.pl.done, gentle: COPY.pl.gentle, selected: COPY.pl.selected }
@@ -51,3 +64,8 @@ EXTRA_AUDIO.en.sunDone='Amazing! Four hydrogen nuclei became one helium nucleus 
 EXTRA_AUDIO.pl.sunDone='Wspaniale! Cztery jądra wodoru w kilku etapach stały się jednym jądrem helu. Energia pomaga Słońcu świecić!';
 EXTRA_AUDIO.en.twinDone='Hooray! The two hydrogen atoms share a pair of electrons. Together they make a hydrogen molecule!';
 EXTRA_AUDIO.pl.twinDone='Hurra! Dwa atomy wodoru dzielą parę elektronów. Razem tworzą cząsteczkę wodoru!';
+
+EXTRA_AUDIO.en.airDone='Two oxygen atoms share electrons. This is oxygen, O two!';
+EXTRA_AUDIO.pl.airDone='Dwa atomy tlenu dzielą elektrony. To tlen, O dwa!';
+EXTRA_AUDIO.en.bubbleDone='One carbon and two oxygens make carbon dioxide. C O two!';
+EXTRA_AUDIO.pl.bubbleDone='Jeden węgiel i dwa tleny tworzą dwutlenek węgla. Ce O dwa!';

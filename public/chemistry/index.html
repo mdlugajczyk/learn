@@ -19,6 +19,7 @@
     <header class="topbar">
       <button id="home" class="brand" aria-label="Atom Friends home"><span class="brand-mark" aria-hidden="true">⚛</span><span>atom friends<small>LITTLE CHEMISTRY</small></span></button>
       <div class="tools">
+        <button id="lessons" class="tool lessons-button" aria-label="Choose an adventure">☰</button>
         <button id="language" class="tool language" aria-label="Switch to Polish">PL</button>
         <button id="sound" class="tool" aria-label="Turn sound off" aria-pressed="true"></button>
         <button id="parent" class="tool" aria-label="For grown-ups"></button>
@@ -35,6 +36,7 @@
     <footer class="controls"><button id="back" class="secondary"></button><span id="hint" class="hint"></span><button id="next" class="primary"></button></footer>
     <div class="bottomline"><a id="allGames" href="../">All games</a><span id="offline" role="status">Preparing offline play…</span></div>
   </main>
+  <dialog id="lessonsDialog" aria-labelledby="lessonsTitle"><div class="lessons-head"><h2 id="lessonsTitle"></h2><button id="lessonsClose" class="tool close" aria-label="Close">×</button></div><div id="lessonChoices" class="lesson-grid"></div></dialog>
   <dialog id="parentDialog"><form method="dialog"><button class="tool close" aria-label="Close">×</button><h2 id="parentTitle"></h2><div id="parentCopy"></div><button id="parentClose" class="primary" value="close"></button></form></dialog>
   <noscript>This little chemistry adventure needs JavaScript.</noscript>
   <script type="module" src="app.js"></script>

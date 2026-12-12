@@ -11,7 +11,7 @@ let scene = 0, nucleusReady = false, oxygenReady = false, bonds = emptyBonds(), 
 let suppressClick = false, offlineReady = false;
 let joiningHydrogen = null;
 let reactionTimer;
-let sunReady=false, twinReady=false;
+let sunReady=false, twinReady=false, airReady=false, bubbleReady=false;
 const narrator = new Narrator((active,error) => { $('replay').classList.toggle('speaking',active); $('stage').classList.toggle('is-speaking',active); if(error)$('caption').textContent=c().audioError; });
 narrator.enabled = get('atom-friends-sound') !== 'off';
 const c = () => COPY[lang];
@@ -25,6 +25,8 @@ function moveTo(next) {
   if (scene === 6) bonds = emptyBonds();
   if (scene === 8) sunReady=false;
   if (scene === 9) twinReady=false;
+  if (scene === 10) airReady=false;
+  if (scene === 11) bubbleReady=false;
   render(); if (entered) narrate(`scene-${scene}`,c().scenes[scene].text);
 }
 function render() {
@@ -32,7 +34,7 @@ function render() {
   const text = c(), step = text.scenes[scene];
   $('title').textContent = step.title; $('eyebrow').textContent = step.tag; $('subtitle').textContent = step.sub;
   $('caption').textContent = step.text; $('parentTitle').textContent = text.parentTitle; $('parentCopy').innerHTML = text.parentCopy;
-  $('parentClose').textContent = text.close; $('parent').setAttribute('aria-label',text.parent); $('replay').setAttribute('aria-label',text.listen);
+  $('lessons').setAttribute('aria-label',text.menu); $('parentClose').textContent = text.close; $('parent').setAttribute('aria-label',text.parent); $('replay').setAttribute('aria-label',text.listen);
   $('parent').innerHTML = grownup; $('replay').innerHTML = speaker;
   $('language').textContent = lang === 'en' ? 'PL' : 'EN'; $('language').setAttribute('aria-label',lang==='en'?'Switch to Polish':'Zmień na angielski');
   document.querySelector('.brand small').textContent = text.brand;
@@ -41,8 +43,8 @@ function render() {
   $('progress').innerHTML = text.scenes.slice(1).map((_,i)=>`<span class="step ${scene > i?'passed':''} ${scene===i+1?'current':''}" ${scene===i+1?'aria-current="step"':''}><span class="sr-only">${i+1}: ${text.scenes[i+1].title}</span></span>`).join('');
   $('progress').hidden = scene === 0;
   $('back').textContent = text.back; $('back').hidden = scene === 0;
-  $('next').textContent = scene === 0 ? text.start : scene === 9 ? text.playAgain : text.next;
-  $('next').hidden = scene === 1 && !nucleusReady || scene === 4 && !oxygenReady || scene === 6 && bonds.some(value=>value===null) || scene === 8 && !sunReady || scene === 9 && !twinReady;
+  $('next').textContent = scene === 0 ? text.start : scene === 11 ? text.playAgain : text.next;
+  $('next').hidden = scene === 1 && !nucleusReady || scene === 4 && !oxygenReady || scene === 6 && bonds.some(value=>value===null) || scene === 8 && !sunReady || scene === 9 && !twinReady || scene === 10 && !airReady || scene === 11 && !bubbleReady;
   $('hint').textContent = scene === 6 ? text.drag : '';
   stage.className = `stage scene-${scene}`;
   draw(); lastSpeech = {id:`scene-${scene}`,text:step.text};
@@ -71,6 +73,16 @@ function draw() {
   } else if (scene===9) {
     art=`${twinReady ? `<g class="twin-joined">${hydrogen(400,250,{r:120,electron:false})}${hydrogen(600,250,{r:120,electron:false})}<g class="shared-pair">${particle(480,250,'electron',16)}${particle(520,250,'electron',16)}</g></g><text x="500" y="465" class="formula">H₂</text>${celebration()}` : `${hydrogen(260,250,{r:120,orbit:true})}${hydrogen(740,250,{r:120,orbit:true})}${tag(260,445,text.hydrogen)}${tag(740,445,text.hydrogen)}`}`;
     if(!twinReady) controls=`<button class="stage-action primary" data-action="twins">${text.twinButton}</button>`;
+  } else if (scene===10 || scene===11) {
+    const ready=scene===10?airReady:bubbleReady;
+    const centers=scene===10?(ready?[405,595]:[260,740]):(ready?[300,500,700]:[200,500,800]);
+    const types=scene===10?['O','O']:['O','C','O'];
+    art=centers.map((x,i)=>`<g class="molecule-piece ${ready?'molecule-arrive':''}" style="--piece-delay:${i*.12}s" transform="translate(${x} 250)"><circle r="${types[i]==='C'?68:75}" class="molecule-ball ${types[i]==='C'?'carbon-ball':'oxygen-ball'}"/><text y="13" class="molecule-letter">${types[i]}</text></g>`).join('');
+    if(ready){
+      art+=centers.slice(0,-1).map((x,i)=>`<g class="bond-lines"><line x1="${x+72}" y1="240" x2="${centers[i+1]-72}" y2="240"/><line x1="${x+72}" y1="260" x2="${centers[i+1]-72}" y2="260"/></g>`).join('');
+      art+=`<text x="500" y="445" class="formula">${scene===10?'O₂':'CO₂'}</text>${celebration()}`;
+    }
+    if(!ready)controls=`<button class="stage-action primary" data-action="${scene===10?'air':'bubble'}">${text.makeMolecule}</button>`;
   } else {
     const complete = scene===7 || bonds.every(value=>value!==null);
     const active = scene===7 ? [0,1] : bonds;
@@ -161,6 +173,8 @@ stage.addEventListener('click',event=>{
   if(button.dataset.action==='proton') {nucleusReady=true;draw();$('next').hidden=false;extra('nucleusReady');}
   if(button.dataset.action==='oxygen') {oxygenReady=true;draw();$('next').hidden=false;extra('oxygenReady');}
   if(button.dataset.action==='sun') {sunReady=true;draw();$('next').hidden=false;extra('sunDone');}
+  if(button.dataset.action==='air') {airReady=true;draw();$('next').hidden=false;extra('airDone');}
+  if(button.dataset.action==='bubble') {bubbleReady=true;draw();$('next').hidden=false;extra('bubbleDone');}
   if(button.dataset.action==='twins') {twinReady=true;draw();$('next').hidden=false;extra('twinDone');}
   if(button.dataset.action==='neutron') {button.classList.remove('waving');void button.offsetWidth;button.classList.add('waving');extra('neutronHello');}
   if(button.dataset.electron!==undefined) {selected=Number(button.dataset.electron);draw();$('hint').textContent=c().selected;}
@@ -171,7 +185,11 @@ stage.addEventListener('click',event=>{
   }
   if(button.dataset.action)reactToTouch(event);
 });
-$('next').addEventListener('click',()=>{entered=true;moveTo(scene===9?0:scene+1);});
+$('next').addEventListener('click',()=>{entered=true;moveTo(scene===11?0:scene+1);});
+$('lessons').addEventListener('click',()=>{narrator.stop();cancelDrag();const t=c();$('lessonsTitle').textContent=t.menu;$('lessonChoices').innerHTML=[1,6,8,9,10,11].map((id,i)=>`<button class="lesson-choice" data-lesson="${id}"><span class="lesson-symbol">${['⚛','💧','☀','H₂','O₂','CO₂'][i]}</span><span>${t.menuLabels[i]}</span></button>`).join('');$('lessonsDialog').showModal();});
+$('lessonsClose').addEventListener('click',()=>$('lessonsDialog').close());
+$('lessonChoices').addEventListener('click',event=>{const target=event.target.closest('[data-lesson]');if(!target)return;$('lessonsDialog').close();entered=true;moveTo(Number(target.dataset.lesson));});
+$('lessonsDialog').addEventListener('click',event=>{if(event.target===$('lessonsDialog'))$('lessonsDialog').close();});
 $('back').addEventListener('click',()=>moveTo(Math.max(0,scene-1)));
 $('home').addEventListener('click',()=>moveTo(0));
 $('language').addEventListener('click',()=>{cancelDrag();narrator.stop();lang=lang==='en'?'pl':'en';set('atom-friends-language',lang);render();if(entered)narrate(`scene-${scene}`,c().scenes[scene].text);});
