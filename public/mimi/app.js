@@ -50,9 +50,9 @@ function renderHome() {
   practiceButton.className = 'practice-start';
   practiceButton.innerHTML = `${icon('replay')}<span>Poćwicz z Mimi</span>`;
   practiceButton.disabled = !practiceSteps.length;
-  practiceButton.setAttribute('aria-label', practiceSteps.length ? 'Poćwicz poznane litery i słowa' : 'Powtórka pojawi się po poznaniu liter');
+  practiceButton.setAttribute('aria-label', practiceSteps.length ? 'Poćwicz poznane słowa' : 'Powtórka pojawi się po poznaniu pierwszego słowa');
   document.querySelector('#start').after(practiceButton);
-  practiceButton.onclick = () => { practice = { steps: makePractice(progress), index: 0, done: false, mistakes: 0 }; renderPractice(); };
+  practiceButton.onclick = () => { practice = { steps: makePractice(progress), index: 0, phase: 'read', done: false, mistakes: 0 }; renderPractice(); };
   document.querySelector('#home').onclick = () => location.assign('../');
   document.querySelectorAll('[data-lesson]').forEach(el => el.addEventListener('click', () => {
     progress.selected = Number(el.dataset.lesson);
@@ -82,15 +82,17 @@ async function guarded(action) {
 function renderPractice() {
   resetPlayback(); view = 'practice';
   const step = practice.steps[practice.index], revision = token;
-  const units = step.type === 'blend' ? step.target.split('').join(' + ') : '';
-  app.innerHTML = `<div class="shell session">${header(true)}<div class="page-progress" aria-label="Zadanie ${practice.index + 1} z ${practice.steps.length}"><span style="width:${100 * (practice.index + 1) / practice.steps.length}%"></span></div><section class="play-page"><p class="little-label">Poćwicz z Mimi</p>${units ? `<div class="practice-units">${units}</div>` : `<div class="listen-mark">${icon('speaker')}</div>`}<div class="contrast-options practice-options">${step.options.map(option => `<button class="syllable-choice" data-answer="${option}">${option}</button>`).join('')}</div></section><footer class="play-controls"><div></div><div id="feedback" role="status" aria-live="polite"></div>${button('next', 'next', 'Dalej', 'next icon')}</footer></div>`;
+  const picture = option => ['OKO', 'NOS', 'NOGA'].includes(option) ? `<img class="art" src="assets/mimi-${option.toLowerCase()}.webp" alt="" draggable="false">` : image(option);
+  const choices = practice.phase === 'choose' ? `<div class="scene three practice-pictures">${step.options.map(option => `<button class="character" data-answer="${option}" aria-label="${option}">${picture(option)}</button>`).join('')}</div>` : '';
+  app.innerHTML = `<div class="shell session">${header(true)}<div class="page-progress" aria-label="Zadanie ${practice.index + 1} z ${practice.steps.length}"><span style="width:${100 * (practice.index + 1) / practice.steps.length}%"></span></div><section class="play-page"><div class="reading-card"><p class="little-label">Przeczytaj na głos</p><h1 class="reading-target">${targetMarkup(step.target)}</h1></div>${choices}</section><footer class="play-controls"><div></div><div id="feedback" role="status" aria-live="polite"></div>${button('next', 'next', 'Dalej', 'next icon')}</footer></div>`;
   document.querySelector('#home').onclick = () => { resetPlayback(); practice = null; renderHome(); };
   document.querySelector('#speaker').onclick = () => void guarded(() => practicePrompt(step, token));
   const nextButton = document.querySelector('#next');
   nextButton.hidden = !practice.done;
   nextButton.onclick = () => {
     if (busy || !practice.done) return;
-    practice.index++; practice.done = false;
+    if (practice.phase === 'read') { practice.phase = 'choose'; practice.done = false; return renderPractice(); }
+    practice.index++; practice.phase = 'read'; practice.done = false;
     if (practice.index < practice.steps.length) return renderPractice();
     resetPlayback(); practice = null; view = 'complete';
     app.innerHTML = `<div class="shell home">${header()}<p class="eyebrow">Poćwiczone!</p><h1>Brawo!</h1><div class="finish-art">${image('MIMI')}<span class="finish-check">${icon('check')}</span></div><p class="finish-copy">Mimi dziękuje za wspólną zabawę.</p>${button('finishHome', 'home', 'Wróć do książeczek', 'start')}</div>`;
@@ -111,17 +113,18 @@ function renderPractice() {
     document.querySelector('#feedback').innerHTML = icon('check');
     await narrator.play('correct-1');
     if (revision !== token) return;
-    if (step.type === 'blend') await narrator.play(unitAudio(step.target));
+    await narrator.play(unitAudio(step.target));
     if (revision !== token) return;
     nextButton.hidden = false; busy = false;
   });
-  if (practice.done) { document.querySelector(`[data-answer="${step.target}"]`)?.classList.add('correct'); document.querySelectorAll('[data-answer]').forEach(el => el.disabled = true); }
+  if (practice.done && practice.phase === 'choose') { document.querySelector(`[data-answer="${step.target}"]`)?.classList.add('correct'); document.querySelectorAll('[data-answer]').forEach(el => el.disabled = true); }
   else void guarded(() => practicePrompt(step, revision));
 }
 
 async function practicePrompt(step, revision) {
-  const played = await narrator.play(`practice-${step.type}`);
-  if (played && revision === token && step.type !== 'blend') await narrator.play(unitAudio(step.target));
+  const phase = practice.phase;
+  const played = await narrator.play(phase === 'read' ? 'practice-read' : 'practice-picture');
+  if (played && revision === token && phase === 'read') { practice.done = true; document.querySelector('#next').hidden = false; }
 }
 
 function renderStep() {

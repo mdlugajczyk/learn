@@ -1041,6 +1041,36 @@
       "sha256": "b3e7aab0b6f3b99a4ff3bac47c6421b2dbc6406c98928499f12c4f01ca976c65",
       "generatedAt": "2026-12-17T10:06:07.506Z",
       "qaStatus": "pending-listening-review"
+    },
+    {
+      "id": "practice-read",
+      "text": "Przeczytaj słowo na głos. Kiedy skończysz, dotknij strzałki. Potem wybierz obrazek.",
+      "filename": "practice-read.mp3",
+      "source": "ai",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice",
+      "language": "pl",
+      "contentHash": "8de56614571c9c50f37c9451065b038d865cb87915401b7f97043feee51cd0cb",
+      "sha256": "2880929c50c948e8c7c8e90c0a88278c0325a8f579cc3f25760de252b14f39b2",
+      "generatedAt": "2026-12-17T10:40:39.787Z",
+      "qaStatus": "pending-listening-review"
+    },
+    {
+      "id": "practice-picture",
+      "text": "Teraz dotknij pasującego obrazka.",
+      "filename": "practice-picture.mp3",
+      "source": "ai",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice",
+      "language": "pl",
+      "contentHash": "689b372912cdf354474c570b7dd66abfc9c4f4a127e339d9ca963c47cad50381",
+      "sha256": "88742f9717be39801685ebe6324a3b2313844415e731cb738b8ba4c6d9d0d79c",
+      "generatedAt": "2026-12-17T10:40:40.110Z",
+      "qaStatus": "pending-listening-review"
     }
   ]
 }

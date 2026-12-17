@@ -6,6 +6,8 @@ export const SPOKEN = {
   'join-sounds': 'Spróbuj przeczytać na głos. Kiedy skończysz, dotknij strzałki.',
   'join-chunks': 'Spróbuj przeczytać to słowo na głos. Kiedy skończysz, dotknij strzałki.',
   'listen-choose': 'Posłuchaj. Dotknij pasującego napisu.',
+  'practice-read': 'Przeczytaj słowo na głos. Kiedy skończysz, dotknij strzałki. Potem wybierz obrazek.',
+  'practice-picture': 'Teraz dotknij pasującego obrazka.',
   'practice-letter': 'Posłuchaj dźwięku. Znajdź pasującą literę.',
   'practice-blend': 'Połącz te litery. Który napis pasuje?',
   'practice-word': 'Posłuchaj słowa. Znajdź pasujący napis.',

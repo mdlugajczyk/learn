@@ -14,13 +14,12 @@ export function discoveredItems(progress) {
 }
 
 export function makePractice(progress, random = Math.random) {
-  const pool = discoveredItems(progress);
-  const groups = ['letter', 'blend', 'word'].map(type => {
-    const values = pool[type];
-    if (values.length < 2) return [];
-    return shuffle(values, random).slice(0, 3).map(target => ({ type, target, options: shuffle([target, ...shuffle(values.filter(value => value !== target), random).slice(0, 2)], random) }));
+  const categories = [['MAMA', 'MIMI', 'TATA', 'LALA'], ['OKO', 'NOS', 'NOGA']];
+  const known = discoveredItems(progress).word.filter(word => categories.some(group => group.includes(word)));
+  if (!known.length) return [];
+  const targets = [...shuffle(known, random), ...shuffle(known, random)].slice(0, 8);
+  return targets.map(target => {
+    const category = categories.find(group => group.includes(target));
+    return { target, options: shuffle([target, ...shuffle(category.filter(word => word !== target), random).slice(0, 2)], random) };
   });
-  const steps = [];
-  for (let i = 0; i < 3; i++) for (const group of groups) if (group[i]) steps.push(group[i]);
-  return steps;
 }

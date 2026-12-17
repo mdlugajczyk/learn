@@ -21,33 +21,39 @@ try {
     const narrate = Narrator.prototype.play;
     window.practiceAudio = [];
     Narrator.prototype.play = function(id, options) { window.practiceAudio.push(id); return narrate.call(this, id, options); };
-    const play = HTMLMediaElement.prototype.play;
-    HTMLMediaElement.prototype.play = function(...args) { this.defaultPlaybackRate = 8; this.playbackRate = 8; return play.apply(this, args); };
+    // Load each actual offline file, then signal completion deterministically;
+    // headless Chrome may stall its audio output in an offline context.
+    HTMLMediaElement.prototype.play = function() {
+      return fetch(this.src).then(response => {
+        if (!response.ok) throw new Error(`Missing offline audio: ${this.src}`);
+        setTimeout(() => this.dispatchEvent(new Event('ended')), 20);
+      });
+    };
   });
   await page.locator('#practiceStart').click();
-  const types = new Set();
+  const targets = new Set();
+  page.on('pageerror', error => console.error('Page error:', error.message));
+  page.on('console', message => { if (message.type() === 'warning') console.error('Browser warning:', message.text()); });
   while (await page.locator('.session').count()) {
-    await page.waitForFunction(() => {
-      const log = window.practiceAudio;
-      const index = log.findLastIndex(id => id.startsWith('practice-'));
-      return index >= 0 && (log[index] === 'practice-blend' || log.slice(index + 1).some(id => /^(sound|word)-/.test(id)));
-    });
-    const { type, target } = await page.evaluate(() => {
-      const prompt = [...window.practiceAudio].reverse().find(id => id.startsWith('practice-'));
-      const type = prompt.slice('practice-'.length);
-      const units = document.querySelector('.practice-units');
-      const last = window.practiceAudio.at(-1);
-      return { type, target: units ? units.textContent.replace(/[^A-Z]/g, '') : last.replace(/^(sound|word)-/, '').toUpperCase() };
-    });
-    types.add(type);
-    console.log(`Checking ${type}: ${target}`);
+    await page.locator('#next').waitFor({state:'visible', timeout:20000}).catch(async error => { console.error('Audio at failure:', await page.evaluate(() => window.practiceAudio)); throw error; });
+    const target = await page.locator('.reading-target').textContent();
+    targets.add(target);
+    assert.equal(await page.locator('[data-answer]').count(), 0, 'Pictures must wait for the reading attempt');
+    assert.deepEqual(await page.evaluate(() => window.practiceAudio), ['practice-read']);
+    await page.locator('#next').click();
+    await page.waitForFunction(() => window.practiceAudio.includes('practice-picture'));
+    assert.ok(!(await page.evaluate(() => window.practiceAudio)).includes(`word-${target.toLowerCase()}`), 'Answer spoken before the choice');
     assert.ok(await page.locator(`[data-answer="${target}"]`).count(), `Missing ${target}`);
+    assert.equal(await page.locator('[data-answer]').count(), 3);
+    const layout = await page.evaluate(() => ({ overflow: document.documentElement.scrollWidth > innerWidth, bottom: Math.max(...[...document.querySelectorAll('[data-answer]')].map(el => el.getBoundingClientRect().bottom)), height: innerHeight }));
+    assert.equal(layout.overflow, false);
+    assert.ok(layout.bottom <= layout.height, 'Picture choices should fit the phone screen');
     await page.locator(`[data-answer="${target}"]`).click();
-    await page.locator('#next').waitFor({state:'visible', timeout:20000});
+    await page.locator('#next').waitFor({state:'visible', timeout:20000}).catch(async error => { console.error('Audio at failure:', await page.evaluate(() => window.practiceAudio)); throw error; });
     await page.evaluate(() => { window.practiceAudio = []; });
     await page.locator('#next').click();
   }
-  assert.deepEqual(types, new Set(['letter', 'blend', 'word']));
+  assert.deepEqual(targets, new Set(['MAMA', 'MIMI']));
   assert.equal(await page.evaluate(() => localStorage.getItem('mimi-reading-v1')), saved);
   await page.locator('#home').click();
   assert.equal(await page.evaluate(() => localStorage.getItem('mimi-reading-v1')), saved);
