@@ -996,6 +996,51 @@
       "sha256": "2d899043f077178be38a96b471c19317c1c04f23b0005028548b02982c1e8052",
       "importedAt": "2026-12-10T11:59:17.227Z",
       "qaStatus": "needs-listening-review"
+    },
+    {
+      "id": "practice-letter",
+      "text": "Posłuchaj dźwięku. Znajdź pasującą literę.",
+      "filename": "practice-letter.mp3",
+      "source": "ai",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice",
+      "language": "pl",
+      "contentHash": "c01850b1ba81d3c9725150619d6cdf579d7e878f690f88d15dc0af46eda882f1",
+      "sha256": "2ddaa3333339ef398da0485f4d891fd94f15e5fd6ad4352544200b57dbf614b5",
+      "generatedAt": "2026-12-17T10:06:06.833Z",
+      "qaStatus": "pending-listening-review"
+    },
+    {
+      "id": "practice-blend",
+      "text": "Połącz te litery. Który napis pasuje?",
+      "filename": "practice-blend.mp3",
+      "source": "ai",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice",
+      "language": "pl",
+      "contentHash": "4cbf9a7b11d5a5615ddfca4a54508edd040073f935976f84b1a0166fd9c60504",
+      "sha256": "5ea4725348919b5a46dfa88b53266af682e949f998aac0b1fd745851d9c6ef81",
+      "generatedAt": "2026-12-17T10:06:07.168Z",
+      "qaStatus": "pending-listening-review"
+    },
+    {
+      "id": "practice-word",
+      "text": "Posłuchaj słowa. Znajdź pasujący napis.",
+      "filename": "practice-word.mp3",
+      "source": "ai",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "voice": "Alice",
+      "language": "pl",
+      "contentHash": "ad9552658ad30a0b62547ec4ceeeb58c6c69027304aaba8e6f04b8f7ed73a47e",
+      "sha256": "b3e7aab0b6f3b99a4ff3bac47c6421b2dbc6406c98928499f12c4f01ca976c65",
+      "generatedAt": "2026-12-17T10:06:07.506Z",
+      "qaStatus": "pending-listening-review"
     }
   ]
 }

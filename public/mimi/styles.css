@@ -26,6 +26,11 @@ h1, h2, p { margin-top: 0; }
 .start { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 14px; margin: -12px auto 0; padding: 13px 35px; min-height: 80px; min-width: 155px; border: 3px solid var(--ink); border-radius: 28px; background: var(--yellow); box-shadow: 0 6px 0 var(--ink); }
 .start svg { width: 36px; height: 36px; }
 .start-label { font-size: 1.25rem; font-weight: 850; }
+.practice-start { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; margin: 15px auto 0; padding: 8px 20px; border: 2px solid #245c50; border-radius: 20px; color: #245c50; background: #fffaf0; font-weight: 800; }
+.practice-start svg { width: 23px; height: 23px; }
+.practice-units { text-align: center; font-size: clamp(2.5rem, 11vw, 5rem); font-weight: 800; margin: 0 0 24px; color: var(--ink); }
+.practice-options { width: 100%; max-width: 700px; margin: 0 auto; }
+.practice-options .syllable-choice { font-size: clamp(2rem, 9vw, 4rem); min-width: 0; overflow-wrap: anywhere; }
 .book-number { margin: 22px 0 12px; font-size: 1rem; color: #52627a; }
 .bookmarks { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
 .bookmark { min-width: 44px; min-height: 44px; width: 44px; height: 44px; display: grid; place-items: center; background: #e5e7ee; color: #657083; border-radius: 50%; font-weight: 800; }

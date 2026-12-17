@@ -1,9 +1,11 @@
 import { LESSONS, WORDS, CHARACTERS, COURSE_REVISION, makeLesson, promptFor, unitAudio, emptyProgress, validateProgress, sessionResult, STORAGE_KEY } from './course.js';
 import { Narrator } from './audio.js';
+import { makePractice } from './practice.js';
 
 const app = document.querySelector('#app');
 const narrator = new Narrator();
 let progress = emptyProgress(), view = 'home', token = 0, busy = false, offline = false, storageWarning = false;
+let practice = null;
 try { const saved = localStorage.getItem(STORAGE_KEY); if (saved) progress = validateProgress(JSON.parse(saved)); } catch { storageWarning = true; }
 const icons = {
   play: '<path d="M8 5 19 12 8 19Z" fill="currentColor"/>',
@@ -42,6 +44,15 @@ function renderHome() {
   const index = progress.active?.lesson ?? progress.selected;
   app.innerHTML = `<div class="shell home">${header()}<p class="eyebrow">Pierwsze słowa</p><h1>Czytamy z MIMI</h1><div class="storybook"><div class="family">${image('MIMI', 'art', 'Mimi z jasnymi plamkami')}${image('MAMA', 'art', 'Mama w czerwonej sukience')}</div></div><button id="start" class="start" aria-label="${progress.active ? 'Dokończ zabawę' : 'Zacznij czytać'}">${icon('play')}<span class="start-label">${progress.active ? 'Gramy dalej!' : 'Zaczynamy!'}</span></button><p class="book-number">${index + 1}. ${LESSONS[index].title}</p><nav class="bookmarks" aria-label="Książeczki">${LESSONS.map((lesson, i) => `<button class="bookmark ${i === index ? 'current' : i < progress.unlocked ? 'done' : ''}" data-lesson="${i}" ${i > progress.unlocked ? 'disabled' : ''} aria-label="${lesson.title}${i > progress.unlocked ? ', jeszcze nieodkryta' : ''}" ${i === index ? 'aria-current="step"' : ''}>${i < progress.unlocked ? icon('check') : i + 1}</button>`).join('')}</nav><p id="offlineStatus" class="offline" role="status">${offline ? '✓ Książeczka dostępna offline' : 'Książeczka zapisuje się na później…'}</p><a class="all-games" href="../">Wszystkie zabawy</a></div>`;
   bindHeader();
+  const practiceSteps = makePractice(progress);
+  const practiceButton = document.createElement('button');
+  practiceButton.id = 'practiceStart';
+  practiceButton.className = 'practice-start';
+  practiceButton.innerHTML = `${icon('replay')}<span>Poćwicz z Mimi</span>`;
+  practiceButton.disabled = !practiceSteps.length;
+  practiceButton.setAttribute('aria-label', practiceSteps.length ? 'Poćwicz poznane litery i słowa' : 'Powtórka pojawi się po poznaniu liter');
+  document.querySelector('#start').after(practiceButton);
+  practiceButton.onclick = () => { practice = { steps: makePractice(progress), index: 0, done: false, mistakes: 0 }; renderPractice(); };
   document.querySelector('#home').onclick = () => location.assign('../');
   document.querySelectorAll('[data-lesson]').forEach(el => el.addEventListener('click', () => {
     progress.selected = Number(el.dataset.lesson);
@@ -63,9 +74,54 @@ async function guarded(action) {
     console.warn('Mimi audio unavailable:', error.message);
     resetPlayback();
     showDialog(`<h2>Wróćmy do dźwięku</h2><p>Dotknij strzałki, aby wznowić dźwięk. Jeśli nadal nic nie słychać, sprawdź wyjście dźwięku — słuchawki, Bluetooth lub AirPlay. Jeśli brakuje nagrania, otwórz książeczkę raz z internetem.</p>${button('recover', 'play', 'Spróbuj ponownie', 'start')}<button id="audioHome">Wróć do książeczek</button>`);
-    document.querySelector('#recover').onclick = () => { closeDialog(); void guarded(() => { view === 'session' ? renderStep() : renderHome(); }); };
+    document.querySelector('#recover').onclick = () => { closeDialog(); void guarded(() => { view === 'session' ? renderStep() : view === 'practice' ? renderPractice() : renderHome(); }); };
     document.querySelector('#audioHome').onclick = () => { closeDialog(); renderHome(); };
   }
+}
+
+function renderPractice() {
+  resetPlayback(); view = 'practice';
+  const step = practice.steps[practice.index], revision = token;
+  const units = step.type === 'blend' ? step.target.split('').join(' + ') : '';
+  app.innerHTML = `<div class="shell session">${header(true)}<div class="page-progress" aria-label="Zadanie ${practice.index + 1} z ${practice.steps.length}"><span style="width:${100 * (practice.index + 1) / practice.steps.length}%"></span></div><section class="play-page"><p class="little-label">Poćwicz z Mimi</p>${units ? `<div class="practice-units">${units}</div>` : `<div class="listen-mark">${icon('speaker')}</div>`}<div class="contrast-options practice-options">${step.options.map(option => `<button class="syllable-choice" data-answer="${option}">${option}</button>`).join('')}</div></section><footer class="play-controls"><div></div><div id="feedback" role="status" aria-live="polite"></div>${button('next', 'next', 'Dalej', 'next icon')}</footer></div>`;
+  document.querySelector('#home').onclick = () => { resetPlayback(); practice = null; renderHome(); };
+  document.querySelector('#speaker').onclick = () => void guarded(() => practicePrompt(step, token));
+  const nextButton = document.querySelector('#next');
+  nextButton.hidden = !practice.done;
+  nextButton.onclick = () => {
+    if (busy || !practice.done) return;
+    practice.index++; practice.done = false;
+    if (practice.index < practice.steps.length) return renderPractice();
+    resetPlayback(); practice = null; view = 'complete';
+    app.innerHTML = `<div class="shell home">${header()}<p class="eyebrow">Poćwiczone!</p><h1>Brawo!</h1><div class="finish-art">${image('MIMI')}<span class="finish-check">${icon('check')}</span></div><p class="finish-copy">Mimi dziękuje za wspólną zabawę.</p>${button('finishHome', 'home', 'Wróć do książeczek', 'start')}</div>`;
+    bindHeader(); document.querySelector('#finishHome').onclick = renderHome;
+    void guarded(() => narrator.play('finish'));
+  };
+  for (const el of document.querySelectorAll('[data-answer]')) el.onclick = () => void guarded(async () => {
+    if (busy || practice.done) return;
+    busy = true;
+    if (el.dataset.answer !== step.target) {
+      practice.mistakes++; el.classList.add('try-again');
+      await narrator.play('retry');
+      if (revision !== token) return;
+      el.classList.remove('try-again'); busy = false; return;
+    }
+    practice.done = true; el.classList.add('correct');
+    document.querySelectorAll('[data-answer]').forEach(button => button.disabled = true);
+    document.querySelector('#feedback').innerHTML = icon('check');
+    await narrator.play('correct-1');
+    if (revision !== token) return;
+    if (step.type === 'blend') await narrator.play(unitAudio(step.target));
+    if (revision !== token) return;
+    nextButton.hidden = false; busy = false;
+  });
+  if (practice.done) { document.querySelector(`[data-answer="${step.target}"]`)?.classList.add('correct'); document.querySelectorAll('[data-answer]').forEach(el => el.disabled = true); }
+  else void guarded(() => practicePrompt(step, revision));
+}
+
+async function practicePrompt(step, revision) {
+  const played = await narrator.play(`practice-${step.type}`);
+  if (played && revision === token && step.type !== 'blend') await narrator.play(unitAudio(step.target));
 }
 
 function renderStep() {
@@ -286,6 +342,10 @@ document.addEventListener('visibilitychange', () => {
   else if (view === 'session') {
     showDialog(`<h2>Wracamy do zabawy</h2>${button('resume', 'play', 'Dokończ zadanie', 'start')}`);
     document.querySelector('#resume').onclick = () => { closeDialog(); void guarded(() => renderStep()); };
+  }
+  else if (view === 'practice' && practice) {
+    showDialog(`<h2>Wracamy do zabawy</h2>${button('resume', 'play', 'Dokończ zadanie', 'start')}`);
+    document.querySelector('#resume').onclick = () => { closeDialog(); renderPractice(); };
   }
 });
 

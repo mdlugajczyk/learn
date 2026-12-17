@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "9b33c022fd72",
+  "version": "a97e3bc1c3f4",
   "assets": [
     {
       "path": "app.js",
-      "bytes": 24091,
-      "sha256": "795a3d9137509cdeb5a40355aed25e79ca5bb28d0b87432089b4764ee82d9aab"
+      "bytes": 28431,
+      "sha256": "8f53e3463d2e4e65521d26b25a00d8777f98919bea18f0771530416c3219f91b"
     },
     {
       "path": "assets/AtkinsonHyperlegibleNext.woff2",
@@ -89,8 +89,8 @@
     },
     {
       "path": "audio-catalog.js",
-      "bytes": 2023,
-      "sha256": "3dbdf14e8ba04995d98d8d0bb12e5834206f59b51f7a78ab267c3de26e403c5e"
+      "bytes": 2227,
+      "sha256": "9e46a6151bf3d8b27a64bcd276249e05251d9d987cd6efbd48ec3aae97bb25d8"
     },
     {
       "path": "audio.js",
@@ -179,8 +179,8 @@
     },
     {
       "path": "audio/manifest.json",
-      "bytes": 34830,
-      "sha256": "cbc7534834a90120ee9423426e006bba68c6fc2183d97af213515c12398c9dff"
+      "bytes": 36618,
+      "sha256": "77b5f3f17e362be375994f943942145c61d28e7f9d310e8029954f23c0202df9"
     },
     {
       "path": "audio/meet-dad.mp3",
@@ -196,6 +196,21 @@
       "path": "audio/meet-family.mp3",
       "bytes": 251655,
       "sha256": "32d88d961194b04993e0153539a5d057b9376d3542d85106aefe1246b5590b18"
+    },
+    {
+      "path": "audio/practice-blend.mp3",
+      "bytes": 53959,
+      "sha256": "5ea4725348919b5a46dfa88b53266af682e949f998aac0b1fd745851d9c6ef81"
+    },
+    {
+      "path": "audio/practice-letter.mp3",
+      "bytes": 56049,
+      "sha256": "2ddaa3333339ef398da0485f4d891fd94f15e5fd6ad4352544200b57dbf614b5"
+    },
+    {
+      "path": "audio/practice-word.mp3",
+      "bytes": 53959,
+      "sha256": "b3e7aab0b6f3b99a4ff3bac47c6421b2dbc6406c98928499f12c4f01ca976c65"
     },
     {
       "path": "audio/read-tap.mp3",
@@ -383,10 +398,15 @@
       "sha256": "486d24630fbf9bf7478785e2d2e9a3e9bf4868cd98b6561bf4426954e3cebff6"
     },
     {
+      "path": "practice.js",
+      "bytes": 1431,
+      "sha256": "06eccfcc0b0233924b0be650bc56f27cdfe11b918dea2e0341b09b28ad8c1fb0"
+    },
+    {
       "path": "styles.css",
-      "bytes": 15144,
-      "sha256": "a637f0e384bf6ea9111036088d6c4560c6d1ab16fadb6470ab6d19063da4bfb8"
+      "bytes": 15763,
+      "sha256": "e963a9b48947f11e3415707ce20ec844a65cea6e605decb5ab0beb2e41ed7471"
     }
   ],
-  "totalBytes": 3082974
+  "totalBytes": 3255323
 }
